@@ -138,6 +138,7 @@ export default function BaselinePage() {
     }),
     makeTab("coherence-scores", "Coherence Scores", CoherenceScoresTab, {
       clinicalTranscriptsFacts: session_subjective_info,
+      patientName: selectedPatient,
     }),
     makeTab("passive-sensing", "Passive Sensing Data", PassiveSensingTab, {
       passiveSensingFacts,
