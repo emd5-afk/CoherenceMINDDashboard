@@ -1,0 +1,446 @@
+{
+ "patient_id": "INS-W_963",
+ "patient_name": "Gabriella Lin",
+ "encounters": {
+  "2021-05-09": {
+   "measure": "sentCoherence_sequential",
+   "description": "Cosine similarity between each patient sentence and the patient sentence before it (clinician speech is not scored). Higher = more coherent. The first sentence of the session has no score.",
+   "method": {
+    "package": "Comprehensive Coherence Calculator (coherencecalculator, CPU release v0.1.23)",
+    "embedding": "fastText static word vectors, stop words removed, summed per sentence",
+    "sentence_split": "NLTK sent_tokenize on patient speech only",
+    "computed_on": "2026-12-04"
+   },
+   "tardis": {
+    "score": 1.75,
+    "scale": "0-4, higher = more incoherent",
+    "caveat": "Did not rise when sentence order was shuffled, so not a validated rating for this kind of dialogue."
+   },
+   "shuffled_baseline_mean": 0.659,
+   "turns": [
+    [
+     {
+      "text": "Hi.",
+      "score": null
+     },
+     {
+      "text": "Umm… I’m okay, I guess.",
+      "score": 0.6785
+     },
+     {
+      "text": "Still pretty the same, just tired and a bit numb.",
+      "score": 0.6725
+     }
+    ],
+    [
+     {
+      "text": "It’s like I go through the day and nothing really makes a difference.",
+      "score": 0.6792
+     },
+     {
+      "text": "I just do what I have to but I don’t feel much—happy, sad, anything.",
+      "score": 0.787
+     },
+     {
+      "text": "It’s like going through the motions.",
+      "score": 0.7019
+     }
+    ],
+    [
+     {
+      "text": "Mostly all day.",
+      "score": 0.6071
+     },
+     {
+      "text": "Sometimes if I’m distracted, like at work, I don’t notice it as much, but when I’m home and there’s nothing happening, that’s when it hits me the most.",
+      "score": 0.6063
+     }
+    ],
+    [
+     {
+      "text": "Yeah, I wrote some things on my phone… Mostly just stuff like ‘I’m useless’ or ‘I’m letting everyone down.’ I didn’t really know what else to put besides the same things over and over.",
+      "score": 0.8735
+     }
+    ],
+    [
+     {
+      "text": "I guess it’s pretty much always about not being good enough, or like I’m failing at everything.",
+      "score": 0.8561
+     },
+     {
+      "text": "It’s all pretty similar, I think.",
+      "score": 0.8561
+     }
+    ],
+    [
+     {
+      "text": "Kind of depressing, honestly.",
+      "score": 0.7733
+     },
+     {
+      "text": "But sometimes seeing it, I guess, makes it clear that my brain just keeps repeating the same stuff.",
+      "score": 0.7401
+     }
+    ],
+    [
+     {
+      "text": "I tried.",
+      "score": 0.5242
+     },
+     {
+      "text": "Sometimes I’d be like, ‘is it true I’m useless?’ But then I just start listing all the stuff I’ve messed up.",
+      "score": 0.5269
+     },
+     {
+      "text": "I can’t think of any reasons why it isn’t true.",
+      "score": 0.8723
+     }
+    ],
+    [
+     {
+      "text": "Umm.",
+      "score": 0.6088
+     },
+     {
+      "text": "I guess I made dinner for my mom one night.",
+      "score": 0.5566
+     },
+     {
+      "text": "It was nothing special, just rice and eggs, but she seemed happy.",
+      "score": 0.6406
+     }
+    ],
+    [
+     {
+      "text": "I felt a little better for a bit, I guess, because she smiled and said thank you.",
+      "score": 0.7916
+     },
+     {
+      "text": "But then I thought, it’s just making dinner, that’s nothing.",
+      "score": 0.7644
+     }
+    ],
+    [
+     {
+      "text": "I guess so.",
+      "score": 0.6186
+     },
+     {
+      "text": "It still feels weird to say I did something good, but I see what you mean.",
+      "score": 0.6483
+     }
+    ],
+    [
+     {
+      "text": "Yeah, a little.",
+      "score": 0.76
+     },
+     {
+      "text": "I listened to some old playlists when I was walking.",
+      "score": 0.5409
+     },
+     {
+      "text": "It was okay, like, it helped me not think so much for a bit.",
+      "score": 0.5505
+     }
+    ],
+    [
+     {
+      "text": "I went for a couple of walks around the block.",
+      "score": 0.5539
+     },
+     {
+      "text": "Sometimes it’s hard to get going, but I did it, even if they were short.",
+      "score": 0.6067
+     }
+    ],
+    [
+     {
+      "text": "Maybe just a tiny bit lighter, but it doesn’t last very long.",
+      "score": 0.802
+     },
+     {
+      "text": "Mostly I’m still tired.",
+      "score": 0.7089
+     }
+    ],
+    [
+     {
+      "text": "I had an argument with my mom.",
+      "score": 0.5384
+     },
+     {
+      "text": "She was asking if I’d applied to any jobs or reached out to the university.",
+      "score": 0.491
+     },
+     {
+      "text": "I just felt overwhelmed and then she got frustrated.",
+      "score": 0.5754
+     },
+     {
+      "text": "Then I just went to my room.",
+      "score": 0.6122
+     }
+    ],
+    [
+     {
+      "text": "Just that I’m a disappointment.",
+      "score": 0.5727
+     },
+     {
+      "text": "I know she’s just trying to help, but I feel like I can’t do what she wants, so I just let her down again.",
+      "score": 0.6731
+     }
+    ],
+    [
+     {
+      "text": "It’s hard.",
+      "score": 0.733
+     },
+     {
+      "text": "She already worries about me.",
+      "score": 0.5505
+     },
+     {
+      "text": "If I tell her I’m struggling, I feel like it just makes things worse for her.",
+      "score": 0.6062
+     }
+    ],
+    [
+     {
+      "text": "Probably just to see me happy.",
+      "score": 0.7115
+     },
+     {
+      "text": "Or at least not so sad all the time.",
+      "score": 0.6972
+     },
+     {
+      "text": "I know she cares, I just…",
+      "score": 0.5213
+     },
+     {
+      "text": "I don’t want to make it worse for her by talking about how bad I feel.",
+      "score": 0.5673
+     }
+    ],
+    [
+     {
+      "text": "Maybe I could try.",
+      "score": 0.6525
+     },
+     {
+      "text": "I don’t know what I’d say though.",
+      "score": 0.6115
+     },
+     {
+      "text": "Just ‘I’m tired’ or ‘I’m having a hard time’?",
+      "score": 0.782
+     }
+    ],
+    [
+     {
+      "text": "I could try.",
+      "score": 0.3893
+     },
+     {
+      "text": "I’ll see how it feels.",
+      "score": 0.6036
+     }
+    ],
+    [
+     {
+      "text": "I did one shift this week.",
+      "score": 0.5286
+     },
+     {
+      "text": "It was okay.",
+      "score": 0.5475
+     },
+     {
+      "text": "I messed up one order but no one seemed mad.",
+      "score": 0.5701
+     },
+     {
+      "text": "Still felt awkward, but I got through it.",
+      "score": 0.6858
+     }
+    ],
+    [
+     {
+      "text": "I think I was a little less nervous as the shift went on.",
+      "score": 0.7361
+     },
+     {
+      "text": "One customer actually said thank you and smiled, and that felt okay for a second.",
+      "score": 0.7149
+     }
+    ],
+    [
+     {
+      "text": "Yeah, I kind of forget the good stuff right away, but the mistakes stick with me.",
+      "score": 0.7577
+     }
+    ],
+    [
+     {
+      "text": "I’d like that.",
+      "score": 0.6302
+     },
+     {
+      "text": "I’m just not sure how to do it, but I want to try.",
+      "score": 0.782
+     }
+    ],
+    [
+     {
+      "text": "Okay, I think I can try that.",
+      "score": 0.8748
+     },
+     {
+      "text": "It’ll probably be hard to notice, but I’ll try to write it down if I do.",
+      "score": 0.807
+     }
+    ],
+    [
+     {
+      "text": "About the same—still restless, and I wake up a lot.",
+      "score": 0.7025
+     },
+     {
+      "text": "Sometimes I fall asleep late, sometimes I wake up early for no reason.",
+      "score": 0.7881
+     }
+    ],
+    [
+     {
+      "text": "If I’ve been on my phone a lot or thinking a lot, it’s harder to sleep.",
+      "score": 0.6683
+     },
+     {
+      "text": "Sometimes if I go for a walk, I sleep a bit better—but it’s not always.",
+      "score": 0.8237
+     }
+    ],
+    [
+     {
+      "text": "It’s okay.",
+      "score": 0.7092
+     },
+     {
+      "text": "Sometimes I snack more late at night, especially if I can’t sleep.",
+      "score": 0.6451
+     }
+    ],
+    [
+     {
+      "text": "Not really.",
+      "score": 0.617
+     },
+     {
+      "text": "Felt a bit off the first couple weeks, but now it’s fine.",
+      "score": 0.6598
+     },
+     {
+      "text": "I remember to take it with breakfast.",
+      "score": 0.5948
+     }
+    ],
+    [
+     {
+      "text": "Um… maybe during the walk with music, just for a few minutes I thought, maybe I won’t always feel this way.",
+      "score": 0.6558
+     },
+     {
+      "text": "But the feeling went away.",
+      "score": 0.6851
+     }
+    ],
+    [
+     {
+      "text": "I just keep thinking about university and feeling really behind.",
+      "score": 0.7556
+     },
+     {
+      "text": "Like all my friends are moving on, and I’m stuck.",
+      "score": 0.7073
+     },
+     {
+      "text": "I don’t see anyone, and I haven’t been back to campus at all.",
+      "score": 0.8009
+     }
+    ],
+    [
+     {
+      "text": "No, I thought about sending a message but I just didn’t know what to say, so I left it.",
+      "score": 0.7806
+     }
+    ],
+    [
+     {
+      "text": "Honestly, I’d feel relieved, but also kind of embarrassed.",
+      "score": 0.8123
+     },
+     {
+      "text": "Like I wouldn’t know what to say, or I’d have to explain why I haven’t been around.",
+      "score": 0.7664
+     }
+    ],
+    [
+     {
+      "text": "Scary, but maybe possible.",
+      "score": 0.6537
+     },
+     {
+      "text": "It sounds simple, I just get stuck overthinking it.",
+      "score": 0.7375
+     }
+    ],
+    [
+     {
+      "text": "Maybe…",
+      "score": 0.5114
+     },
+     {
+      "text": "I can try.",
+      "score": 0.4572
+     },
+     {
+      "text": "If I feel up for it, I’ll try.",
+      "score": 0.8003
+     }
+    ],
+    [
+     {
+      "text": "It feels okay.",
+      "score": 0.723
+     },
+     {
+      "text": "It’s a lot, but I’ll try.",
+      "score": 0.5975
+     }
+    ],
+    [
+     {
+      "text": "No, I think that’s it.",
+      "score": 0.8862
+     },
+     {
+      "text": "Thanks for listening.",
+      "score": 0.5768
+     }
+    ],
+    [
+     {
+      "text": "Thank you.",
+      "score": 0.7297
+     },
+     {
+      "text": "I’ll see you next week.",
+      "score": 0.5846
+     }
+    ]
+   ]
+  }
+ }
+}
