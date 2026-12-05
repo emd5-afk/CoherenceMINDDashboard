@@ -1,31 +1,22 @@
 import {useEffect, useState} from "react";
 import OverviewSummary from "@/components/BaseLine/OverciewSummary";
 import {Button} from "@/components/ui";
-import type { Encounter, TranscriptEntry } from "@/types/dataTypes";
+import { alignCoherenceScores, gabriellaCoherence } from "@/data/gabriellaCoherence";
+import type { Encounter } from "@/types/dataTypes";
 import type { OverviewSpec } from "@/types/insightSpec";
 
 interface CoherenceScoresTabProps {
   showOverviewCardData?: boolean;
   overviewCardData?: OverviewSpec;
   clinicalTranscriptsFacts: Encounter[];
+  patientName: string;
 }
-
-const SECONDS_PER_ENTRY = 30;
-
-// Placeholder until the coherence score pipeline is connected.
-const getPlaceholderCoherence = (entryIndex: number) => {
-  const totalSeconds = entryIndex * SECONDS_PER_ENTRY;
-  const pad = (n: number) => String(n).padStart(2, "0");
-  const timestamp = `${pad(Math.floor(totalSeconds / 3600))}:${pad(
-    Math.floor((totalSeconds % 3600) / 60)
-  )}:${pad(totalSeconds % 60)}`;
-  return { timestamp, score: 0 };
-};
 
 const CoherenceScoresTab: React.FC<CoherenceScoresTabProps> = ({
   showOverviewCardData = true,
   overviewCardData,
   clinicalTranscriptsFacts,
+  patientName,
 }) => {
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
 
@@ -40,12 +31,21 @@ const CoherenceScoresTab: React.FC<CoherenceScoresTabProps> = ({
   const selectedFact = clinicalTranscriptsFacts?.find(
     (fact) => fact.encounter_date === selectedDate
   );
+  const hasScores = patientName === "Gabriella Lin" && selectedDate === "2021-05-09" && !!selectedFact;
 
   return (
     <div className="flex gap-4 h-full py-2 px-4">
       <div className="w-[240px] shrink-0 h-full sticky top-0 z-10">
         {showOverviewCardData && overviewCardData && (
           <OverviewSummary overviewCardData={overviewCardData} />
+        )}
+
+        {hasScores && (
+          <div className="bg-white shadow-sm rounded-xl px-3 py-2 border border-gray-200 mt-4">
+            <h3 className="text-base font-semibold">TARDIS Score</h3>
+            <p className="text-sm">1.7492 / 4</p>
+            <p className="text-sm text-gray-600">Higher scores mean more incoherence.</p>
+          </div>
         )}
 
         <div
@@ -79,32 +79,48 @@ const CoherenceScoresTab: React.FC<CoherenceScoresTabProps> = ({
         <p className="text-sm text-muted-foreground mb-4">
           {selectedDate ? `Date: ${selectedDate}` : "No date selected"}
         </p>
+        {!hasScores && selectedFact && (
+          <p className="text-sm text-muted-foreground mb-4">
+            Coherence scores are not available for this transcript.
+          </p>
+        )}
 
         <div className="prose prose-sm max-w-none text-[#2c2c2c]">
-          <div className="flex gap-4 mb-2 text-sm font-semibold">
-            <div className="w-[160px] shrink-0">Coherence Score</div>
-            <div className="flex-1">Transcription</div>
-          </div>
           {selectedFact?.transcript?.map((recordInfo, i) => {
-            const { timestamp, score } = getPlaceholderCoherence(i);
+            const sentences = hasScores && gabriellaCoherence[i]
+              ? alignCoherenceScores(recordInfo.patient, gabriellaCoherence[i])
+              : null;
             return (
-              <div key={i} className="flex gap-4 mb-4">
-                <div className="w-[160px] shrink-0 text-sm">
-                  <div className="text-muted-foreground">{timestamp}</div>
-                  <div>
-                    <strong>Score:</strong> {score}
-                  </div>
+              <div key={i} className="mb-4 space-y-2 text-sm">
+                <div className="flex">
+                  <strong className="mr-2">Clinician:</strong>
+                  <span className="whitespace-pre-wrap">{recordInfo.clinician}</span>
                 </div>
-                <div className="flex-1 space-y-1">
-                  {Object.keys(recordInfo).map((key) => {
-                    const value = recordInfo[key as keyof TranscriptEntry];
-                    return (
-                      <div key={key} className="flex">
-                        <strong className="capitalize mr-2">{key}:</strong>
-                        <span className="whitespace-pre-wrap">{value}</span>
-                      </div>
-                    );
-                  })}
+                <div className="flex">
+                  <strong className="mr-2">Patient:</strong>
+                  {sentences ? (
+                    <div className="flex-1 space-y-2">
+                      {sentences.map((sentence, j) => (
+                        <div key={j} className="flex gap-4">
+                          <span className="flex-1">{sentence.text}</span>
+                          <span className="w-[160px] shrink-0 text-gray-600">
+                            {sentence.seq === null ? "Score unavailable" : (
+                              <>
+                                <span className="block">Score: {sentence.seq.toFixed(3)}</span>
+                                <span className="block">Running mean: {sentence.runningMean?.toFixed(3)}</span>
+                                <span className="block">Running min: {sentence.runningMin?.toFixed(3)}</span>
+                              </>
+                            )}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <div>
+                      <span className="whitespace-pre-wrap">{recordInfo.patient}</span>
+                      {hasScores && <p className="text-gray-600">Scores unavailable for this turn.</p>}
+                    </div>
+                  )}
                 </div>
               </div>
             );
