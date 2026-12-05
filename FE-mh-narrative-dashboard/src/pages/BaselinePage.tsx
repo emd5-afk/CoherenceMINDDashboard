@@ -51,6 +51,11 @@ export default function BaselinePage() {
     }
   }, [patientId]);
 
+  // Hooks must run before any early return (fixes blank page on unknown patient)
+  const [modalState, setModalState] = useState(true);
+  const [studyEndState, setStudyEndState] = useState(false);
+  const [isTerminated, setIsTerminated] = useState(false);
+
   if (invalidPatient) {
     return (
       <div>
@@ -145,9 +150,6 @@ export default function BaselinePage() {
     }),
   ];
 
-  const [modalState, setModalState] = useState(true);
-  const [studyEndState, setStudyEndState] = useState(false);
-  const [isTerminated, setIsTerminated] = useState(false);
   return (
     <div className="flex flex-col h-screen">
       <div className="sticky top-0 z-50 shadow-md mb-2">

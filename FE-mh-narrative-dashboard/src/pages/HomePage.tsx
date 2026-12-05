@@ -40,6 +40,11 @@ export default function HomePage() {
         }
     }, [patientId]);
 
+    // Hooks must run before any early return (fixes blank page on unknown patient)
+    const [modalState, setModalState] = useState(true);
+    const [studyEndState, setStudyEndState] = useState(false);
+    const [isTerminated, setIsTerminated] = useState(false);
+
     if (invalidPatient) {
         return (
             <div>
@@ -135,10 +140,6 @@ export default function HomePage() {
         passiveSensingFacts,
       }),
     ];
-
-    const [modalState, setModalState] = useState(true);
-    const [studyEndState, setStudyEndState] = useState(false);
-    const [isTerminated, setIsTerminated] = useState(false);
 
     return (
       <div className="flex flex-col h-screen">
