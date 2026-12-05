@@ -1,0 +1,206 @@
+#PATIENT id=SYN-P01
+#ENCOUNTER n=1 date=2026-01-12 phase=prodromal tald_derailment=0 panss_p2=2 panss_p3=1
+C: Hi Marcus, thanks for coming in. I understand your primary care doctor referred you here. Can you tell me a bit about what's been going on?
+P: Yeah, so, um, mostly it's sleep. I haven't been sleeping right since maybe October. I'll lie down at like eleven and then it's three, four in the morning and I'm still just lying there. My mom noticed I was up all the time and she kind of pushed me to go see Dr. Patel.
+L: none
+C: That sounds exhausting. When you're lying awake, what's going on in your mind?
+P: Just thinking, I guess. About school, about work. Sometimes I replay conversations from the day, like, did I say something weird to a customer. I work at a bike shop on Fourth, and it's a pretty chill job, but lately I feel like I'm always on edge there.
+L: none
+C: On edge in what way?
+P: Like, people talk and I feel like it's about me. Which, I know, probably it isn't. My manager and the other mechanic will laugh about something and I'll get this feeling. It's dumb. I know it's dumb.
+L: ideas_of_reference
+C: It doesn't sound dumb. How strongly do you believe that they're talking about you?
+P: Maybe, like, thirty percent? Most of the time I can talk myself out of it. Like, okay, they're laughing about a video or whatever.
+L: none
+C: Okay. And you mentioned school. Are you in classes right now?
+P: I was. I was doing two classes at the community college in the fall, intro to engineering and a math class, calc two. I dropped the math one in November because I was just so tired I couldn't keep up with the problem sets. I'm still technically enrolled for spring but I haven't really decided.
+L: none
+C: How has your concentration been?
+P: Not great. I'll read a page and then I get to the bottom and I don't remember the top. Or I'll be watching something and I lose the thread. It used to be I could sit and do problem sets for hours, honestly, that was the one thing I was good at.
+L: none
+C: How has your mood been over these past few months?
+P: Kind of flat, I guess. Not sad exactly. Just, things don't feel as real as they used to. Like I'm watching my life from a little bit behind myself. That's hard to explain.
+L: none
+C: That's actually a really clear way to describe it. Have you had any experiences where you heard or saw things that other people didn't seem to notice?
+P: Um. Not really. Sometimes when I'm falling asleep I think I hear my name, but I think everyone gets that, right? It's like right at the edge of sleep.
+L: none
+C: That can happen to a lot of people. Has it happened when you're fully awake?
+P: No. Not that I can think of.
+L: none
+C: What about the radio or TV, ever feel like something there is meant specifically for you?
+P: Okay, so, this is going to sound strange. There was one song, in December, on the radio at the shop, and the lyrics were about leaving, and the day before I'd been thinking about leaving school. And it felt like, okay, that's a little too on the nose. But I also know that's just coincidence. Probably.
+L: ideas_of_reference, mild_circumstantiality
+C: Thanks for telling me. How about drugs or alcohol?
+P: I drink a little, like a couple beers on the weekend. I smoked weed pretty much every day in high school and the first year after, but I cut back a lot. Maybe once a week now, if that. It started making me kind of paranoid actually, so I mostly stopped.
+L: none
+C: That's an important observation. Is there any family history of mental health conditions?
+P: My uncle, my dad's brother, he has schizophrenia I think. He lived with my grandma. We didn't see him a lot. My dad doesn't really talk about it.
+L: none
+C: Thanks. Have you had any thoughts of hurting yourself or that life isn't worth living?
+P: No. No, nothing like that. I just want to sleep and feel normal again.
+L: none
+C: What would feeling normal look like for you?
+P: Going back to class and actually getting the material. Hanging out with my friend Jordan again, we used to play pickup basketball on Sundays and I've kind of stopped answering his texts. Just, like, being in my life instead of next to it.
+L: none
+C: That's a good goal. What I'd like to suggest is we meet again in about four weeks, work on sleep in the meantime, and keep an eye on these other experiences. Does that sound okay?
+P: Yeah. That sounds okay. Thanks for not making it a big thing.
+L: none
+#NOTE
+S: 23-year-old male referred by PCP for insomnia since October 2025. Reports sleep-onset insomnia (falls asleep ~3-4 AM), reduced concentration, dropped one of two community college courses, social withdrawal from close friend. Describes mood as "flat" and a sense of derealization ("watching my life from a little bit behind myself"). Endorses ideas of reference at work (coworkers laughing about him, ~30% conviction, reality testing intact) and one episode of perceived personal significance in song lyrics. Hypnagogic hearing of own name only. Cannabis daily in adolescence, now ~weekly; reports cannabis increased suspiciousness. Paternal uncle with schizophrenia. Denies SI/HI.
+O: Casually dressed, good eye contact, mildly anxious. Speech normal rate, goal-directed with occasional mild circumstantiality. Thought content notable for attenuated ideas of reference; no fixed delusions. No AVH while awake. Insight good.
+A: Clinical high-risk presentation (attenuated positive symptoms, functional decline, family history). Rule out evolving primary psychotic disorder. Insomnia.
+P: Sleep hygiene, CBT-I elements. Encourage cannabis abstinence. Psychoeducation about early warning signs. Follow-up 4 weeks; consider SIPS interview.
+#MEDS
+2026-01-12 | Melatonin | 3 mg | nightly at bedtime
+#END
+
+#ENCOUNTER n=2 date=2026-02-09 phase=attenuated_to_early_psychosis tald_derailment=1.5 panss_p2=3 panss_p3=3
+C: Good to see you again, Marcus. How have the past few weeks been?
+P: Sleep is a little better with the melatonin, I guess. Some nights. But other stuff is kind of weird now. It's hard to say it in order. Like, it started at the shop, or maybe before that, in the parking lot, there's this light on the pole that flickers and I started noticing it flickers when I think certain things.
+L: mild_derailment, ideas_of_reference
+C: When you think certain things, it flickers?
+P: Yeah, like, not every time. But enough. And that's the thing with patterns, right, my calc teacher used to say if you see it three times it's a pattern, if you see it twice it's a coincidence. I never finished that class. The tests were on Thursdays.
+L: tangentiality, mild_derailment
+C: Let's come back to the light in a minute. Last time you mentioned sometimes hearing your name when falling asleep. Has that changed?
+P: It's more now. It's not just my name. It's like a whisper, kind of to the left, like someone standing behind the door. It says stuff like "he's doing it again" or "look at him." I'll be at the sink and it'll say "look at him."
+L: none
+C: Does it happen when you're fully awake?
+P: Yeah. Mostly in the evenings. I turn music on to cover it up, but then the songs kind of answer it, which is worse. I think there's a frequency thing where the sound gets into the music. Like how the bikes in the shop, when the wheel is true it hums one way, and when it's out of true it hums another way, and you learn to hear it.
+L: tangentiality, loosening
+C: How do you make sense of the whisper? Where do you think it comes from?
+P: I don't know. Part of me thinks it's my own brain being tired. Part of me thinks it's the neighbors. The guy upstairs moved in right before Christmas and that's when it got worse. He has a lot of antennas on his balcony.
+L: none
+C: How sure are you that it's the neighbor?
+P: Fifty-fifty. Maybe sixty. I haven't said anything to him. I'm not going to do anything, I just, I keep my blinds closed now.
+L: none
+C: Okay. How are school and work going?
+P: I didn't sign up for spring. Work I'm still going but I asked for fewer hours. My manager is cool about it but I can tell he's watching me more, like he moved the schedule board to where it faces my bench, which could be nothing, but the schedule board is also where the radio is, and the radio is where, you know.
+L: derailment, ideas_of_reference
+C: Where the songs come from.
+P: Right. Yeah.
+L: none
+C: How have you been spending your time when you're not at work?
+P: Mostly in my room. I've been writing stuff down, trying to keep track of the patterns. I have a notebook. It's kind of a lot of arrows. I was going to bring it but then I thought maybe it's better if it stays home.
+L: none
+C: I'd be interested to see it if you ever want to bring it. How's your mood?
+P: Kind of wired and tired at the same time. Not sad. More like something is about to happen and I'm waiting for it. Like the air before a storm, or like the bike before you let go of the brake on a hill, that's the feeling, the waiting is the feeling.
+L: mild_circumstantiality
+C: Have you been using cannabis?
+P: A couple times. It made the whisper louder, so I think I'm done with it for real. Jordan came over and wanted to smoke and I said no, and he looked at me weird.
+L: none
+C: That sounds like a good decision. Any thoughts of hurting yourself or anyone else?
+P: No. I don't want anyone to get hurt. I just want it to be quiet.
+L: none
+C: Marcus, I think what you're describing, the whisper and the feeling that things are connected to you, may be early signs of psychosis. There's a medication that can help turn down the volume. Would you be open to trying it?
+P: Psychosis. Like my uncle. Okay. I mean, I don't love that word. But if it makes it quiet, yeah. I'll try it. Can I still work?
+L: none
+C: Yes, and we'll start at a low dose. I'd also like you to come back in four weeks, or sooner if things get harder.
+P: Okay. Four weeks. Can you write it down? I lose track of the dates now.
+L: none
+#NOTE
+S: Reports partial improvement in sleep with melatonin. New-onset auditory verbal hallucinations: second-person/third-person whispering voice ("he's doing it again," "look at him") during wakefulness, mainly evenings. Ideas of reference regarding flickering parking-lot light and radio songs "answering" the voice. Emerging persecutory belief about upstairs neighbor (50-60% conviction), now keeps blinds closed. Did not enroll in spring term; reduced work hours. Keeping a notebook of "patterns." Stopped cannabis after it intensified AVH. Denies SI/HI.
+O: Mildly guarded, intermittent eye contact. Speech normal rate; frequent tangential responses and mild derailment, generally redirectable. Affect anxious, mildly restricted. Partial insight.
+A: First-episode psychosis, early (DSM-5 provisional: schizophreniform disorder). Attenuated symptoms have progressed to threshold AVH and emerging delusions.
+P: Start risperidone 1 mg qHS. Labs (metabolic panel, prolactin baseline). Coordinated specialty care referral. Family meeting offered. Follow-up 4 weeks, sooner PRN. Safety plan reviewed.
+#MEDS
+2026-01-12 | Melatonin | 3 mg | nightly at bedtime
+2026-02-09 | Risperidone | 1 mg | once nightly
+#END
+
+#ENCOUNTER n=3 date=2026-03-09 phase=acute_psychosis tald_derailment=3 panss_p2=5 panss_p3=5
+C: Marcus, thanks for coming in. Your mom called and said she was worried. How have things been?
+P: My mom worries in the shape of a phone. She calls, and the calls go through the tower, and the tower is on the hill behind the shop, so everything goes up and comes back down. I stopped the pills because they were tuning me. The pills had a taste like the radio.
+L: derailment, loosening
+C: You stopped the risperidone. When did you stop it?
+P: After the second week. Or the fourth. They make you slow, and slow is how they catch the signal, like a fish, my grandpa took me fishing one time at the reservoir and you have to be still, still water, still Marcus. So I stopped being still.
+L: derailment, clanging_mild, tangentiality
+C: You said the pills were tuning you. Can you tell me more about that?
+P: The neighbor has the antennas and the pills are the receiver part. It's a whole system. I wrote it out, there's the light pole, the shop radio, the tower, and me in the middle like a hub. The hub of a wheel holds the spokes, the spokes hold the rim, the rim holds the road. Everything is held.
+L: delusion, derailment, loosening
+C: That sounds frightening. Are the voices still there?
+P: There's three now. The whisper and two others. They argue about me like I'm a bill they're splitting. One of them says I'm the glimmeration and the other says I'm just the static. The glimmeration is when the signal comes through clean.
+L: neologism, derailment
+C: You said "glimmeration." What does that word mean?
+P: It means glimmeration. When the light and the meaning are the same thing at the same time. There's no other word, I had to make it fit. Doctor words don't fit it.
+L: neologism, illogicality
+C: How have you been sleeping?
+P: I don't sleep, I listen. Sleeping is when they install things. I lie on the floor because the bed is too close to the ceiling and the ceiling is his floor. Floor to floor. Door to door. More, more.
+L: clanging, derailment
+C: That sounds really hard. Have you been going to work?
+P: My manager said take some time. He said it nice but his face said the other thing. Faces say the other thing a lot now. Jordan's face. Your face is mostly okay. You have a plant that's leaning toward the window and I think that's fine, plants are allowed to lean.
+L: derailment, distractibility
+C: Thank you. Marcus, have you had any thoughts of hurting yourself or anyone else?
+P: No. I don't hurt. I mean, I don't want to hurt anybody. If I knocked on his door it would just make the signal stronger. I'm staying away from doors. I'm being careful.
+L: mild_derailment
+C: I'm glad you're being careful. Have you been eating?
+P: Cereal. Out of the box. The bowls have a ring on the bottom like a target, and I don't like being looked at from the bottom.
+L: derailment
+C: I'm concerned about how things are going, and I think restarting medication would really help. Would you consider it?
+P: If it's a different one. Not the radio one. A different taste. Can it be white? White doesn't carry.
+L: illogicality
+C: We can try a different medication. I'd also like to see you again in about three weeks, and I'd like our team to check in with you by phone before then. Is that okay?
+P: Phones go through the tower. But okay, you can call my mom's phone. Hers is quieter. Hers has a case with flowers on it.
+L: derailment
+C: We'll do that. Is there anything you want me to know before you go?
+P: Just that I'm not crazy, it's that the connections are real, they're just connected to more than people think. Everything is the wheel. You can check the notebook. I brought the notebook.
+L: loosening
+#NOTE
+S: Collateral from mother: patient isolating, not sleeping, eating poorly, stopped working ~2 weeks ago. Patient reports self-discontinuing risperidone after 2-4 weeks, believing pills "tune" him to a signal network (neighbor's antennas, light pole, shop radio, cell tower). Now hears three voices that argue about him in the third person. Uses idiosyncratic term "glimmeration." Sleeps on floor to avoid installations through ceiling. Denies SI/HI, denies intent to confront neighbor; describes avoidance.
+O: Disheveled, poor hygiene, mild psychomotor agitation, distractible (comments on objects in room). Speech with marked derailment, loosening of associations, occasional clang associations and a neologism; partially redirectable. Systematized persecutory delusions. Brought notebook of diagrams. Insight poor; accepts treatment conditionally.
+A: First-episode schizophrenia spectrum disorder, acute exacerbation in the context of medication nonadherence. Severity markedly increased since last visit.
+P: Start aripiprazole 5 mg daily (patient preference to switch). CSC outreach phone check-in within 1 week via mother's phone. Discuss long-acting injectable at next visit. Lower threshold for higher level of care. Follow-up 3 weeks.
+#MEDS
+2026-01-12 | Melatonin | 3 mg | nightly at bedtime
+2026-02-09 | Risperidone | 1 mg | once nightly (self-discontinued ~2026-02-23)
+2026-03-09 | Aripiprazole | 5 mg | once daily
+#END
+
+#ENCOUNTER n=4 date=2026-03-30 phase=severe_acute_psychosis tald_derailment=4 panss_p2=7 panss_p3=6
+C: Marcus, it's good to see you. Your mom brought you in today. Can you tell me how you've been?
+P: Been. Been been. The been is in the walls since Tuesday, or since the white pill, the white pill didn't carry but it carried something. Mom drove the car the long way, the long way is the safe way. I came on the safe way.
+L: perseveration, derailment, incoherence_partial
+C: Have you been taking the aripiprazole?
+P: The aripip. The arrow pip. Arrows go to the hub and the hub is me and pip is a seed and the seed is under the floor where the geshinker sleeps. I put the pills in the geshinker so they would grow somewhere else.
+L: clanging, neologism, incoherence
+C: What is the geshinker?
+P: It's the box. The heat box. Under the window that breathes. You put your hands on it in winter. It's the geshinker.
+L: neologism, word_approximation
+C: The radiator?
+P: Radiator. Radiator radiates the radio. That's what I'm saying. That's the whole thing I'm saying.
+L: clanging, echolalia_partial
+C: How have you been sleeping, Marcus?
+P: Sleep is a road. I don't, the spokes, the, the. I lost it. What was the. I lost the.
+L: blocking
+C: That's okay. I asked about sleep.
+P: No sleep. The three of them do shifts now, like the shop, Tuesday Thursday Saturday, and the glimmeration comes through on all the shifts so there's no gap in the hum. Gap in the hum. Gap in the hum.
+L: perseveration, neologism
+C: Do you know what day it is today?
+P: It's a Monday shape. It's the thirtieth of the March of the tower. My time vessel stopped. I took it off because it was counting at me.
+L: word_approximation, derailment
+C: Your time vessel, you mean your watch?
+P: The wrist one. It counts at you. Everything counts at you if you let it, that's the math, my calc teacher said, calculus, calculate, cul-de-sac, my mom lived on a cul-de-sac before, before the seed.
+L: clanging, flight_of_ideas, incoherence
+C: Marcus, have you had any thoughts of hurting yourself?
+P: No hurt. The voices say walk into the water so the signal is wet and can't carry, but I don't do it, I stay dry, I say dry dry dry. I don't want the water.
+L: perseveration, command_hallucination
+C: Thank you for telling me that. That's really important. Have the voices told you to do anything else?
+P: To take the paperskate and write the arrows on the wall so it's on the outside. Outside is safer. Mom was mad about the wall. Wall mall ball. I wrote on the wall.
+L: word_approximation, clanging
+C: Your mom mentioned you haven't been eating much. Is that right?
+P: Food has the ring. The ring is the target. Target store, store the food, food vessel is empty but that's, that's on purpose, empty doesn't receive.
+L: word_approximation, clanging, incoherence
+C: Marcus, I'm worried about your safety right now, especially with the voices telling you to go into the water. I think the best thing would be to stay in the hospital for a little while where you can rest and be safe. What do you think?
+P: Hospital. Hospital has no tower? If it has no tower. If it's quiet. The hospital is a white pill building. Okay. Okay if mom comes. Can mom come. Mom come, mom come.
+L: perseveration, partial_coherence
+C: Yes, your mom can come with you, and she can visit. You've done a really good job telling me what's happening today.
+P: Okay. I'm tired of the hub. I want to be a spoke. Just one spoke. Is that a thing you can do?
+L: loosening
+#NOTE
+S: Brought by mother. Per collateral: has not slept more than 1-2 hrs/night for a week, minimal oral intake, wrote diagrams on bedroom wall, hid aripiprazole tablets inside the radiator. Patient endorses three voices in continuous "shifts" and new command hallucinations to "walk into the water," which he reports resisting. Denies intent to act. Disoriented to day of week.
+O: Disheveled, weight loss evident, poor eye contact, internally preoccupied, frequently pausing mid-sentence. Speech largely incoherent: frequent neologisms ("geshinker," "glimmeration"), word approximations ("time vessel," "paperskate," "food vessel"), clang associations, perseveration, thought blocking, and echolalic fragments. Brief moments of goal-directed speech when discussing hospital and mother. Insight absent; agrees to voluntary admission.
+A: Schizophrenia spectrum disorder, severe acute psychosis with command auditory hallucinations, nonadherence, poor self-care. Risk of harm elevated (command AVH re: water, poor intake).
+P: Voluntary inpatient psychiatric admission today. Communicate with inpatient team re: nonadherence and plan for long-acting injectable. Mother to accompany. CSC team to follow during admission.
+#MEDS
+2026-01-12 | Melatonin | 3 mg | nightly at bedtime
+2026-03-09 | Aripiprazole | 5 mg | once daily (nonadherent; tablets concealed)
+#END

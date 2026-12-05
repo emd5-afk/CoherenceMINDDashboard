@@ -1,0 +1,243 @@
+{
+ "overview": {
+  "basicInfoCard": {
+   "name": "Dana Whitfield",
+   "ethnicity": "Black",
+   "gender": "Female",
+   "age": 34,
+   "income": "Not recorded",
+   "occupation": "Graphic designer",
+   "generation": "Not recorded"
+  },
+  "infoCards": [
+   {
+    "icon": "history",
+    "overviewHeadTitle": "Synthetic Record",
+    "cardContent": {
+     "folded": "Synthetic patient for coherence-pipeline testing; not real patient speech.",
+     "expanded": "ALL CONTENT IS SYNTHETIC. Patient, events, notes and medications are invented. Severity labels are the author's intent when writing, not clinician ratings. Use for pipeline testing and demos, not for validating clinical accuracy."
+    }
+   },
+   {
+    "icon": "history",
+    "overviewHeadTitle": "Medical History",
+    "cardContent": {
+     "folded": "Bipolar I disorder: euthymic -> hypomanic -> manic with psychotic features over 3 encounters",
+     "expanded": "Bipolar I disorder: euthymic -> hypomanic -> manic with psychotic features over 3 encounters"
+    }
+   },
+   {
+    "icon": "history",
+    "overviewHeadTitle": "Sessions Recap",
+    "cardContent": {
+     "folded": "3 encounters, 2026-02-03 to 2026-03-10; trajectory worsening.",
+     "expanded": "Dana Whitfield is a 34-year-old graphic designer with bipolar I disorder on lithium maintenance, with a prior manic hospitalization in 2022 after stopping lithium. Side-effect concerns lead to partial then full nonadherence and escalation to mania with flight of ideas, clanging and distractible speech."
+    }
+   }
+  ],
+  "clinicalHistory": {
+   "physical": "Not recorded",
+   "psychological": "Bipolar I disorder: euthymic -> hypomanic -> manic with psychotic features over 3 encounters"
+  }
+ },
+ "insights": [],
+ "last_encounter": [],
+ "survey_raw": [],
+ "suggest_activity": [],
+ "passive_data_raw": [],
+ "session_subjective_info": [
+  {
+   "encounter_id": 1,
+   "encounter_date": "2026-02-03",
+   "transcript": [
+    {
+     "clinician": "Hi Dana, nice to see you again. How have things been since our last visit?",
+     "patient": "Pretty steady, honestly. Work is busy, we have a rebrand for a credit union due at the end of the month, but it's the normal kind of busy. I'm sleeping about seven hours. I've been walking the dog in the mornings before work, which helps."
+    },
+    {
+     "clinician": "That's good to hear. How's your mood been, on a scale of one to ten?",
+     "patient": "Maybe a six. Which for me is good. I've learned to be suspicious of eights and nines."
+    },
+    {
+     "clinician": "That's a really useful insight. Have you noticed any of your early warning signs?",
+     "patient": "Not really. The big ones for me are sleep dropping, spending money, and starting three new projects at once. None of that is happening. My sister checks in too, she's pretty good at noticing before I do."
+    },
+    {
+     "clinician": "How are you doing with the lithium?",
+     "patient": "I'm taking it. I'll be honest, I've been thinking about asking to come off it, or at least lower it. I've gained about twelve pounds since last spring and my hands shake a little when I'm doing detail work. As a designer that's a problem. And I feel kind of flat. Like, I'm stable, but the color's turned down."
+    },
+    {
+     "clinician": "Those are really valid concerns. Can you tell me more about the flatness?",
+     "patient": "It's like I can still do the work, and do it well, but I don't get that spark where an idea just lands. I used to have that all the time. Some of it was probably the illness, I know. But some of it was me. I miss it."
+    },
+    {
+     "clinician": "That makes a lot of sense. What happened the last time you stopped lithium?",
+     "patient": "That was 2022. I stopped it on my own, felt great for maybe a month, and then I ended up in the hospital for two weeks. I maxed out two credit cards and quit a job over email at three in the morning. So I know. I'm not saying stop. I'm asking if there's something in between."
+    },
+    {
+     "clinician": "I really appreciate you bringing this to me instead of stopping on your own. Let's look at your levels and talk about options, including adjusting the dose or the timing.",
+     "patient": "That would be great. Could I take it all at night? I read that might help with the tremor during the day."
+    },
+    {
+     "clinician": "That's something we can try. How's your relationship with your partner?",
+     "patient": "Good. Ray's been supportive. He's the one who pointed out I'd been quieter lately, which is part of why I wanted to bring up the flatness."
+    },
+    {
+     "clinician": "Any alcohol or other substances?",
+     "patient": "A glass of wine maybe twice a week. Nothing else."
+    },
+    {
+     "clinician": "Any thoughts of hurting yourself?",
+     "patient": "No. None."
+    },
+    {
+     "clinician": "Okay. Let's check a lithium level and kidney and thyroid labs, move the dose to nighttime, and plan to see each other in three weeks.",
+     "patient": "Sounds good. Thank you for taking it seriously."
+    }
+   ],
+   "medication": [
+    {
+     "date": "2024-06-10",
+     "medication": "Lithium carbonate",
+     "dosage": "900 mg",
+     "frequency": "once daily at bedtime (consolidated 2026-02-03)"
+    }
+   ],
+   "clinical_note": "**Subjective:**  \n34-year-old female graphic designer with bipolar I disorder (last manic episode with hospitalization 2022 after self-discontinuing lithium). Reports euthymic mood (~6/10), sleep ~7 hrs, no early warning signs (sleep reduction, spending, multiple new projects). Concerns re: lithium side effects: 12-lb weight gain, fine tremor affecting detail work, emotional \"flatness.\" Requests dose adjustment rather than discontinuation. Supportive partner and sister. Alcohol ~2 glasses wine/week. Denies SI.\n\n**Objective:**  \nWell groomed, pleasant, good eye contact. Speech normal rate and volume, linear and goal-directed. Mood \"pretty steady,\" affect euthymic, mildly constricted. Fine postural tremor bilaterally. Insight and judgment good.\n\n**Assessment:**  \nBipolar I disorder, currently euthymic, on maintenance lithium with tolerability concerns.\n\n**Plan:**  \nLithium level, BMP, TSH. Consolidate lithium 900 mg to qHS dosing. Discuss risks of discontinuation (prior relapse). Follow-up 3 weeks."
+  },
+  {
+   "encounter_id": 2,
+   "encounter_date": "2026-02-24",
+   "transcript": [
+    {
+     "clinician": "Hi Dana. How have things been the past few weeks?",
+     "patient": "Honestly, really good, better than good, I finished the credit union rebrand early and they loved it, and then I pitched them a second campaign that wasn't even in the contract, a whole series of posters about saving that look like old travel posters, like \"Visit Your Future,\" and they want it. So that's happening. Sorry, I'm talking fast. Ray says I'm talking fast."
+    },
+    {
+     "clinician": "That's great news about the project. How has your sleep been?",
+     "patient": "Five hours, maybe four. But I wake up totally rested, which is the weird part, I just pop up at four thirty and the ideas are already there waiting, like they were up before me. I've been using the early hours to work on my own stuff, I started a ceramics thing, I'm building a website for it, and I'm learning Portuguese, because Ray and I are maybe going to Lisbon in the fall."
+    },
+    {
+     "clinician": "That's a lot of new projects. Have you been taking the lithium?",
+     "patient": "Mostly. I skipped some nights because if I take it at night I feel foggy at five a.m. and five a.m. is my best time now. So maybe every other night. I know, I know. But the tremor is better, see, look, my hands are steady. Steady hands, steady ready. I can do the fine line work again."
+    },
+    {
+     "clinician": "I'm glad the tremor's better. I'm a little concerned about skipping doses though, especially given what happened in 2022.",
+     "patient": "Totally, and I hear you, and I'm watching it, I promise. This isn't 2022. In 2022 I wasn't sleeping at all and I was buying things. I've only bought, okay, I bought a pottery wheel, but that's for the business. It's an investment. A wheel is the oldest invention, basically. Well, maybe after fire. Fire and wheels and pottery are all kind of the same story, if you think about it, humans making things go round."
+    },
+    {
+     "clinician": "How much was the pottery wheel?",
+     "patient": "Fourteen hundred. Plus the kiln, which I haven't bought yet, but I put a deposit down. It's fine, we have savings. Ray's a little stressed about it."
+    },
+    {
+     "clinician": "How's your mood, on that one to ten scale?",
+     "patient": "Eight. Maybe eight and a half. You told me to be suspicious of eights, I remember, I'm being suspicious. But it's also possible I'm just finally happy. People are allowed to be happy."
+    },
+    {
+     "clinician": "Absolutely. Have you felt irritable at all?",
+     "patient": "Only with slow people. Like at work, the account manager takes forever to get to the point, and I'm already three slides ahead in my head. I snapped at him in a meeting. I apologized, though. Mostly."
+    },
+    {
+     "clinician": "Have you noticed your thoughts going faster than you can say them?",
+     "patient": "Kind of all the time? It's like having twelve tabs open, but they're all good tabs. Like right now I'm noticing your bookshelf is organized by color, which is a design choice, and I like it, but it means you can't find anything by author, and that's interesting, that's like a metaphor for something. Sorry. What was the question?"
+    },
+    {
+     "clinician": "About your thoughts going fast. Any thoughts of hurting yourself?",
+     "patient": "No, no, the opposite. I want to live forever right now."
+    },
+    {
+     "clinician": "Dana, I think some of what you're describing, less sleep, more energy, new projects, spending, missed doses, are your early warning signs. I'd like to get you back on lithium every night and add a low dose of something to help with sleep. Would you be willing?",
+     "patient": "Okay. Yeah. Okay. I don't want to lose the posters. Can I finish the posters? If I promise to sleep?"
+    },
+    {
+     "clinician": "Let's focus on sleep first. I'd like to see you in two weeks, and I'd like you to let Ray or your sister help you track your sleep.",
+     "patient": "Ray's going to love that. Fine. Two weeks. I'll bring you a mug."
+    }
+   ],
+   "medication": [
+    {
+     "date": "2024-06-10",
+     "medication": "Lithium carbonate",
+     "dosage": "900 mg",
+     "frequency": "once daily at bedtime (partial adherence)"
+    },
+    {
+     "date": "2026-02-24",
+     "medication": "Quetiapine",
+     "dosage": "50 mg",
+     "frequency": "once nightly for sleep"
+    }
+   ],
+   "clinical_note": "**Subjective:**  \nReports elevated mood (8-8.5/10), decreased need for sleep (4-5 hrs, feels rested), increased goal-directed activity (unsolicited second campaign pitch, new ceramics business, website, learning Portuguese), spending (~$1,400 pottery wheel + kiln deposit), irritability with coworkers. Partial lithium nonadherence (~every other night) since dose moved to bedtime. Partner concerned about spending. Denies SI.\n\n**Objective:**  \nBrightly dressed, animated. Speech rapid, pressured, mildly tangential with occasional clang association; distractible by environmental stimuli (bookshelf), redirectable. Mood \"really good,\" affect expansive. No psychotic features. Insight partial.\n\n**Assessment:**  \nBipolar I disorder, current episode hypomanic, in context of partial lithium nonadherence. Risk of progression to mania.\n\n**Plan:**  \nResume nightly lithium 900 mg, check level. Add quetiapine 50 mg qHS for sleep. Sleep log with partner/sister. Follow-up 2 weeks; crisis plan reviewed with patient."
+  },
+  {
+   "encounter_id": 3,
+   "encounter_date": "2026-03-10",
+   "transcript": [
+    {
+     "clinician": "Dana, thanks for coming in. Ray called and mentioned he was worried. How are you doing?",
+     "patient": "Ray is a ray, a ray of sunshine, a ray of light, and light travels faster than sound, which is why nobody can keep up with me right now, it's physics, it's not my fault, I tried to explain it to him at the kitchen table at three in the morning and he cried, which, I love him, but tears are just salt water and the ocean is salt water and we're going to Lisbon, it's on the ocean."
+    },
+    {
+     "clinician": "It sounds like a lot is happening. How much have you been sleeping?",
+     "patient": "Sleep is for people who don't have a mission. I sleep like an hour, two hours, I lie down and the ideas come in like birds landing on a wire, one, two, three, a whole flock, and you can't sleep with a flock, so I get up and I draw them. Two hundred drawings this week. Two hundred. That's a gallery show. I called a gallery."
+    },
+    {
+     "clinician": "Have you been taking the lithium and the quetiapine?",
+     "patient": "The lithium is a metal, it's element three, it's in batteries, I don't need a battery, I am the battery. I flushed them. Not to be dramatic. It was a ceremony. Ceremony, ceramic, I'm doing a ceramic ceremony at the show, that's the title, write that down."
+    },
+    {
+     "clinician": "You flushed your medications.",
+     "patient": "Medication, meditation, I'm meditating on it. No. Yes. I flushed them on, I think it was Thursday. Thursday is Thor's day, thunder, which is fitting, because I'm loud right now, I know I'm loud. Is that a new lamp? That lamp is a great lamp. Who did your lighting?"
+    },
+    {
+     "clinician": "Dana, I want to make sure I understand what's been happening. Have you been going to work?",
+     "patient": "I quit. I sent an email to the whole company, the whole company, explaining the new vision, which is that the credit union posters are actually the beginning of a movement about time and money and the future, Visit Your Future, I trademarked it, I'm going to be on, there's a podcast, it's going to be big, money is time and time is a river and rivers go to the ocean, Lisbon."
+    },
+    {
+     "clinician": "How about spending? Ray mentioned some concerns.",
+     "patient": "Investments. I bought the kiln, I bought a second kiln because one kiln is a hobby and two kilns is a business, and the plane tickets, two to Lisbon, first class, because when you go to the future you don't go in coach. Coach, couch, I haven't sat on a couch in days."
+    },
+    {
+     "clinician": "Are you hearing or seeing anything unusual, or getting messages others might not?",
+     "patient": "Not hearing, receiving. Billboards are talking to me in a design way, like, the fonts are choosing me. There was a sign on the highway in my font, my font, the one I made in 2019, and that's not a coincidence, that's a sign, a literal sign. Get it? A sign sign. Ha. Your tie has a font on it. Did you know ties started in Croatia?"
+    },
+    {
+     "clinician": "Dana, have you had any thoughts of hurting yourself or anyone else?",
+     "patient": "No, no, the opposite, I want to help everyone, I want to give everyone a poster. I gave my neighbor my car keys because she needed a car more than me, it's called generosity, it's called flow, flow like water, water like Lisbon."
+    },
+    {
+     "clinician": "You gave away your car keys?",
+     "patient": "Keys open doors and I'm opening doors, metaphorically and car-wise. She'll give it back. Probably. Doors, drawers, I drew drawers, I drew two hundred drawings."
+    },
+    {
+     "clinician": "I'm really concerned about you. You're not sleeping, you've stopped your medication, and you're making big decisions that could be hard to undo. I think you need more support right now than we can give in clinic. I'd like you to consider going to the hospital.",
+     "patient": "The hospital. That's where they slow everything down. I don't want slow. Slow is gray. But Ray cried. Ray never cries. Ray cried at the kitchen table. Okay. Okay. If Ray comes. Can Ray come?"
+    },
+    {
+     "clinician": "Yes. He's in the waiting room and he can come with you.",
+     "patient": "Okay. But I'm bringing my sketchbook. The future doesn't stop just because I'm in a building."
+    }
+   ],
+   "medication": [
+    {
+     "date": "2024-06-10",
+     "medication": "Lithium carbonate",
+     "dosage": "900 mg",
+     "frequency": "once daily at bedtime (discontinued by patient ~2026-03-05)"
+    },
+    {
+     "date": "2026-02-24",
+     "medication": "Quetiapine",
+     "dosage": "50 mg",
+     "frequency": "once nightly (discontinued by patient ~2026-03-05)"
+    }
+   ],
+   "clinical_note": "**Subjective:**  \nCollateral from partner: ~1-2 hrs sleep/night for >1 week, flushed lithium and quetiapine (~5 days ago), resigned from job via company-wide email, purchased second kiln and first-class tickets to Lisbon, gave car keys to neighbor. Patient endorses decreased need for sleep, racing thoughts, grandiose plans (gallery show, trademark, podcast, \"movement\"), and referential experiences (highway signage \"in my font\"). Denies AVH, SI, HI.\n\n**Objective:**  \nDisheveled but brightly dressed, psychomotor agitation, intrusive. Speech markedly pressured, loud, difficult to interrupt. Flight of ideas with frequent clang associations (ceremony/ceramic, coach/couch, keys/doors/drawers) and marked distractibility to environmental stimuli. Mood euphoric with irritable edges; affect expansive and labile. Grandiose and referential thinking, not fully systematized. Insight minimal; agrees to voluntary admission with partner present.\n\n**Assessment:**  \nBipolar I disorder, current episode manic, severe, with mood-congruent psychotic features (referential ideation), following medication discontinuation. Significant financial and occupational harm.\n\n**Plan:**  \nVoluntary inpatient admission. Inpatient team to restart lithium with level monitoring and add antipsychotic. Partner involvement in discharge planning. Address financial protection steps with partner."
+  }
+ ],
+ "metadata": {
+  "synthetic": true,
+  "source": "SYN-P02_dana_annotated.txt"
+ }
+}

@@ -1,0 +1,1218 @@
+{
+ "patient_id": "SYN-P02",
+ "patient_name": "Dana Whitfield",
+ "synthetic": true,
+ "encounters": {
+  "2026-02-03": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.7032,
+   "static_mean": 0.7403,
+   "shuffled_baseline_mean": 0.6979,
+   "shuffles": {
+    "n": 20,
+    "beaten": 16,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 0.0,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "euthymic",
+   "turns": [
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Pretty steady, honestly.",
+       "score": null,
+       "static": 0.8329,
+       "words": 3
+      },
+      {
+       "text": "Work is busy, we have a rebrand for a credit union due at the end of the month, but it's the normal kind of busy.",
+       "score": 0.6818,
+       "static": 0.8641,
+       "words": 25
+      },
+      {
+       "text": "I'm sleeping about seven hours.",
+       "score": 0.5606,
+       "static": 0.647,
+       "words": 5
+      },
+      {
+       "text": "I've been walking the dog in the mornings before work, which helps.",
+       "score": 0.7511,
+       "static": 0.7791,
+       "words": 12
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Maybe a six.",
+       "score": 0.712,
+       "static": 0.822,
+       "words": 3
+      },
+      {
+       "text": "Which for me is good.",
+       "score": 0.7304,
+       "static": 0.8155,
+       "words": 5
+      },
+      {
+       "text": "I've learned to be suspicious of eights and nines.",
+       "score": 0.4604,
+       "static": 0.4873,
+       "words": 9
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Not really.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "The big ones for me are sleep dropping, spending money, and starting three new projects at once.",
+       "score": 0.8376,
+       "static": 0.8747,
+       "words": 17
+      },
+      {
+       "text": "None of that is happening.",
+       "score": 0.5958,
+       "static": 0.6562,
+       "words": 5
+      },
+      {
+       "text": "My sister checks in too, she's pretty good at noticing before I do.",
+       "score": 0.8737,
+       "static": 0.8835,
+       "words": 13
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "I'm taking it.",
+       "score": 0.7125,
+       "static": 0.7309,
+       "words": 3
+      },
+      {
+       "text": "I'll be honest, I've been thinking about asking to come off it, or at least lower it.",
+       "score": 0.8596,
+       "static": 0.8926,
+       "words": 17
+      },
+      {
+       "text": "I've gained about twelve pounds since last spring and my hands shake a little when I'm doing detail work.",
+       "score": 0.8332,
+       "static": 0.839,
+       "words": 19
+      },
+      {
+       "text": "As a designer that's a problem.",
+       "score": 0.5585,
+       "static": 0.5985,
+       "words": 6
+      },
+      {
+       "text": "And I feel kind of flat.",
+       "score": 0.7926,
+       "static": 0.8071,
+       "words": 6
+      },
+      {
+       "text": "Like, I'm stable, but the color's turned down.",
+       "score": 0.7758,
+       "static": 0.7723,
+       "words": 8
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "It's like I can still do the work, and do it well, but I don't get that spark where an idea just lands.",
+       "score": 0.8285,
+       "static": 0.8308,
+       "words": 23
+      },
+      {
+       "text": "I used to have that all the time.",
+       "score": 0.7515,
+       "static": 0.778,
+       "words": 8
+      },
+      {
+       "text": "Some of it was probably the illness, I know.",
+       "score": 0.8033,
+       "static": 0.8236,
+       "words": 9
+      },
+      {
+       "text": "But some of it was me.",
+       "score": null,
+       "static": null,
+       "words": 6
+      },
+      {
+       "text": "I miss it.",
+       "score": 0.6154,
+       "static": 0.6635,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "That was 2022.",
+       "score": -0.0894,
+       "static": -0.037,
+       "words": 3
+      },
+      {
+       "text": "I stopped it on my own, felt great for maybe a month, and then I ended up in the hospital for two weeks.",
+       "score": 0.8685,
+       "static": 0.8789,
+       "words": 23
+      },
+      {
+       "text": "I maxed out two credit cards and quit a job over email at three in the morning.",
+       "score": 0.7404,
+       "static": 0.7529,
+       "words": 17
+      },
+      {
+       "text": "So I know.",
+       "score": 0.7995,
+       "static": 0.8185,
+       "words": 3
+      },
+      {
+       "text": "I'm not saying stop.",
+       "score": 0.7562,
+       "static": 0.7711,
+       "words": 4
+      },
+      {
+       "text": "I'm asking if there's something in between.",
+       "score": 0.6702,
+       "static": 0.6808,
+       "words": 7
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "That would be great.",
+       "score": 0.6793,
+       "static": 0.7336,
+       "words": 4
+      },
+      {
+       "text": "Could I take it all at night?",
+       "score": 0.5946,
+       "static": 0.6311,
+       "words": 7
+      },
+      {
+       "text": "I read that might help with the tremor during the day.",
+       "score": 0.754,
+       "static": 0.7652,
+       "words": 11
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Good.",
+       "score": 0.7859,
+       "static": 0.8155,
+       "words": 1
+      },
+      {
+       "text": "Ray's been supportive.",
+       "score": 0.4508,
+       "static": 0.4862,
+       "words": 3
+      },
+      {
+       "text": "He's the one who pointed out I'd been quieter lately, which is part of why I wanted to bring up the flatness.",
+       "score": 0.786,
+       "static": 0.7967,
+       "words": 22
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "A glass of wine maybe twice a week.",
+       "score": 0.7563,
+       "static": 0.7683,
+       "words": 8
+      },
+      {
+       "text": "Nothing else.",
+       "score": null,
+       "static": null,
+       "words": 2
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "No.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "None.",
+       "score": null,
+       "static": null,
+       "words": 1
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Sounds good.",
+       "score": 0.7666,
+       "static": 0.784,
+       "words": 2
+      },
+      {
+       "text": "Thank you for taking it seriously.",
+       "score": 0.8548,
+       "static": 0.8647,
+       "words": 6
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  },
+  "2026-02-24": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.6621,
+   "static_mean": 0.6974,
+   "shuffled_baseline_mean": 0.6578,
+   "shuffles": {
+    "n": 20,
+    "beaten": 15,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 1.5,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "hypomanic",
+   "turns": [
+    {
+     "labels": [
+      "pressured_speech",
+      "mild_tangentiality"
+     ],
+     "sentences": [
+      {
+       "text": "Honestly, really good, better than good, I finished the credit union rebrand early and they loved it, and then I pitched them a second campaign that wasn't even in the contract, a whole series of posters about saving that look like old travel posters, like \"Visit Your Future,\" and they want it.",
+       "score": null,
+       "static": 0.9071,
+       "words": 52
+      },
+      {
+       "text": "So that's happening.",
+       "score": 0.5419,
+       "static": 0.6531,
+       "words": 3
+      },
+      {
+       "text": "Sorry, I'm talking fast.",
+       "score": 0.7134,
+       "static": 0.8477,
+       "words": 4
+      },
+      {
+       "text": "Ray says I'm talking fast.",
+       "score": 0.741,
+       "static": 0.7702,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [
+      "pressured_speech",
+      "multiple_new_projects"
+     ],
+     "sentences": [
+      {
+       "text": "Five hours, maybe four.",
+       "score": 0.6681,
+       "static": 0.7824,
+       "words": 4
+      },
+      {
+       "text": "But I wake up totally rested, which is the weird part, I just pop up at four thirty and the ideas are already there waiting, like they were up before me.",
+       "score": 0.8471,
+       "static": 0.8984,
+       "words": 31
+      },
+      {
+       "text": "I've been using the early hours to work on my own stuff, I started a ceramics thing, I'm building a website for it, and I'm learning Portuguese, because Ray and I are maybe going to Lisbon in the fall.",
+       "score": 0.8652,
+       "static": 0.8822,
+       "words": 39
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging_mild",
+      "tangentiality"
+     ],
+     "sentences": [
+      {
+       "text": "Mostly.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "I skipped some nights because if I take it at night I feel foggy at five a.m.",
+       "score": 0.6921,
+       "static": 0.7194,
+       "words": 18
+      },
+      {
+       "text": "and five a.m.",
+       "score": 0.3621,
+       "static": 0.3199,
+       "words": 4
+      },
+      {
+       "text": "is my best time now.",
+       "score": 0.7187,
+       "static": 0.7759,
+       "words": 5
+      },
+      {
+       "text": "So maybe every other night.",
+       "score": 0.845,
+       "static": 0.8419,
+       "words": 5
+      },
+      {
+       "text": "I know, I know.",
+       "score": 0.7406,
+       "static": 0.8041,
+       "words": 4
+      },
+      {
+       "text": "But the tremor is better, see, look, my hands are steady.",
+       "score": 0.7083,
+       "static": 0.7689,
+       "words": 11
+      },
+      {
+       "text": "Steady hands, steady ready.",
+       "score": 0.6901,
+       "static": 0.718,
+       "words": 4
+      },
+      {
+       "text": "I can do the fine line work again.",
+       "score": 0.7011,
+       "static": 0.7535,
+       "words": 8
+      }
+     ]
+    },
+    {
+     "labels": [
+      "tangentiality",
+      "mild_derailment"
+     ],
+     "sentences": [
+      {
+       "text": "Totally, and I hear you, and I'm watching it, I promise.",
+       "score": 0.8298,
+       "static": 0.8536,
+       "words": 11
+      },
+      {
+       "text": "This isn't 2022.",
+       "score": -0.0356,
+       "static": -0.0174,
+       "words": 3
+      },
+      {
+       "text": "In 2022 I wasn't sleeping at all and I was buying things.",
+       "score": 0.726,
+       "static": 0.7244,
+       "words": 12
+      },
+      {
+       "text": "I've only bought, okay, I bought a pottery wheel, but that's for the business.",
+       "score": 0.6522,
+       "static": 0.7358,
+       "words": 14
+      },
+      {
+       "text": "It's an investment.",
+       "score": 0.3729,
+       "static": 0.3927,
+       "words": 3
+      },
+      {
+       "text": "A wheel is the oldest invention, basically.",
+       "score": 0.5629,
+       "static": 0.6048,
+       "words": 7
+      },
+      {
+       "text": "Well, maybe after fire.",
+       "score": 0.7633,
+       "static": 0.7885,
+       "words": 4
+      },
+      {
+       "text": "Fire and wheels and pottery are all kind of the same story, if you think about it, humans making things go round.",
+       "score": 0.8587,
+       "static": 0.8757,
+       "words": 22
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Fourteen hundred.",
+       "score": 0.3519,
+       "static": 0.3803,
+       "words": 2
+      },
+      {
+       "text": "Plus the kiln, which I haven't bought yet, but I put a deposit down.",
+       "score": 0.5335,
+       "static": 0.5374,
+       "words": 14
+      },
+      {
+       "text": "It's fine, we have savings.",
+       "score": 0.6426,
+       "static": 0.6387,
+       "words": 5
+      },
+      {
+       "text": "Ray's a little stressed about it.",
+       "score": 0.6906,
+       "static": 0.7323,
+       "words": 6
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Eight.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "Maybe eight and a half.",
+       "score": 0.8303,
+       "static": 0.8485,
+       "words": 5
+      },
+      {
+       "text": "You told me to be suspicious of eights, I remember, I'm being suspicious.",
+       "score": 0.6445,
+       "static": 0.6751,
+       "words": 13
+      },
+      {
+       "text": "But it's also possible I'm just finally happy.",
+       "score": 0.8442,
+       "static": 0.877,
+       "words": 8
+      },
+      {
+       "text": "People are allowed to be happy.",
+       "score": 0.8144,
+       "static": 0.841,
+       "words": 6
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Only with slow people.",
+       "score": 0.785,
+       "static": 0.7884,
+       "words": 4
+      },
+      {
+       "text": "Like at work, the account manager takes forever to get to the point, and I'm already three slides ahead in my head.",
+       "score": 0.8711,
+       "static": 0.8803,
+       "words": 22
+      },
+      {
+       "text": "I snapped at him in a meeting.",
+       "score": 0.5637,
+       "static": 0.58,
+       "words": 7
+      },
+      {
+       "text": "I apologized, though.",
+       "score": 0.2918,
+       "static": 0.3404,
+       "words": 3
+      },
+      {
+       "text": "Mostly.",
+       "score": null,
+       "static": null,
+       "words": 1
+      }
+     ]
+    },
+    {
+     "labels": [
+      "distractibility",
+      "flight_of_ideas_mild"
+     ],
+     "sentences": [
+      {
+       "text": "Kind of all the time?",
+       "score": 0.8552,
+       "static": 0.8619,
+       "words": 5
+      },
+      {
+       "text": "It's like having twelve tabs open, but they're all good tabs.",
+       "score": 0.7105,
+       "static": 0.7412,
+       "words": 11
+      },
+      {
+       "text": "Like right now I'm noticing your bookshelf is organized by color, which is a design choice, and I like it, but it means you can't find anything by author, and that's interesting, that's like a metaphor for something.",
+       "score": 0.8164,
+       "static": 0.8355,
+       "words": 38
+      },
+      {
+       "text": "Sorry.",
+       "score": 0.6131,
+       "static": 0.6748,
+       "words": 1
+      },
+      {
+       "text": "What was the question?",
+       "score": 0.5525,
+       "static": 0.5737,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "No, no, the opposite.",
+       "score": 0.4416,
+       "static": 0.4608,
+       "words": 4
+      },
+      {
+       "text": "I want to live forever right now.",
+       "score": 0.8108,
+       "static": 0.8289,
+       "words": 7
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Okay.",
+       "score": 0.6954,
+       "static": 0.7434,
+       "words": 1
+      },
+      {
+       "text": "Yeah.",
+       "score": 0.635,
+       "static": 0.6668,
+       "words": 1
+      },
+      {
+       "text": "Okay.",
+       "score": 0.7299,
+       "static": 0.7434,
+       "words": 1
+      },
+      {
+       "text": "I don't want to lose the posters.",
+       "score": 0.7436,
+       "static": 0.7664,
+       "words": 7
+      },
+      {
+       "text": "Can I finish the posters?",
+       "score": 0.5313,
+       "static": 0.5602,
+       "words": 5
+      },
+      {
+       "text": "If I promise to sleep?",
+       "score": 0.6935,
+       "static": 0.7107,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Ray's going to love that.",
+       "score": 0.7619,
+       "static": 0.7705,
+       "words": 5
+      },
+      {
+       "text": "Fine.",
+       "score": 0.6164,
+       "static": 0.6363,
+       "words": 1
+      },
+      {
+       "text": "Two weeks.",
+       "score": 0.5338,
+       "static": 0.5573,
+       "words": 2
+      },
+      {
+       "text": "I'll bring you a mug.",
+       "score": 0.597,
+       "static": 0.6144,
+       "words": 5
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  },
+  "2026-03-10": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.5735,
+   "static_mean": 0.6208,
+   "shuffled_baseline_mean": 0.5706,
+   "shuffles": {
+    "n": 20,
+    "beaten": 14,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 3.0,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "manic",
+   "turns": [
+    {
+     "labels": [
+      "flight_of_ideas",
+      "clanging",
+      "pressured_speech"
+     ],
+     "sentences": [
+      {
+       "text": "Ray is a ray, a ray of sunshine, a ray of light, and light travels faster than sound, which is why nobody can keep up with me right now, it's physics, it's not my fault, I tried to explain it to him at the kitchen table at three in the morning and he cried, which, I love him, but tears are just salt water and the ocean is salt water and we're going to Lisbon, it's on the ocean.",
+       "score": null,
+       "static": 0.8671,
+       "words": 79
+      }
+     ]
+    },
+    {
+     "labels": [
+      "flight_of_ideas",
+      "pressured_speech",
+      "grandiosity"
+     ],
+     "sentences": [
+      {
+       "text": "Sleep is for people who don't have a mission.",
+       "score": 0.6374,
+       "static": 0.7454,
+       "words": 9
+      },
+      {
+       "text": "I sleep like an hour, two hours, I lie down and the ideas come in like birds landing on a wire, one, two, three, a whole flock, and you can't sleep with a flock, so I get up and I draw them.",
+       "score": 0.8439,
+       "static": 0.8481,
+       "words": 42
+      },
+      {
+       "text": "Two hundred drawings this week.",
+       "score": 0.4941,
+       "static": 0.5955,
+       "words": 5
+      },
+      {
+       "text": "Two hundred.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "That's a gallery show.",
+       "score": 0.3448,
+       "static": 0.3884,
+       "words": 4
+      },
+      {
+       "text": "I called a gallery.",
+       "score": 0.724,
+       "static": 0.557,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "flight_of_ideas",
+      "grandiosity"
+     ],
+     "sentences": [
+      {
+       "text": "The lithium is a metal, it's element three, it's in batteries, I don't need a battery, I am the battery.",
+       "score": 0.3636,
+       "static": 0.5033,
+       "words": 20
+      },
+      {
+       "text": "I flushed them.",
+       "score": 0.224,
+       "static": 0.3637,
+       "words": 3
+      },
+      {
+       "text": "Not to be dramatic.",
+       "score": 0.4128,
+       "static": 0.5063,
+       "words": 4
+      },
+      {
+       "text": "It was a ceremony.",
+       "score": 0.3476,
+       "static": 0.396,
+       "words": 4
+      },
+      {
+       "text": "Ceremony, ceramic, I'm doing a ceramic ceremony at the show, that's the title, write that down.",
+       "score": 0.6648,
+       "static": 0.6055,
+       "words": 16
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "distractibility",
+      "flight_of_ideas"
+     ],
+     "sentences": [
+      {
+       "text": "Medication, meditation, I'm meditating on it.",
+       "score": 0.4277,
+       "static": 0.4733,
+       "words": 6
+      },
+      {
+       "text": "No.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "Yes.",
+       "score": 0.4952,
+       "static": 0.6756,
+       "words": 1
+      },
+      {
+       "text": "I flushed them on, I think it was Thursday.",
+       "score": 0.6856,
+       "static": 0.7323,
+       "words": 9
+      },
+      {
+       "text": "Thursday is Thor's day, thunder, which is fitting, because I'm loud right now, I know I'm loud.",
+       "score": 0.7435,
+       "static": 0.8087,
+       "words": 17
+      },
+      {
+       "text": "Is that a new lamp?",
+       "score": 0.5377,
+       "static": 0.6067,
+       "words": 5
+      },
+      {
+       "text": "That lamp is a great lamp.",
+       "score": 0.566,
+       "static": 0.5769,
+       "words": 6
+      },
+      {
+       "text": "Who did your lighting?",
+       "score": 0.5342,
+       "static": 0.4906,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [
+      "flight_of_ideas",
+      "grandiosity",
+      "derailment"
+     ],
+     "sentences": [
+      {
+       "text": "I quit.",
+       "score": 0.3757,
+       "static": 0.5045,
+       "words": 2
+      },
+      {
+       "text": "I sent an email to the whole company, the whole company, explaining the new vision, which is that the credit union posters are actually the beginning of a movement about time and money and the future, Visit Your Future, I trademarked it, I'm going to be on, there's a podcast, it's going to be big, money is time and time is a river and rivers go to the ocean, Lisbon.",
+       "score": 0.7866,
+       "static": 0.8534,
+       "words": 70
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "grandiosity"
+     ],
+     "sentences": [
+      {
+       "text": "Investments.",
+       "score": 0.2502,
+       "static": 0.3219,
+       "words": 1
+      },
+      {
+       "text": "I bought the kiln, I bought a second kiln because one kiln is a hobby and two kilns is a business, and the plane tickets, two to Lisbon, first class, because when you go to the future you don't go in coach.",
+       "score": 0.6462,
+       "static": 0.6542,
+       "words": 42
+      },
+      {
+       "text": "Coach, couch, I haven't sat on a couch in days.",
+       "score": 0.6289,
+       "static": 0.6728,
+       "words": 10
+      }
+     ]
+    },
+    {
+     "labels": [
+      "ideas_of_reference",
+      "clanging",
+      "distractibility"
+     ],
+     "sentences": [
+      {
+       "text": "Not hearing, receiving.",
+       "score": 0.519,
+       "static": 0.5411,
+       "words": 3
+      },
+      {
+       "text": "Billboards are talking to me in a design way, like, the fonts are choosing me.",
+       "score": 0.7402,
+       "static": 0.7752,
+       "words": 15
+      },
+      {
+       "text": "There was a sign on the highway in my font, my font, the one I made in 2019, and that's not a coincidence, that's a sign, a literal sign.",
+       "score": 0.5696,
+       "static": 0.6335,
+       "words": 29
+      },
+      {
+       "text": "Get it?",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "A sign sign.",
+       "score": 0.5222,
+       "static": 0.546,
+       "words": 3
+      },
+      {
+       "text": "Ha.",
+       "score": 0.2979,
+       "static": 0.376,
+       "words": 1
+      },
+      {
+       "text": "Your tie has a font on it.",
+       "score": 0.454,
+       "static": 0.4766,
+       "words": 7
+      },
+      {
+       "text": "Did you know ties started in Croatia?",
+       "score": 0.6533,
+       "static": 0.6747,
+       "words": 7
+      }
+     ]
+    },
+    {
+     "labels": [
+      "flight_of_ideas",
+      "perseveration_mild"
+     ],
+     "sentences": [
+      {
+       "text": "No, no, the opposite, I want to help everyone, I want to give everyone a poster.",
+       "score": 0.7683,
+       "static": 0.793,
+       "words": 16
+      },
+      {
+       "text": "I gave my neighbor my car keys because she needed a car more than me, it's called generosity, it's called flow, flow like water, water like Lisbon.",
+       "score": 0.8243,
+       "static": 0.8355,
+       "words": 27
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "flight_of_ideas"
+     ],
+     "sentences": [
+      {
+       "text": "Keys open doors and I'm opening doors, metaphorically and car-wise.",
+       "score": 0.7313,
+       "static": 0.7363,
+       "words": 11
+      },
+      {
+       "text": "She'll give it back.",
+       "score": null,
+       "static": null,
+       "words": 4
+      },
+      {
+       "text": "Probably.",
+       "score": 0.6694,
+       "static": 0.7057,
+       "words": 1
+      },
+      {
+       "text": "Doors, drawers, I drew drawers, I drew two hundred drawings.",
+       "score": 0.5788,
+       "static": 0.5811,
+       "words": 10
+      }
+     ]
+    },
+    {
+     "labels": [
+      "partial_coherence"
+     ],
+     "sentences": [
+      {
+       "text": "The hospital.",
+       "score": 0.4436,
+       "static": 0.4727,
+       "words": 2
+      },
+      {
+       "text": "That's where they slow everything down.",
+       "score": 0.5204,
+       "static": 0.5986,
+       "words": 6
+      },
+      {
+       "text": "I don't want slow.",
+       "score": 0.7405,
+       "static": 0.7727,
+       "words": 4
+      },
+      {
+       "text": "Slow is gray.",
+       "score": 0.6343,
+       "static": 0.6632,
+       "words": 3
+      },
+      {
+       "text": "But Ray cried.",
+       "score": 0.481,
+       "static": 0.571,
+       "words": 3
+      },
+      {
+       "text": "Ray never cries.",
+       "score": 0.4875,
+       "static": 0.5462,
+       "words": 3
+      },
+      {
+       "text": "Ray cried at the kitchen table.",
+       "score": 0.6946,
+       "static": 0.7137,
+       "words": 6
+      },
+      {
+       "text": "Okay.",
+       "score": 0.6237,
+       "static": 0.6861,
+       "words": 1
+      },
+      {
+       "text": "Okay.",
+       "score": 0.6494,
+       "static": 0.6861,
+       "words": 1
+      },
+      {
+       "text": "If Ray comes.",
+       "score": 0.6218,
+       "static": 0.6495,
+       "words": 3
+      },
+      {
+       "text": "Can Ray come?",
+       "score": 0.6874,
+       "static": 0.6989,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Okay.",
+       "score": 0.6687,
+       "static": 0.6861,
+       "words": 1
+      },
+      {
+       "text": "But I'm bringing my sketchbook.",
+       "score": 0.4832,
+       "static": 0.5072,
+       "words": 5
+      },
+      {
+       "text": "The future doesn't stop just because I'm in a building.",
+       "score": 0.7315,
+       "static": 0.7458,
+       "words": 10
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  }
+ }
+}
