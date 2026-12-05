@@ -1,0 +1,29 @@
+{
+  "SYN-P01": {
+    "name": "Marcus Hale",
+    "synthetic": true,
+    "age": 23, "gender": "Male", "ethnicity": "White", "occupation": "Bike shop mechanic; part-time community college student",
+    "marital_status": "single", "living": "Apartment, lives alone; mother nearby",
+    "diagnosis_trajectory": "Clinical high-risk -> first-episode schizophrenia spectrum disorder; worsening over 4 encounters (nonadherence)",
+    "trajectory": "worsening",
+    "description": "Marcus Hale is a 23-year-old man who works at a bike shop and was taking two classes at a community college. Paternal uncle has schizophrenia. Heavy adolescent cannabis use, since reduced. Presents with insomnia and attenuated positive symptoms that progress over ten weeks to acute psychosis with severe formal thought disorder and command hallucinations."
+  },
+  "SYN-P02": {
+    "name": "Dana Whitfield",
+    "synthetic": true,
+    "age": 34, "gender": "Female", "ethnicity": "Black", "occupation": "Graphic designer",
+    "marital_status": "partnered (Ray)", "living": "Lives with partner and dog",
+    "diagnosis_trajectory": "Bipolar I disorder: euthymic -> hypomanic -> manic with psychotic features over 3 encounters",
+    "trajectory": "worsening",
+    "description": "Dana Whitfield is a 34-year-old graphic designer with bipolar I disorder on lithium maintenance, with a prior manic hospitalization in 2022 after stopping lithium. Side-effect concerns lead to partial then full nonadherence and escalation to mania with flight of ideas, clanging and distractible speech."
+  },
+  "SYN-P03": {
+    "name": "Tom Brennan",
+    "synthetic": true,
+    "age": 41, "gender": "Male", "ethnicity": "White", "occupation": "Former auto mechanic (18 years), on disability",
+    "marital_status": "single", "living": "Lives alone; sister visits several times weekly",
+    "diagnosis_trajectory": "Schizoaffective disorder, bipolar type: post-discharge with prominent negative thought disorder -> partial remission on clozapine over 3 encounters",
+    "trajectory": "improving",
+    "description": "Tom Brennan is a 41-year-old former auto mechanic with treatment-resistant schizoaffective disorder, seen one week after discharge on newly started clozapine. Speech is initially marked by poverty of speech, poverty of content and blocking; it recovers over two months as he re-engages through a day program and restoring a truck with a peer."
+  }
+}

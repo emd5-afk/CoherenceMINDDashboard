@@ -1,0 +1,1912 @@
+{
+ "patient_id": "SYN-P01",
+ "patient_name": "Marcus Hale",
+ "synthetic": true,
+ "encounters": {
+  "2026-01-12": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.7561,
+   "static_mean": 0.7851,
+   "shuffled_baseline_mean": 0.7603,
+   "shuffles": {
+    "n": 20,
+    "beaten": 2,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 0.0,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "prodromal",
+   "turns": [
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Yeah, so, um, mostly it's sleep.",
+       "score": null,
+       "static": 0.735,
+       "words": 6
+      },
+      {
+       "text": "I haven't been sleeping right since maybe October.",
+       "score": 0.7122,
+       "static": 0.8318,
+       "words": 8
+      },
+      {
+       "text": "I'll lie down at like eleven and then it's three, four in the morning and I'm still just lying there.",
+       "score": 0.7111,
+       "static": 0.7944,
+       "words": 20
+      },
+      {
+       "text": "My mom noticed I was up all the time and she kind of pushed me to go see Dr.",
+       "score": 0.7775,
+       "static": 0.8842,
+       "words": 19
+      },
+      {
+       "text": "Patel.",
+       "score": -0.004,
+       "static": -0.0143,
+       "words": 1
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Just thinking, I guess.",
+       "score": 0.6923,
+       "static": 0.885,
+       "words": 4
+      },
+      {
+       "text": "About school, about work.",
+       "score": 0.5353,
+       "static": 0.6827,
+       "words": 4
+      },
+      {
+       "text": "Sometimes I replay conversations from the day, like, did I say something weird to a customer.",
+       "score": 0.726,
+       "static": 0.8305,
+       "words": 16
+      },
+      {
+       "text": "I work at a bike shop on Fourth, and it's a pretty chill job, but lately I feel like I'm always on edge there.",
+       "score": 0.8436,
+       "static": 0.9029,
+       "words": 24
+      }
+     ]
+    },
+    {
+     "labels": [
+      "ideas_of_reference"
+     ],
+     "sentences": [
+      {
+       "text": "Like, people talk and I feel like it's about me.",
+       "score": 0.8322,
+       "static": 0.9105,
+       "words": 10
+      },
+      {
+       "text": "Which, I know, probably it isn't.",
+       "score": 0.8106,
+       "static": 0.8921,
+       "words": 6
+      },
+      {
+       "text": "My manager and the other mechanic will laugh about something and I'll get this feeling.",
+       "score": 0.7464,
+       "static": 0.7631,
+       "words": 15
+      },
+      {
+       "text": "It's dumb.",
+       "score": 0.6029,
+       "static": 0.6465,
+       "words": 2
+      },
+      {
+       "text": "I know it's dumb.",
+       "score": 0.8592,
+       "static": 0.8488,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Maybe, like, thirty percent?",
+       "score": 0.7437,
+       "static": 0.7921,
+       "words": 4
+      },
+      {
+       "text": "Most of the time I can talk myself out of it.",
+       "score": 0.7865,
+       "static": 0.8121,
+       "words": 11
+      },
+      {
+       "text": "Like, okay, they're laughing about a video or whatever.",
+       "score": 0.8509,
+       "static": 0.8625,
+       "words": 9
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "I was.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "I was doing two classes at the community college in the fall, intro to engineering and a math class, calc two.",
+       "score": 0.6118,
+       "static": 0.6182,
+       "words": 21
+      },
+      {
+       "text": "I dropped the math one in November because I was just so tired I couldn't keep up with the problem sets.",
+       "score": 0.8032,
+       "static": 0.7992,
+       "words": 21
+      },
+      {
+       "text": "I'm still technically enrolled for spring but I haven't really decided.",
+       "score": 0.6229,
+       "static": 0.6389,
+       "words": 11
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Not great.",
+       "score": 0.6145,
+       "static": 0.6716,
+       "words": 2
+      },
+      {
+       "text": "I'll read a page and then I get to the bottom and I don't remember the top.",
+       "score": 0.6779,
+       "static": 0.6975,
+       "words": 17
+      },
+      {
+       "text": "Or I'll be watching something and I lose the thread.",
+       "score": 0.7617,
+       "static": 0.7792,
+       "words": 10
+      },
+      {
+       "text": "It used to be I could sit and do problem sets for hours, honestly, that was the one thing I was good at.",
+       "score": 0.906,
+       "static": 0.9119,
+       "words": 23
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Kind of flat, I guess.",
+       "score": 0.8329,
+       "static": 0.8566,
+       "words": 5
+      },
+      {
+       "text": "Not sad exactly.",
+       "score": 0.8249,
+       "static": 0.8437,
+       "words": 3
+      },
+      {
+       "text": "Just, things don't feel as real as they used to.",
+       "score": 0.8502,
+       "static": 0.866,
+       "words": 10
+      },
+      {
+       "text": "Like I'm watching my life from a little bit behind myself.",
+       "score": 0.891,
+       "static": 0.9081,
+       "words": 11
+      },
+      {
+       "text": "That's hard to explain.",
+       "score": 0.8097,
+       "static": 0.8103,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Um.",
+       "score": 0.3242,
+       "static": 0.3536,
+       "words": 1
+      },
+      {
+       "text": "Not really.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "Sometimes when I'm falling asleep I think I hear my name, but I think everyone gets that, right?",
+       "score": 0.9066,
+       "static": 0.9221,
+       "words": 18
+      },
+      {
+       "text": "It's like right at the edge of sleep.",
+       "score": 0.8247,
+       "static": 0.8308,
+       "words": 8
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "No.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "Not that I can think of.",
+       "score": 0.8439,
+       "static": 0.8588,
+       "words": 6
+      }
+     ]
+    },
+    {
+     "labels": [
+      "ideas_of_reference",
+      "mild_circumstantiality"
+     ],
+     "sentences": [
+      {
+       "text": "Okay, so, this is going to sound strange.",
+       "score": 0.8772,
+       "static": 0.8911,
+       "words": 8
+      },
+      {
+       "text": "There was one song, in December, on the radio at the shop, and the lyrics were about leaving, and the day before I'd been thinking about leaving school.",
+       "score": 0.8089,
+       "static": 0.816,
+       "words": 28
+      },
+      {
+       "text": "And it felt like, okay, that's a little too on the nose.",
+       "score": 0.8734,
+       "static": 0.8856,
+       "words": 12
+      },
+      {
+       "text": "But I also know that's just coincidence.",
+       "score": 0.787,
+       "static": 0.7929,
+       "words": 7
+      },
+      {
+       "text": "Probably.",
+       "score": 0.7914,
+       "static": 0.8095,
+       "words": 1
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "I drink a little, like a couple beers on the weekend.",
+       "score": 0.7837,
+       "static": 0.8041,
+       "words": 11
+      },
+      {
+       "text": "I smoked weed pretty much every day in high school and the first year after, but I cut back a lot.",
+       "score": 0.8117,
+       "static": 0.8241,
+       "words": 21
+      },
+      {
+       "text": "Maybe once a week now, if that.",
+       "score": 0.7982,
+       "static": 0.803,
+       "words": 7
+      },
+      {
+       "text": "It started making me kind of paranoid actually, so I mostly stopped.",
+       "score": 0.8741,
+       "static": 0.8812,
+       "words": 12
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "My uncle, my dad's brother, he has schizophrenia I think.",
+       "score": 0.6969,
+       "static": 0.7221,
+       "words": 10
+      },
+      {
+       "text": "He lived with my grandma.",
+       "score": 0.5955,
+       "static": 0.6132,
+       "words": 5
+      },
+      {
+       "text": "We didn't see him a lot.",
+       "score": 0.7244,
+       "static": 0.7362,
+       "words": 6
+      },
+      {
+       "text": "My dad doesn't really talk about it.",
+       "score": 0.786,
+       "static": 0.7921,
+       "words": 7
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "No.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "No, nothing like that.",
+       "score": 0.8105,
+       "static": 0.8239,
+       "words": 4
+      },
+      {
+       "text": "I just want to sleep and feel normal again.",
+       "score": 0.8323,
+       "static": 0.8378,
+       "words": 9
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Going back to class and actually getting the material.",
+       "score": 0.8528,
+       "static": 0.8562,
+       "words": 9
+      },
+      {
+       "text": "Hanging out with my friend Jordan again, we used to play pickup basketball on Sundays and I've kind of stopped answering his texts.",
+       "score": 0.8149,
+       "static": 0.8191,
+       "words": 23
+      },
+      {
+       "text": "Just, like, being in my life instead of next to it.",
+       "score": 0.8634,
+       "static": 0.8658,
+       "words": 11
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Yeah.",
+       "score": 0.7104,
+       "static": 0.7311,
+       "words": 1
+      },
+      {
+       "text": "That sounds okay.",
+       "score": 0.7791,
+       "static": 0.7892,
+       "words": 3
+      },
+      {
+       "text": "Thanks for not making it a big thing.",
+       "score": 0.8675,
+       "static": 0.873,
+       "words": 8
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  },
+  "2026-02-09": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.6865,
+   "static_mean": 0.721,
+   "shuffled_baseline_mean": 0.686,
+   "shuffles": {
+    "n": 20,
+    "beaten": 11,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 1.5,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "attenuated_to_early_psychosis",
+   "turns": [
+    {
+     "labels": [
+      "mild_derailment",
+      "ideas_of_reference"
+     ],
+     "sentences": [
+      {
+       "text": "Sleep is a little better with the melatonin, I guess.",
+       "score": null,
+       "static": 0.8291,
+       "words": 10
+      },
+      {
+       "text": "Some nights.",
+       "score": 0.4396,
+       "static": 0.4835,
+       "words": 2
+      },
+      {
+       "text": "But other stuff is kind of weird now.",
+       "score": 0.5259,
+       "static": 0.8296,
+       "words": 8
+      },
+      {
+       "text": "It's hard to say it in order.",
+       "score": 0.5612,
+       "static": 0.7261,
+       "words": 7
+      },
+      {
+       "text": "Like, it started at the shop, or maybe before that, in the parking lot, there's this light on the pole that flickers and I started noticing it flickers when I think certain things.",
+       "score": 0.7963,
+       "static": 0.888,
+       "words": 33
+      }
+     ]
+    },
+    {
+     "labels": [
+      "tangentiality",
+      "mild_derailment"
+     ],
+     "sentences": [
+      {
+       "text": "Yeah, like, not every time.",
+       "score": 0.8275,
+       "static": 0.9156,
+       "words": 5
+      },
+      {
+       "text": "But enough.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "And that's the thing with patterns, right, my calc teacher used to say if you see it three times it's a pattern, if you see it twice it's a coincidence.",
+       "score": 0.7686,
+       "static": 0.814,
+       "words": 30
+      },
+      {
+       "text": "I never finished that class.",
+       "score": 0.5456,
+       "static": 0.5734,
+       "words": 5
+      },
+      {
+       "text": "The tests were on Thursdays.",
+       "score": 0.3786,
+       "static": 0.3369,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "It's more now.",
+       "score": null,
+       "static": null,
+       "words": 3
+      },
+      {
+       "text": "It's not just my name.",
+       "score": null,
+       "static": null,
+       "words": 5
+      },
+      {
+       "text": "It's like a whisper, kind of to the left, like someone standing behind the door.",
+       "score": 0.7637,
+       "static": 0.8623,
+       "words": 15
+      },
+      {
+       "text": "It says stuff like \"he's doing it again\" or \"look at him.\"",
+       "score": 0.8005,
+       "static": 0.8732,
+       "words": 12
+      },
+      {
+       "text": "I'll be at the sink and it'll say \"look at him.\"",
+       "score": 0.6327,
+       "static": 0.6668,
+       "words": 11
+      }
+     ]
+    },
+    {
+     "labels": [
+      "tangentiality",
+      "loosening"
+     ],
+     "sentences": [
+      {
+       "text": "Yeah.",
+       "score": 0.6501,
+       "static": 0.7118,
+       "words": 1
+      },
+      {
+       "text": "Mostly in the evenings.",
+       "score": 0.4362,
+       "static": 0.4117,
+       "words": 4
+      },
+      {
+       "text": "I turn music on to cover it up, but then the songs kind of answer it, which is worse.",
+       "score": 0.8025,
+       "static": 0.8511,
+       "words": 19
+      },
+      {
+       "text": "I think there's a frequency thing where the sound gets into the music.",
+       "score": 0.7988,
+       "static": 0.8284,
+       "words": 13
+      },
+      {
+       "text": "Like how the bikes in the shop, when the wheel is true it hums one way, and when it's out of true it hums another way, and you learn to hear it.",
+       "score": 0.8258,
+       "static": 0.8509,
+       "words": 32
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "I don't know.",
+       "score": 0.7805,
+       "static": 0.8282,
+       "words": 3
+      },
+      {
+       "text": "Part of me thinks it's my own brain being tired.",
+       "score": 0.7022,
+       "static": 0.742,
+       "words": 10
+      },
+      {
+       "text": "Part of me thinks it's the neighbors.",
+       "score": 0.5973,
+       "static": 0.6427,
+       "words": 7
+      },
+      {
+       "text": "The guy upstairs moved in right before Christmas and that's when it got worse.",
+       "score": 0.8674,
+       "static": 0.8885,
+       "words": 14
+      },
+      {
+       "text": "He has a lot of antennas on his balcony.",
+       "score": 0.527,
+       "static": 0.5402,
+       "words": 9
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Fifty-fifty.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "Maybe sixty.",
+       "score": 0.8364,
+       "static": 0.853,
+       "words": 2
+      },
+      {
+       "text": "I haven't said anything to him.",
+       "score": 0.442,
+       "static": 0.49,
+       "words": 6
+      },
+      {
+       "text": "I'm not going to do anything, I just, I keep my blinds closed now.",
+       "score": 0.6595,
+       "static": 0.6712,
+       "words": 14
+      }
+     ]
+    },
+    {
+     "labels": [
+      "derailment",
+      "ideas_of_reference"
+     ],
+     "sentences": [
+      {
+       "text": "I didn't sign up for spring.",
+       "score": 0.5762,
+       "static": 0.5939,
+       "words": 6
+      },
+      {
+       "text": "Work I'm still going but I asked for fewer hours.",
+       "score": 0.8254,
+       "static": 0.8373,
+       "words": 10
+      },
+      {
+       "text": "My manager is cool about it but I can tell he's watching me more, like he moved the schedule board to where it faces my bench, which could be nothing, but the schedule board is also where the radio is, and the radio is where, you know.",
+       "score": 0.8547,
+       "static": 0.8491,
+       "words": 47
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Right.",
+       "score": 0.7146,
+       "static": 0.73,
+       "words": 1
+      },
+      {
+       "text": "Yeah.",
+       "score": 0.6893,
+       "static": 0.7118,
+       "words": 1
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Mostly in my room.",
+       "score": 0.5565,
+       "static": 0.5589,
+       "words": 4
+      },
+      {
+       "text": "I've been writing stuff down, trying to keep track of the patterns.",
+       "score": 0.8036,
+       "static": 0.8225,
+       "words": 12
+      },
+      {
+       "text": "I have a notebook.",
+       "score": 0.2308,
+       "static": 0.2681,
+       "words": 4
+      },
+      {
+       "text": "It's kind of a lot of arrows.",
+       "score": 0.7525,
+       "static": 0.7611,
+       "words": 7
+      },
+      {
+       "text": "I was going to bring it but then I thought maybe it's better if it stays home.",
+       "score": 0.9264,
+       "static": 0.9344,
+       "words": 17
+      }
+     ]
+    },
+    {
+     "labels": [
+      "mild_circumstantiality"
+     ],
+     "sentences": [
+      {
+       "text": "Kind of wired and tired at the same time.",
+       "score": 0.8545,
+       "static": 0.8615,
+       "words": 9
+      },
+      {
+       "text": "Not sad.",
+       "score": 0.6183,
+       "static": 0.6622,
+       "words": 2
+      },
+      {
+       "text": "More like something is about to happen and I'm waiting for it.",
+       "score": 0.8819,
+       "static": 0.8958,
+       "words": 12
+      },
+      {
+       "text": "Like the air before a storm, or like the bike before you let go of the brake on a hill, that's the feeling, the waiting is the feeling.",
+       "score": 0.874,
+       "static": 0.8742,
+       "words": 28
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "A couple times.",
+       "score": 0.7222,
+       "static": 0.7327,
+       "words": 3
+      },
+      {
+       "text": "It made the whisper louder, so I think I'm done with it for real.",
+       "score": 0.7495,
+       "static": 0.7647,
+       "words": 14
+      },
+      {
+       "text": "Jordan came over and wanted to smoke and I said no, and he looked at me weird.",
+       "score": 0.8497,
+       "static": 0.8469,
+       "words": 17
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "No.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "I don't want anyone to get hurt.",
+       "score": 0.792,
+       "static": 0.811,
+       "words": 7
+      },
+      {
+       "text": "I just want it to be quiet.",
+       "score": 0.7857,
+       "static": 0.7956,
+       "words": 7
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Psychosis.",
+       "score": 0.1233,
+       "static": 0.1599,
+       "words": 1
+      },
+      {
+       "text": "Like my uncle.",
+       "score": 0.7273,
+       "static": 0.7343,
+       "words": 3
+      },
+      {
+       "text": "Okay.",
+       "score": 0.7407,
+       "static": 0.7659,
+       "words": 1
+      },
+      {
+       "text": "I mean, I don't love that word.",
+       "score": 0.792,
+       "static": 0.8013,
+       "words": 7
+      },
+      {
+       "text": "But if it makes it quiet, yeah.",
+       "score": 0.8451,
+       "static": 0.8423,
+       "words": 7
+      },
+      {
+       "text": "I'll try it.",
+       "score": 0.6733,
+       "static": 0.6967,
+       "words": 3
+      },
+      {
+       "text": "Can I still work?",
+       "score": 0.6553,
+       "static": 0.6767,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [],
+     "sentences": [
+      {
+       "text": "Okay.",
+       "score": 0.7564,
+       "static": 0.7659,
+       "words": 1
+      },
+      {
+       "text": "Four weeks.",
+       "score": 0.502,
+       "static": 0.5267,
+       "words": 2
+      },
+      {
+       "text": "Can you write it down?",
+       "score": 0.5574,
+       "static": 0.5798,
+       "words": 5
+      },
+      {
+       "text": "I lose track of the dates now.",
+       "score": 0.6729,
+       "static": 0.6853,
+       "words": 7
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  },
+  "2026-03-09": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.6112,
+   "static_mean": 0.6491,
+   "shuffled_baseline_mean": 0.6057,
+   "shuffles": {
+    "n": 20,
+    "beaten": 20,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 3.0,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "acute_psychosis",
+   "turns": [
+    {
+     "labels": [
+      "derailment",
+      "loosening"
+     ],
+     "sentences": [
+      {
+       "text": "My mom worries in the shape of a phone.",
+       "score": null,
+       "static": 0.7836,
+       "words": 9
+      },
+      {
+       "text": "She calls, and the calls go through the tower, and the tower is on the hill behind the shop, so everything goes up and comes back down.",
+       "score": 0.635,
+       "static": 0.7859,
+       "words": 27
+      },
+      {
+       "text": "I stopped the pills because they were tuning me.",
+       "score": 0.5149,
+       "static": 0.64,
+       "words": 9
+      },
+      {
+       "text": "The pills had a taste like the radio.",
+       "score": 0.7412,
+       "static": 0.7525,
+       "words": 8
+      }
+     ]
+    },
+    {
+     "labels": [
+      "derailment",
+      "clanging_mild",
+      "tangentiality"
+     ],
+     "sentences": [
+      {
+       "text": "After the second week.",
+       "score": 0.5191,
+       "static": 0.6306,
+       "words": 4
+      },
+      {
+       "text": "Or the fourth.",
+       "score": 0.4754,
+       "static": 0.4443,
+       "words": 3
+      },
+      {
+       "text": "They make you slow, and slow is how they catch the signal, like a fish, my grandpa took me fishing one time at the reservoir and you have to be still, still water, still Marcus.",
+       "score": 0.7394,
+       "static": 0.8051,
+       "words": 35
+      },
+      {
+       "text": "So I stopped being still.",
+       "score": 0.6444,
+       "static": 0.616,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [
+      "delusion",
+      "derailment",
+      "loosening"
+     ],
+     "sentences": [
+      {
+       "text": "The neighbor has the antennas and the pills are the receiver part.",
+       "score": 0.5808,
+       "static": 0.5956,
+       "words": 12
+      },
+      {
+       "text": "It's a whole system.",
+       "score": 0.4347,
+       "static": 0.5117,
+       "words": 4
+      },
+      {
+       "text": "I wrote it out, there's the light pole, the shop radio, the tower, and me in the middle like a hub.",
+       "score": 0.8003,
+       "static": 0.8446,
+       "words": 21
+      },
+      {
+       "text": "The hub of a wheel holds the spokes, the spokes hold the rim, the rim holds the road.",
+       "score": 0.5439,
+       "static": 0.6059,
+       "words": 18
+      },
+      {
+       "text": "Everything is held.",
+       "score": 0.4613,
+       "static": 0.459,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [
+      "neologism",
+      "derailment"
+     ],
+     "sentences": [
+      {
+       "text": "There's three now.",
+       "score": null,
+       "static": null,
+       "words": 3
+      },
+      {
+       "text": "The whisper and two others.",
+       "score": 0.3018,
+       "static": 0.4199,
+       "words": 5
+      },
+      {
+       "text": "They argue about me like I'm a bill they're splitting.",
+       "score": 0.6467,
+       "static": 0.7035,
+       "words": 10
+      },
+      {
+       "text": "One of them says I'm the glimmeration and the other says I'm just the static.",
+       "score": 0.5442,
+       "static": 0.5837,
+       "words": 15
+      },
+      {
+       "text": "The glimmeration is when the signal comes through clean.",
+       "score": 0.7127,
+       "static": 0.7578,
+       "words": 9
+      }
+     ]
+    },
+    {
+     "labels": [
+      "neologism",
+      "illogicality"
+     ],
+     "sentences": [
+      {
+       "text": "It means glimmeration.",
+       "score": 0.6325,
+       "static": 0.651,
+       "words": 3
+      },
+      {
+       "text": "When the light and the meaning are the same thing at the same time.",
+       "score": 0.832,
+       "static": 0.8635,
+       "words": 14
+      },
+      {
+       "text": "There's no other word, I had to make it fit.",
+       "score": 0.6156,
+       "static": 0.6854,
+       "words": 10
+      },
+      {
+       "text": "Doctor words don't fit it.",
+       "score": 0.6953,
+       "static": 0.7303,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "derailment"
+     ],
+     "sentences": [
+      {
+       "text": "I don't sleep, I listen.",
+       "score": 0.6117,
+       "static": 0.6413,
+       "words": 5
+      },
+      {
+       "text": "Sleeping is when they install things.",
+       "score": 0.7128,
+       "static": 0.7532,
+       "words": 6
+      },
+      {
+       "text": "I lie on the floor because the bed is too close to the ceiling and the ceiling is his floor.",
+       "score": 0.6269,
+       "static": 0.6928,
+       "words": 20
+      },
+      {
+       "text": "Floor to floor.",
+       "score": 0.5198,
+       "static": 0.5519,
+       "words": 3
+      },
+      {
+       "text": "Door to door.",
+       "score": 0.5779,
+       "static": 0.6009,
+       "words": 3
+      },
+      {
+       "text": "More, more.",
+       "score": null,
+       "static": null,
+       "words": 2
+      }
+     ]
+    },
+    {
+     "labels": [
+      "derailment",
+      "distractibility"
+     ],
+     "sentences": [
+      {
+       "text": "My manager said take some time.",
+       "score": 0.6813,
+       "static": 0.6745,
+       "words": 6
+      },
+      {
+       "text": "He said it nice but his face said the other thing.",
+       "score": 0.8001,
+       "static": 0.8093,
+       "words": 11
+      },
+      {
+       "text": "Faces say the other thing a lot now.",
+       "score": 0.7727,
+       "static": 0.8096,
+       "words": 8
+      },
+      {
+       "text": "Jordan's face.",
+       "score": 0.5194,
+       "static": 0.5627,
+       "words": 2
+      },
+      {
+       "text": "Your face is mostly okay.",
+       "score": 0.747,
+       "static": 0.7592,
+       "words": 5
+      },
+      {
+       "text": "You have a plant that's leaning toward the window and I think that's fine, plants are allowed to lean.",
+       "score": 0.7905,
+       "static": 0.8205,
+       "words": 19
+      }
+     ]
+    },
+    {
+     "labels": [
+      "mild_derailment"
+     ],
+     "sentences": [
+      {
+       "text": "No.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "I don't hurt.",
+       "score": 0.5952,
+       "static": 0.6009,
+       "words": 3
+      },
+      {
+       "text": "I mean, I don't want to hurt anybody.",
+       "score": 0.7794,
+       "static": 0.7754,
+       "words": 8
+      },
+      {
+       "text": "If I knocked on his door it would just make the signal stronger.",
+       "score": 0.7735,
+       "static": 0.7678,
+       "words": 13
+      },
+      {
+       "text": "I'm staying away from doors.",
+       "score": 0.7644,
+       "static": 0.7592,
+       "words": 5
+      },
+      {
+       "text": "I'm being careful.",
+       "score": 0.5742,
+       "static": 0.5886,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [
+      "derailment"
+     ],
+     "sentences": [
+      {
+       "text": "Cereal.",
+       "score": 0.2689,
+       "static": 0.3316,
+       "words": 1
+      },
+      {
+       "text": "Out of the box.",
+       "score": 0.4965,
+       "static": 0.5531,
+       "words": 4
+      },
+      {
+       "text": "The bowls have a ring on the bottom like a target, and I don't like being looked at from the bottom.",
+       "score": 0.8118,
+       "static": 0.8259,
+       "words": 21
+      }
+     ]
+    },
+    {
+     "labels": [
+      "illogicality"
+     ],
+     "sentences": [
+      {
+       "text": "If it's a different one.",
+       "score": 0.6105,
+       "static": 0.6522,
+       "words": 5
+      },
+      {
+       "text": "Not the radio one.",
+       "score": 0.4102,
+       "static": 0.4492,
+       "words": 4
+      },
+      {
+       "text": "A different taste.",
+       "score": 0.6474,
+       "static": 0.6681,
+       "words": 3
+      },
+      {
+       "text": "Can it be white?",
+       "score": 0.4813,
+       "static": 0.5308,
+       "words": 4
+      },
+      {
+       "text": "White doesn't carry.",
+       "score": 0.6793,
+       "static": 0.6992,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [
+      "derailment"
+     ],
+     "sentences": [
+      {
+       "text": "Phones go through the tower.",
+       "score": 0.5335,
+       "static": 0.5701,
+       "words": 5
+      },
+      {
+       "text": "But okay, you can call my mom's phone.",
+       "score": 0.7099,
+       "static": 0.7231,
+       "words": 8
+      },
+      {
+       "text": "Hers is quieter.",
+       "score": 0.3343,
+       "static": 0.3672,
+       "words": 3
+      },
+      {
+       "text": "Hers has a case with flowers on it.",
+       "score": 0.5668,
+       "static": 0.5898,
+       "words": 8
+      }
+     ]
+    },
+    {
+     "labels": [
+      "loosening"
+     ],
+     "sentences": [
+      {
+       "text": "Just that I'm not crazy, it's that the connections are real, they're just connected to more than people think.",
+       "score": 0.8025,
+       "static": 0.8078,
+       "words": 19
+      },
+      {
+       "text": "Everything is the wheel.",
+       "score": 0.4694,
+       "static": 0.4996,
+       "words": 4
+      },
+      {
+       "text": "You can check the notebook.",
+       "score": 0.4947,
+       "static": 0.5313,
+       "words": 5
+      },
+      {
+       "text": "I brought the notebook.",
+       "score": 0.5484,
+       "static": 0.5676,
+       "words": 4
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  },
+  "2026-03-30": {
+   "measure": "spacy_cumulative_centroid",
+   "label": "cumulative coherence (each sentence vs the mean of earlier sentences)",
+   "score_axis": "Cosine vs mean of earlier sentences",
+   "compared_with": "the mean of all earlier patient sentences in the session",
+   "description": "Cosine similarity between each patient sentence and the mean of all earlier patient sentences in the session (clinician speech is not scored). Higher = more coherent. The first sentence, and sentences of only stop words, have no score.",
+   "method": {
+    "package": "spaCy 3.8.18 + en_core_web_lg 3.8.0",
+    "embedding": "mean of spaCy en_core_web_lg word vectors, stop words and punctuation removed",
+    "sentence_split": "untrained NLTK Punkt sentences of patient speech, also split at '...'",
+    "computed_on": "2026-12-05",
+    "script": "BE-mh-narrative-dashboard/synthetic/build_synthetic_patients.py"
+   },
+   "session_mean": 0.5873,
+   "static_mean": 0.628,
+   "shuffled_baseline_mean": 0.582,
+   "shuffles": {
+    "n": 20,
+    "beaten": 19,
+    "seed": 0
+   },
+   "intended_tald": {
+    "score": 4.0,
+    "scale": "TALD derailment 0-4, higher = more derailed",
+    "caveat": "Author's intended severity when writing the synthetic transcript, not a clinician rating."
+   },
+   "phase": "severe_acute_psychosis",
+   "turns": [
+    {
+     "labels": [
+      "perseveration",
+      "derailment",
+      "incoherence_partial"
+     ],
+     "sentences": [
+      {
+       "text": "Been.",
+       "score": null,
+       "static": null,
+       "words": 1
+      },
+      {
+       "text": "Been been.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "The been is in the walls since Tuesday, or since the white pill, the white pill didn't carry but it carried something.",
+       "score": null,
+       "static": 0.7632,
+       "words": 22
+      },
+      {
+       "text": "Mom drove the car the long way, the long way is the safe way.",
+       "score": 0.6462,
+       "static": 0.871,
+       "words": 14
+      },
+      {
+       "text": "I came on the safe way.",
+       "score": 0.8464,
+       "static": 0.8387,
+       "words": 6
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "neologism",
+      "incoherence"
+     ],
+     "sentences": [
+      {
+       "text": "The aripip.",
+       "score": null,
+       "static": null,
+       "words": 2
+      },
+      {
+       "text": "The arrow pip.",
+       "score": 0.2382,
+       "static": 0.3349,
+       "words": 3
+      },
+      {
+       "text": "Arrows go to the hub and the hub is me and pip is a seed and the seed is under the floor where the geshinker sleeps.",
+       "score": 0.6498,
+       "static": 0.6484,
+       "words": 26
+      },
+      {
+       "text": "I put the pills in the geshinker so they would grow somewhere else.",
+       "score": 0.565,
+       "static": 0.5549,
+       "words": 13
+      }
+     ]
+    },
+    {
+     "labels": [
+      "neologism",
+      "word_approximation"
+     ],
+     "sentences": [
+      {
+       "text": "It's the box.",
+       "score": 0.4932,
+       "static": 0.5218,
+       "words": 3
+      },
+      {
+       "text": "The heat box.",
+       "score": 0.6841,
+       "static": 0.6576,
+       "words": 3
+      },
+      {
+       "text": "Under the window that breathes.",
+       "score": 0.5058,
+       "static": 0.5237,
+       "words": 5
+      },
+      {
+       "text": "You put your hands on it in winter.",
+       "score": 0.6214,
+       "static": 0.6874,
+       "words": 8
+      },
+      {
+       "text": "It's the geshinker.",
+       "score": null,
+       "static": null,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "echolalia_partial"
+     ],
+     "sentences": [
+      {
+       "text": "Radiator.",
+       "score": 0.3395,
+       "static": 0.3316,
+       "words": 1
+      },
+      {
+       "text": "Radiator radiates the radio.",
+       "score": 0.5354,
+       "static": 0.4627,
+       "words": 4
+      },
+      {
+       "text": "That's what I'm saying.",
+       "score": 0.4275,
+       "static": 0.6515,
+       "words": 4
+      },
+      {
+       "text": "That's the whole thing I'm saying.",
+       "score": 0.654,
+       "static": 0.7705,
+       "words": 6
+      }
+     ]
+    },
+    {
+     "labels": [
+      "blocking"
+     ],
+     "sentences": [
+      {
+       "text": "Sleep is a road.",
+       "score": 0.5998,
+       "static": 0.72,
+       "words": 4
+      },
+      {
+       "text": "I don't, the spokes, the, the.",
+       "score": 0.2348,
+       "static": 0.2468,
+       "words": 6
+      },
+      {
+       "text": "I lost it.",
+       "score": 0.5026,
+       "static": 0.5991,
+       "words": 3
+      },
+      {
+       "text": "What was the.",
+       "score": null,
+       "static": null,
+       "words": 3
+      },
+      {
+       "text": "I lost the.",
+       "score": 0.5815,
+       "static": 0.5991,
+       "words": 3
+      }
+     ]
+    },
+    {
+     "labels": [
+      "perseveration",
+      "neologism"
+     ],
+     "sentences": [
+      {
+       "text": "No sleep.",
+       "score": 0.5272,
+       "static": 0.5954,
+       "words": 2
+      },
+      {
+       "text": "The three of them do shifts now, like the shop, Tuesday Thursday Saturday, and the glimmeration comes through on all the shifts so there's no gap in the hum.",
+       "score": 0.7137,
+       "static": 0.7752,
+       "words": 29
+      },
+      {
+       "text": "Gap in the hum.",
+       "score": 0.5009,
+       "static": 0.5276,
+       "words": 4
+      },
+      {
+       "text": "Gap in the hum.",
+       "score": 0.5546,
+       "static": 0.5276,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [
+      "word_approximation",
+      "derailment"
+     ],
+     "sentences": [
+      {
+       "text": "It's a Monday shape.",
+       "score": 0.6255,
+       "static": 0.6504,
+       "words": 4
+      },
+      {
+       "text": "It's the thirtieth of the March of the tower.",
+       "score": 0.4023,
+       "static": 0.4562,
+       "words": 9
+      },
+      {
+       "text": "My time vessel stopped.",
+       "score": 0.6643,
+       "static": 0.7129,
+       "words": 4
+      },
+      {
+       "text": "I took it off because it was counting at me.",
+       "score": 0.6575,
+       "static": 0.6865,
+       "words": 10
+      }
+     ]
+    },
+    {
+     "labels": [
+      "clanging",
+      "flight_of_ideas",
+      "incoherence"
+     ],
+     "sentences": [
+      {
+       "text": "The wrist one.",
+       "score": 0.3913,
+       "static": 0.4264,
+       "words": 3
+      },
+      {
+       "text": "It counts at you.",
+       "score": 0.3641,
+       "static": 0.3962,
+       "words": 4
+      },
+      {
+       "text": "Everything counts at you if you let it, that's the math, my calc teacher said, calculus, calculate, cul-de-sac, my mom lived on a cul-de-sac before, before the seed.",
+       "score": 0.5961,
+       "static": 0.6411,
+       "words": 32
+      }
+     ]
+    },
+    {
+     "labels": [
+      "perseveration",
+      "command_hallucination"
+     ],
+     "sentences": [
+      {
+       "text": "No hurt.",
+       "score": 0.5905,
+       "static": 0.6338,
+       "words": 2
+      },
+      {
+       "text": "The voices say walk into the water so the signal is wet and can't carry, but I don't do it, I stay dry, I say dry dry dry.",
+       "score": 0.7239,
+       "static": 0.7425,
+       "words": 28
+      },
+      {
+       "text": "I don't want the water.",
+       "score": 0.7101,
+       "static": 0.7363,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [
+      "word_approximation",
+      "clanging"
+     ],
+     "sentences": [
+      {
+       "text": "To take the paperskate and write the arrows on the wall so it's on the outside.",
+       "score": 0.7256,
+       "static": 0.7522,
+       "words": 16
+      },
+      {
+       "text": "Outside is safer.",
+       "score": 0.6317,
+       "static": 0.6694,
+       "words": 3
+      },
+      {
+       "text": "Mom was mad about the wall.",
+       "score": 0.7298,
+       "static": 0.7878,
+       "words": 6
+      },
+      {
+       "text": "Wall mall ball.",
+       "score": 0.6917,
+       "static": 0.7145,
+       "words": 3
+      },
+      {
+       "text": "I wrote on the wall.",
+       "score": 0.5839,
+       "static": 0.6048,
+       "words": 5
+      }
+     ]
+    },
+    {
+     "labels": [
+      "word_approximation",
+      "clanging",
+      "incoherence"
+     ],
+     "sentences": [
+      {
+       "text": "Food has the ring.",
+       "score": 0.6352,
+       "static": 0.6665,
+       "words": 4
+      },
+      {
+       "text": "The ring is the target.",
+       "score": 0.5922,
+       "static": 0.5813,
+       "words": 5
+      },
+      {
+       "text": "Target store, store the food, food vessel is empty but that's, that's on purpose, empty doesn't receive.",
+       "score": 0.6858,
+       "static": 0.6915,
+       "words": 17
+      }
+     ]
+    },
+    {
+     "labels": [
+      "perseveration",
+      "partial_coherence"
+     ],
+     "sentences": [
+      {
+       "text": "Hospital.",
+       "score": 0.4544,
+       "static": 0.5201,
+       "words": 1
+      },
+      {
+       "text": "Hospital has no tower?",
+       "score": 0.5993,
+       "static": 0.6254,
+       "words": 4
+      },
+      {
+       "text": "If it has no tower.",
+       "score": 0.4767,
+       "static": 0.4756,
+       "words": 5
+      },
+      {
+       "text": "If it's quiet.",
+       "score": 0.511,
+       "static": 0.5527,
+       "words": 3
+      },
+      {
+       "text": "The hospital is a white pill building.",
+       "score": 0.7584,
+       "static": 0.7538,
+       "words": 7
+      },
+      {
+       "text": "Okay.",
+       "score": 0.5953,
+       "static": 0.6654,
+       "words": 1
+      },
+      {
+       "text": "Okay if mom comes.",
+       "score": 0.7399,
+       "static": 0.7942,
+       "words": 4
+      },
+      {
+       "text": "Can mom come.",
+       "score": 0.7197,
+       "static": 0.7632,
+       "words": 3
+      },
+      {
+       "text": "Mom come, mom come.",
+       "score": 0.7354,
+       "static": 0.7632,
+       "words": 4
+      }
+     ]
+    },
+    {
+     "labels": [
+      "loosening"
+     ],
+     "sentences": [
+      {
+       "text": "Okay.",
+       "score": 0.6398,
+       "static": 0.6654,
+       "words": 1
+      },
+      {
+       "text": "I'm tired of the hub.",
+       "score": 0.6407,
+       "static": 0.6581,
+       "words": 5
+      },
+      {
+       "text": "I want to be a spoke.",
+       "score": 0.6664,
+       "static": 0.704,
+       "words": 6
+      },
+      {
+       "text": "Just one spoke.",
+       "score": 0.4183,
+       "static": 0.4487,
+       "words": 3
+      },
+      {
+       "text": "Is that a thing you can do?",
+       "score": 0.747,
+       "static": 0.7604,
+       "words": 7
+      }
+     ]
+    }
+   ],
+   "tint_thresholds": [
+    0.53,
+    0.63,
+    0.71,
+    0.79
+   ]
+  }
+ }
+}

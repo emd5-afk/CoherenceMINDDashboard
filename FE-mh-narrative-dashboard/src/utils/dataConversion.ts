@@ -3,6 +3,7 @@ import {DatasourceIconTypes} from "@/types/props";
 import Gabriella_Lin_Data from "@/data/INS-W_963.json"
 import Lucy_Sutton_Data from "@/data/INS-W_1044.json"
 import Alison_Daniels_Data from "@/data/INS-W_1077.json"
+import { syntheticPatients } from "@/data/synthetic";
 import type {InsightExpandViewItem, InsightType} from "@/types/props";
 import type { HighlightSpec, OverviewSpec, InputSpecStructure } from "@/types/insightSpec";
 import type { Encounter, SuggestedActivity } from "@/types/dataTypes";
@@ -13,6 +14,9 @@ const personDataMap: Record<string, InputSpecStructure> = {
     "Gabriella Lin": Gabriella_Lin_Data,
     "Lucy Sutton": Lucy_Sutton_Data,
     "Alison Daniels": Alison_Daniels_Data,
+    ...Object.fromEntries(
+        syntheticPatients.map((p) => [p.name, p.data as unknown as InputSpecStructure])
+    ),
 };
 
 const sourceOrder: Record<DatasourceIconType, number> = {

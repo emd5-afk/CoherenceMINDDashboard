@@ -1,0 +1,281 @@
+{
+ "overview": {
+  "basicInfoCard": {
+   "name": "Tom Brennan",
+   "ethnicity": "White",
+   "gender": "Male",
+   "age": 41,
+   "income": "Not recorded",
+   "occupation": "Former auto mechanic (18 years), on disability",
+   "generation": "Not recorded"
+  },
+  "infoCards": [
+   {
+    "icon": "history",
+    "overviewHeadTitle": "Synthetic Record",
+    "cardContent": {
+     "folded": "Synthetic patient for coherence-pipeline testing; not real patient speech.",
+     "expanded": "ALL CONTENT IS SYNTHETIC. Patient, events, notes and medications are invented. Severity labels are the author's intent when writing, not clinician ratings. Use for pipeline testing and demos, not for validating clinical accuracy."
+    }
+   },
+   {
+    "icon": "history",
+    "overviewHeadTitle": "Medical History",
+    "cardContent": {
+     "folded": "Schizoaffective disorder, bipolar type: post-discharge with prominent negative thought disorder -> partial remission on clozapine over 3 encounters",
+     "expanded": "Schizoaffective disorder, bipolar type: post-discharge with prominent negative thought disorder -> partial remission on clozapine over 3 encounters"
+    }
+   },
+   {
+    "icon": "history",
+    "overviewHeadTitle": "Sessions Recap",
+    "cardContent": {
+     "folded": "3 encounters, 2026-01-20 to 2026-03-24; trajectory improving.",
+     "expanded": "Tom Brennan is a 41-year-old former auto mechanic with treatment-resistant schizoaffective disorder, seen one week after discharge on newly started clozapine. Speech is initially marked by poverty of speech, poverty of content and blocking; it recovers over two months as he re-engages through a day program and restoring a truck with a peer."
+    }
+   }
+  ],
+  "clinicalHistory": {
+   "physical": "Not recorded",
+   "psychological": "Schizoaffective disorder, bipolar type: post-discharge with prominent negative thought disorder -> partial remission on clozapine over 3 encounters"
+  }
+ },
+ "insights": [],
+ "last_encounter": [],
+ "survey_raw": [],
+ "suggest_activity": [],
+ "passive_data_raw": [],
+ "session_subjective_info": [
+  {
+   "encounter_id": 1,
+   "encounter_date": "2026-01-20",
+   "transcript": [
+    {
+     "clinician": "Hi Tom. Welcome back. This is your first visit since you left the hospital last week. How are you feeling?",
+     "patient": "Okay."
+    },
+    {
+     "clinician": "Can you tell me a bit about how the past week at home has been?",
+     "patient": "Home. It's. ... Yeah. It's been home."
+    },
+    {
+     "clinician": "What have you been doing during the day?",
+     "patient": "Sitting. TV sometimes. My sister comes."
+    },
+    {
+     "clinician": "How often does your sister come by?",
+     "patient": "She, uh. ... Sorry. She comes. Days. Some days."
+    },
+    {
+     "clinician": "That's okay, take your time. How have you been sleeping?",
+     "patient": "Long. Twelve hours. More."
+    },
+    {
+     "clinician": "The new medication, clozapine, can make people sleepy. Have you noticed other side effects?",
+     "patient": "Drool. On the pillow. And the, the. ... I had it and it went."
+    },
+    {
+     "clinician": "That's alright. Some drooling at night is common, and we can help with that. Are you still hearing the voices you heard before the hospital?",
+     "patient": "Less. They're far. Like in another room. They say the thing, the usual thing, but far. Things are things. The usual is the usual, the way it is, how it goes, and that's how it is with it."
+    },
+    {
+     "clinician": "What is the usual thing they say?",
+     "patient": "That I'm the one. The one that, the one. It's about being, about the reason for things, the reason of the reasons, that whole matter of it."
+    },
+    {
+     "clinician": "Do you feel like the people from before, the ones you thought were following you, are still around?",
+     "patient": "Cars. Blue cars. ... I don't know. I don't look now."
+    },
+    {
+     "clinician": "How's your appetite?",
+     "patient": "Fine. Eating. My sister brings soup in the plastic, the, the containers. The church soup is the soup that is from the people at the church that she goes to, the church on the corner by the soup."
+    },
+    {
+     "clinician": "Have you been able to get out of the house at all?",
+     "patient": "No."
+    },
+    {
+     "clinician": "Is there anything you enjoy doing these days?",
+     "patient": "I used to do cars. Fix them. Now not really. Nothing really. It's like the life part is turned down."
+    },
+    {
+     "clinician": "Before you got sick, you worked as a mechanic for a long time, right?",
+     "patient": "Eighteen years. Dalton's. On, uh. ... On the road there."
+    },
+    {
+     "clinician": "Any thoughts of hurting yourself, Tom?",
+     "patient": "No."
+    },
+    {
+     "clinician": "Okay. We'll keep you on the clozapine and do your weekly blood draw. I'll see you again in four weeks. Is there anything you want to ask me?",
+     "patient": "No. ... Is it always going to be like this? Slow?"
+    },
+    {
+     "clinician": "The slowness often gets better over time, especially as your body adjusts to the medication. We'll work on it together.",
+     "patient": "Okay."
+    }
+   ],
+   "medication": [
+    {
+     "date": "2026-01-02",
+     "medication": "Clozapine",
+     "dosage": "200 mg",
+     "frequency": "once nightly"
+    },
+    {
+     "date": "2026-01-20",
+     "medication": "Glycopyrrolate",
+     "dosage": "1 mg",
+     "frequency": "at bedtime as needed for drooling"
+    },
+    {
+     "date": "2026-01-20",
+     "medication": "Docusate/senna",
+     "dosage": "50/8.6 mg",
+     "frequency": "2 tablets nightly"
+    }
+   ],
+   "clinical_note": "**Subjective:**  \n41-year-old male with schizoaffective disorder, bipolar type, discharged 1 week ago after 5-week admission for psychotic relapse with persecutory delusions (followed by blue cars) and command AVH; treatment-resistant to two prior antipsychotics, started clozapine inpatient. Reports voices persist but are \"far.\" Sleeping 12+ hrs, sialorrhea at night. Spends days at home watching TV; sister visits several times weekly and brings meals. Former auto mechanic (18 yrs). Anhedonia (\"the life part is turned down\"). Denies SI/HI.\n\n**Objective:**  \nPsychomotor slowing, minimal spontaneous movement, poor eye contact. Marked poverty of speech with prolonged response latency and frequent thought blocking; when responses are longer they show poverty of content, vagueness and perseveration. Affect blunted. Insight partial.\n\n**Assessment:**  \nSchizoaffective disorder, bipolar type, early post-discharge on clozapine; prominent negative symptoms (alogia, avolition, anhedonia, blunted affect) and residual positive symptoms. Sedation and sialorrhea.\n\n**Plan:**  \nContinue clozapine 200 mg qHS, weekly ANC per REMS. Glycopyrrolate PRN sialorrhea. Bowel regimen. Referral to day program and peer support. Follow-up 4 weeks."
+  },
+  {
+   "encounter_id": 2,
+   "encounter_date": "2026-02-17",
+   "transcript": [
+    {
+     "clinician": "Hi Tom, good to see you. How have the past few weeks been?",
+     "patient": "A little better. I'm not sleeping as long. Ten hours maybe. My sister says I'm talking more."
+    },
+    {
+     "clinician": "That's great. What have you noticed yourself?",
+     "patient": "I went outside. To the mailbox and then to the end of the block. That's, uh, that's farther than before."
+    },
+    {
+     "clinician": "That's real progress. How did it feel being outside?",
+     "patient": "Weird. Bright. I thought about the cars but I made myself not look. Mostly it was just cold."
+    },
+    {
+     "clinician": "Are the voices still there?",
+     "patient": "Sometimes at night. They're quieter. One of them, the one that used to say I was the one, it doesn't really say that now. It just says my name sometimes. Like checking on me."
+    },
+    {
+     "clinician": "How do you feel about that?",
+     "patient": "Better than before. It's still, um. ... It's still not normal. But it's not scary."
+    },
+    {
+     "clinician": "Have you been going to the day program?",
+     "patient": "Twice a week. There's a guy there, Lou, who used to work on boats, engines. We talk about engines. He doesn't push. The group part is hard, the talking about feelings part, the feelings are, I don't know, they're in there somewhere but it's like they're in a different, a, the thing in the back of the shop where you keep the parts."
+    },
+    {
+     "clinician": "Like a storage room?",
+     "patient": "Yeah. The parts room. They're in the parts room. I know they're there, I just can't always get to them."
+    },
+    {
+     "clinician": "That's a really good way to put it. How's the drooling?",
+     "patient": "Better with the pill. Still some. I sleep with a towel."
+    },
+    {
+     "clinician": "And your appetite and weight?",
+     "patient": "Hungry all the time. I've gained, I think, eight pounds. My sister's buying fruit now instead of the cookies."
+    },
+    {
+     "clinician": "We'll keep an eye on that and check your labs. Have you had any thoughts of hurting yourself?",
+     "patient": "No. Not now. Before the hospital sometimes, but not now."
+    },
+    {
+     "clinician": "I'm glad to hear that. Is there anything you're looking forward to?",
+     "patient": "Lou said his brother has an old truck, a seventy-nine Ford, that doesn't run. He said maybe I could look at it. I don't know if I can. But I'd like to look at it."
+    },
+    {
+     "clinician": "That sounds like a great goal. Let's keep the plan the same and see each other in five weeks.",
+     "patient": "Okay. Five weeks. Thanks, doc."
+    }
+   ],
+   "medication": [
+    {
+     "date": "2026-01-02",
+     "medication": "Clozapine",
+     "dosage": "200 mg",
+     "frequency": "once nightly"
+    },
+    {
+     "date": "2026-01-20",
+     "medication": "Glycopyrrolate",
+     "dosage": "1 mg",
+     "frequency": "at bedtime as needed for drooling"
+    },
+    {
+     "date": "2026-01-20",
+     "medication": "Docusate/senna",
+     "dosage": "50/8.6 mg",
+     "frequency": "2 tablets nightly"
+    }
+   ],
+   "clinical_note": "**Subjective:**  \nReports gradual improvement: sleep reduced to ~10 hrs, walked to end of block, attending day program twice weekly, has formed a connection with a peer. AVH reduced in frequency and intensity, now non-distressing (hears name, no longer grandiose/persecutory content). Persistent difficulty accessing and expressing emotions. Sialorrhea improved with glycopyrrolate. Increased appetite, ~8-lb weight gain. Denies SI/HI; past passive SI before admission.\n\n**Objective:**  \nImproved grooming. Eye contact improved. Speech: reduced but clearly improved quantity, mostly goal-directed with occasional brief blocking and word-finding difficulty; uses apt metaphor. Affect restricted but reactive, occasional smile. Insight improving.\n\n**Assessment:**  \nSchizoaffective disorder, bipolar type, partial response to clozapine with improving negative and positive symptoms. Metabolic monitoring needed.\n\n**Plan:**  \nContinue clozapine 200 mg qHS (consider level). Metabolic labs (A1c, lipids), weight. Nutrition counseling. Continue day program. Follow-up 5 weeks."
+  },
+  {
+   "encounter_id": 3,
+   "encounter_date": "2026-03-24",
+   "transcript": [
+    {
+     "clinician": "Hi Tom. How have you been since we last met?",
+     "patient": "Pretty good, actually. Better than I've been in a long time. I'm sleeping about eight or nine hours, I'm up by eight most days, and I've been going to the program three days a week now instead of two."
+    },
+    {
+     "clinician": "That's wonderful. What's been helping?",
+     "patient": "Having somewhere to be, I think. And the truck. Lou's brother brought the Ford over to Lou's garage and we've been working on it Tuesdays and Thursdays after group. The carburetor was shot, so we rebuilt it. It turned over last week for the first time in like fifteen years. I didn't think I could still do that kind of work, but my hands remembered."
+    },
+    {
+     "clinician": "That's a big accomplishment. How did it feel when it turned over?",
+     "patient": "Honestly, I almost cried. Lou did cry, a little, he won't admit it. It felt like, okay, I'm still in here. Like that parts room I told you about, the door's open a little more."
+    },
+    {
+     "clinician": "I remember. What about the voices?",
+     "patient": "Maybe once a week, right when I'm falling asleep. Just my name, or a mumble. I know it's the illness. I don't argue with it anymore, I just let it go by. The blue cars thing, I can see now that was the illness too. There are a lot of blue cars."
+    },
+    {
+     "clinician": "That's really good insight. How's your mood been?",
+     "patient": "Steady. Not high, not low. I was worried about that, because of the bipolar part, but it's been even. Some days I get down about the years I lost, but then I go to the garage and it's okay."
+    },
+    {
+     "clinician": "How are your weight and appetite?",
+     "patient": "I'm still hungrier than I used to be, but I've been walking with my sister in the evenings, around the park, and the dietitian at the program gave me a list. I'm about the same weight as last time, maybe a pound down."
+    },
+    {
+     "clinician": "Have you had any thoughts of hurting yourself?",
+     "patient": "No. None."
+    },
+    {
+     "clinician": "Have you thought about what you'd like to work toward next?",
+     "patient": "Lou and I were talking about whether I could go back to work, even part time. Not at Dalton's, they've moved on, but maybe a tire shop or something simpler. I'd want to talk to you about whether that's realistic with the medication, the sleepiness, and the blood draws."
+    },
+    {
+     "clinician": "That's a great question, and I think it's realistic to start planning for. There's a supported employment program we can refer you to.",
+     "patient": "That would be good. I think I'm ready to try. Not full time yet. But something."
+    },
+    {
+     "clinician": "Let's do that. I'll put in the referral and see you in six weeks.",
+     "patient": "Sounds good. Thanks, doc. Really."
+    }
+   ],
+   "medication": [
+    {
+     "date": "2026-01-02",
+     "medication": "Clozapine",
+     "dosage": "200 mg",
+     "frequency": "once nightly"
+    },
+    {
+     "date": "2026-01-20",
+     "medication": "Glycopyrrolate",
+     "dosage": "1 mg",
+     "frequency": "at bedtime as needed for drooling"
+    }
+   ],
+   "clinical_note": "**Subjective:**  \nReports sustained improvement: sleep 8-9 hrs, attending day program 3x/week, restoring a 1979 Ford truck with a peer (successfully rebuilt carburetor). AVH reduced to ~weekly hypnagogic name/mumbling, recognized as symptom; retrospective insight into prior persecutory delusion. Mood stable, occasional sadness about lost years. Weight stable with walking and dietitian guidance. Interested in part-time employment. Denies SI/HI.\n\n**Objective:**  \nWell groomed, good eye contact, smiling appropriately. Speech normal rate and quantity, linear, goal-directed, spontaneous elaboration. Affect euthymic, reactive, full range. Insight good.\n\n**Assessment:**  \nSchizoaffective disorder, bipolar type, in partial remission on clozapine. Marked improvement in negative symptoms and resolution of disorganization.\n\n**Plan:**  \nContinue clozapine 200 mg qHS and ANC monitoring per protocol. Supported employment (IPS) referral. Continue day program and metabolic monitoring. Follow-up 6 weeks."
+  }
+ ],
+ "metadata": {
+  "synthetic": true,
+  "source": "SYN-P03_tom_annotated.txt"
+ }
+}
