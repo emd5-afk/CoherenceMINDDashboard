@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postpartum Coherence Dashboard</title>
+<style>
+/* Layout idea: MIND-style clinician dashboard. Top bar, tab row, patient sidebar, one main card. Light theme by choice, to match the team's prototype. */
+:root{
+  color-scheme: light;
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#131a26; --muted:#5a6473; --line:#e2e5ea; --soft:#f0f2f5;
+  --accent:#1e4b96; --accent-soft:#e7eefa; --teal:#0f7a6c;
+  --t1:#fdf0e3; --t2:#fbdcc0; --t3:#f6bd8f; --t4:#ee9a5e; --warm-ink:#7a3b0c;
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5}
+a{color:var(--teal)}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0}
+.muted{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+
+/* Landing */
+.home{max-width:760px;margin:0 auto;padding:56px 20px 40px;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.home h1{font-size:40px;line-height:1.12;margin:14px 0 18px;letter-spacing:-.01em}
+.home p.lead{font-size:16px;max-width:60ch;margin:0 auto 8px}
+.notice{display:inline-block;margin:14px 0 4px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13px;color:var(--muted)}
+.btnrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 30px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.home .card{text-align:left}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 24px;margin:12px 0 16px}
+.team div span{display:block}
+.home hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px;text-align:left}
+.who .card{padding:14px 16px}
+.who b{display:block;margin-bottom:4px}
+.thanks{font-size:13px;color:var(--muted);margin-top:18px}
+
+/* Dashboard chrome */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 20px}
+.brand{font-weight:800;font-size:20px;letter-spacing:.01em;background:none;border:0;cursor:pointer;padding:2px 4px}
+.brand small{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
+.top select{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--surface);min-width:220px}
+.top .dates{font-size:13px;text-align:right}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;background:var(--soft);border-radius:10px;padding:4px;margin:12px 16px}
+.tab{flex:1 1 150px;border:0;background:none;border-radius:8px;padding:8px 10px;font-weight:600;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.grid{display:grid;grid-template-columns:270px minmax(0,1fr);gap:16px;padding:0 16px 32px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.side h2{font-size:16px;margin-bottom:8px}
+.side dl{margin:0;display:grid;gap:4px}
+.side dt{font-weight:700;display:inline}
+.side dd{display:inline;margin:0}
+.side .scenario{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:13.5px}
+.sessions{display:grid;gap:8px;margin-top:14px}
+.sess{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 10px;cursor:pointer;text-align:center}
+.sess[aria-pressed="true"]{border:2px solid var(--ink);padding:7px 9px;font-weight:700}
+.sess small{display:block;color:var(--muted);font-weight:400}
+.main h2{font-size:20px}
+.main .sub{color:var(--muted);font-size:13.5px;margin:4px 0 14px}
+.stack{display:grid;gap:14px}
+.box{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--surface)}
+
+/* Summary line */
+.summary .row{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.badge{font-size:12px;font-weight:700;letter-spacing:.04em;border-radius:6px;padding:4px 9px;border:1px solid var(--line);white-space:nowrap}
+.badge.possible{background:var(--t3);color:#5c2a05;border-color:var(--t4)}
+.badge.slight{background:var(--t1);color:var(--warm-ink);border-color:var(--t2)}
+.badge.none{background:var(--soft);color:#374151}
+.badge.first{background:var(--surface);color:var(--muted)}
+.reading{display:grid;gap:6px;margin-top:10px}
+.reading div b{font-weight:700}
+.caveat{font-size:12.5px;color:var(--muted);margin-top:10px}
+.howread{font-size:13.5px}
+.howread b{display:block;margin-bottom:2px}
+.summary .text{flex:1 1 320px;min-width:0}
+.linkbtn{background:none;border:0;padding:0;color:var(--teal);text-decoration:underline;cursor:pointer;font-weight:600}
+.toggle{background:none;border:0;color:var(--muted);cursor:pointer;font-size:13px}
+.evidence{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;display:grid;gap:8px}
+.evidence q{quotes:"\201C" "\201D"}
+
+/* Tiles and small trends */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile .k{font-size:12.5px;color:var(--muted)}
+.tile .v{font-size:24px;font-weight:700;line-height:1.2}
+.tile .d{font-size:12.5px;color:var(--muted)}
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.trends h3,.box h3{font-size:14px;margin-bottom:4px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--font);fill:var(--muted);font-size:12px}
+svg .val{fill:var(--ink);font-weight:700}
+
+/* Main chart */
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:2px 0 6px}
+.legend i{display:inline-block;vertical-align:middle;margin-right:6px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.dot.hollow{background:var(--surface);border:2px solid var(--accent)}
+.dash{width:22px;border-top:2px dashed #374151}
+.dots{width:22px;border-top:2px dotted #8a93a3}
+.hit{cursor:pointer;fill:transparent}
+#tip{position:fixed;z-index:20;max-width:320px;background:var(--ink);color:#fff;border-radius:8px;padding:8px 10px;font-size:12.5px;pointer-events:none;display:none}
+#tip b{font-variant-numeric:tabular-nums}
+.selected p{margin:4px 0}
+.selected .prev{color:var(--muted)}
+
+/* Tinted transcript */
+.tintkey{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13px}
+.sw{display:inline-block;width:22px;height:14px;border-radius:3px;border:1px solid var(--line);vertical-align:middle;margin-right:6px}
+.t1{background:var(--t1)}.t2{background:var(--t2)}.t3{background:var(--t3)}.t4{background:var(--t4)}
+.turn{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 16px;padding:14px 0;border-top:1px solid var(--line)}
+@media (max-width:600px){.turn{grid-template-columns:minmax(0,1fr)}}
+.turn .meta{font-size:13px;color:var(--muted)}
+.turn .meta b{color:var(--ink)}
+.turn p{margin:0 0 6px}
+.turn .clin{color:var(--muted)}
+.sent{border-radius:3px;padding:1px 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sent sup{font-size:10.5px;color:var(--warm-ink);font-weight:700;margin-left:2px}
+.sent.flash{outline:2px solid var(--accent);outline-offset:1px}
+details summary{cursor:pointer;color:var(--muted);font-size:13px}
+.prose{max-width:70ch}
+.prose h3{font-size:16px;margin:18px 0 6px}
+.prose li{margin-bottom:4px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--soft)}
+.foot{font-size:12.5px;color:var(--muted);padding:0 16px 24px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="tip" role="status"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function(){
+"use strict";
+var DATA = JSON.parse(document.getElementById("data").textContent);
+var P = DATA.patients;
+var LOW = DATA.meta.lowline;
+var FIRSTS = P.map(function(p){return p.sessions[0].mean;});
+var RANGE = [Math.min.apply(null,FIRSTS), Math.max.apply(null,FIRSTS)];
+var app = document.getElementById("app");
+var tip = document.getElementById("tip");
+var state = {view:"home", p:0, s:P[0].sessions.length-1, tab:"scores", showScores:false, sel:null, evidence:true};
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function f2(x){return (x===null||x===undefined)?"–":Number(x).toFixed(2);}
+function signed(x){return (x===null||x===undefined)?"–":(x>0?"+":(x<0?"−":""))+Math.abs(x).toFixed(2);}
+function tint(x){if(x===null||x===undefined||x>=0.55)return "";if(x>=0.45)return "t1";if(x>=0.35)return "t2";if(x>=0.25)return "t3";return "t4";}
+function pat(){return P[state.p];}
+function sess(){return pat().sessions[state.s];}
+
+/* ---------- Landing ---------- */
+function home(){
+  var groups={};P.forEach(function(p){(groups[p.group]=groups[p.group]||[]).push(p);});
+  var who=Object.keys(groups).map(function(g){
+    return '<div class="card"><b>'+esc(g)+' ('+groups[g].length+')</b><span class="muted">'+groups[g].map(function(p){return esc(p.name.split(" ")[0]);}).join(", ")+'</span></div>';
+  }).join("");
+  return '<main class="home">'+
+  '<div class="eyebrow">Clinical interview research · prototype</div>'+
+  '<h1>Coherence Scores for Postpartum Check-ins</h1>'+
+  '<p class="lead">A coherence score shows how closely each sentence a person says connects to the one before it. This prototype shows the score for short check-ins with new mothers who are at high risk of postpartum psychosis.</p>'+
+  '<p class="lead">It is meant to help clinicians monitor change from one check-in to the next.</p>'+
+  '<div class="notice">Research prototype · ten synthetic patients · not for clinical use</div>'+
+  '<div class="btnrow"><button class="btn primary" data-act="go-dash">Open the dashboard</button><button class="btn" data-act="go-all">See all check-ins</button></div>'+
+  '<div class="card"><div class="muted num" style="font-size:13px">12/5/2026</div>'+
+  '<h2 style="font-size:20px;margin-top:8px">Team members</h2>'+
+  '<div class="team">'+
+    '<div><span>Erin Doherty</span><a href="mailto:Emd5@uw.edu">Emd5@uw.edu</a></div>'+
+    '<div><span>Shuhoa Wei</span><a href="mailto:weish@ohsu.edu">weish@ohsu.edu</a></div>'+
+    '<div><span>Hoa Trinh</span><a href="mailto:trinhho@ohsu.edu">trinhho@ohsu.edu</a></div>'+
+    '<div><span>Xin Zhang</span><a href="mailto:Xz357@uw.edu">Xz357@uw.edu</a></div>'+
+  '</div><hr>'+
+  '<div>University of Washington, Oregon Health &amp; Science University</div>'+
+  '<div>Nucleate PNW x CDL Seattle: Women’s Health Research Acceleration Challenge</div></div>'+
+  '<div class="who">'+who+'</div>'+
+  '<p class="thanks">Thanks to Dr. Xu at Columbia, a UW Information School PhD, who created the <a href="https://sea-lab.space/MIND/">MIND dashboard</a> with synthetic patients. The patients and transcripts on this site are new and were written for this project.</p>'+
+  '</main>';
+}
+
+/* ---------- Dashboard chrome ---------- */
+function topbar(){
+  var p=pat(), s=sess(), groups={}, order=[];
+  P.forEach(function(q,i){if(!groups[q.group]){groups[q.group]=[];order.push(q.group);}groups[q.group].push('<option value="'+i+'"'+(i===state.p?" selected":"")+'>'+esc(q.name)+'</option>');});
+  var opts=order.map(function(g){return '<optgroup label="'+esc(g)+'">'+groups[g].join("")+'</optgroup>';}).join("");
+  return '<header class="top"><button class="brand" data-act="go-home" aria-label="Back to the start page">MIND<small>postpartum coherence</small></button>'+
+    '<label><span class="muted" style="font-size:12.5px;margin-right:6px">Patient</span><select id="patient-select">'+opts+'</select></label>'+
+    '<div class="dates num"><b>First check-in:</b> '+esc(p.sessions[0].date)+'<br><b>This check-in:</b> '+esc(s.date)+'</div></header>';
+}
+function tabs(){
+  var t=[["scores","Coherence Scores"],["transcript","Transcripts"],["all","All check-ins"],["how","How it works"]];
+  return '<nav class="tabs" role="tablist">'+t.map(function(x){return '<button class="tab" role="tab" aria-selected="'+(state.tab===x[0])+'" data-act="tab" data-tab="'+x[0]+'">'+x[1]+'</button>';}).join("")+'</nav>';
+}
+function sidebar(){
+  var p=pat();
+  return '<aside class="side"><div class="card"><h2>Patient Summary</h2><dl>'+
+    '<div><dt>Name:</dt> <dd>'+esc(p.name)+'</dd></div>'+
+    '<div><dt>Gender:</dt> <dd>Female</dd></div>'+
+    '<div><dt>Age:</dt> <dd>'+p.age+'</dd></div>'+
+    '<div><dt>Baby born:</dt> <dd class="num">'+esc(p.birth)+'</dd></div>'+
+    '<div><dt>Risk history:</dt> <dd>'+esc(p.risk)+'</dd></div></dl>'+
+    '<div class="scenario"><b>Synthetic scenario:</b> '+esc(p.scenario)+'</div></div>'+
+    '<div class="sessions">'+p.sessions.map(function(s,i){return '<button class="sess num" aria-pressed="'+(i===state.s)+'" data-act="session" data-i="'+i+'">'+esc(s.date)+'<small>day '+s.day+' after birth</small></button>';}).join("")+'</div></aside>';
+}
+
+/* ---------- Small trend charts ---------- */
+function trend(title,vals,lo,hi,fmt,unit){
+  var W=320,H=132,l=18,r=18,t=30,b=30,n=vals.length;
+  function x(i){return n===1?W/2:l+20+(W-l-r-40)*i/(n-1);}
+  function y(v){return t+(H-t-b)*(1-(Math.min(hi,Math.max(lo,v))-lo)/(hi-lo));}
+  var path=vals.map(function(v,i){return (i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1);}).join(" ");
+  var pts=vals.map(function(v,i){var cur=i===state.s;
+    return '<circle cx="'+x(i).toFixed(1)+'" cy="'+y(v).toFixed(1)+'" r="'+(cur?6:4.5)+'" fill="'+(cur?"#1e4b96":"#ffffff")+'" stroke="#1e4b96" stroke-width="2"/>'+
+      '<text class="'+(cur?"val":"")+'" x="'+x(i).toFixed(1)+'" y="'+(y(v)-11).toFixed(1)+'" text-anchor="middle">'+fmt(v)+'</text>'+
+      '<text x="'+x(i).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle">day '+pat().sessions[i].day+'</text>';}).join("");
+  return '<div class="box"><h3>'+title+'</h3><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(title)+': '+vals.map(fmt).join(", ")+' '+unit+'">'+
+    '<line x1="'+l+'" x2="'+(W-r)+'" y1="'+(H-b)+'" y2="'+(H-b)+'" stroke="#e2e5ea"/>'+
+    '<path d="'+path+'" fill="none" stroke="#1e4b96" stroke-width="2"/>'+pts+'</svg></div>';
+}
+
+/* ---------- Main chart ---------- */
+function points(s){
+  var out=[],bands=[],idx=0;
+  s.turns.forEach(function(t,qi){var start=idx+1;
+    t.sents.forEach(function(x,si){idx++; if(x.s!==null) out.push({x:idx,s:x.s,q:qi,i:si,short:x.short||t.sents[si-1].short});});
+    bands.push({q:qi,a:start,b:idx});});
+  return {pts:out,bands:bands,n:idx};
+}
+function chart(s,firstMean){
+  var d=points(s),W=1000,H=320,l=52,r=14,t=28,b=44,pw=W-l-r,ph=H-t-b;
+  function X(i){return l+pw*(i-0.5)/d.n;} function Y(v){return t+ph*(1-v);}
+  var g='';
+  d.bands.forEach(function(bd){var x0=l+pw*(bd.a-1)/d.n,x1=l+pw*bd.b/d.n;
+    if(bd.q%2===0) g+='<rect x="'+x0.toFixed(1)+'" y="'+t+'" width="'+(x1-x0).toFixed(1)+'" height="'+ph+'" fill="#f0f2f5"/>';
+    g+='<text x="'+((x0+x1)/2).toFixed(1)+'" y="'+(t-9)+'" text-anchor="middle">Q'+(bd.q+1)+'</text>';});
+  [0,0.2,0.4,0.6,0.8,1].forEach(function(v){g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#e2e5ea"/><text x="'+(l-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+v.toFixed(1)+'</text>';});
+  if(firstMean!==null) g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(firstMean).toFixed(1)+'" y2="'+Y(firstMean).toFixed(1)+'" stroke="#8a93a3" stroke-width="2" stroke-dasharray="2 5"/>';
+  g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(s.mean).toFixed(1)+'" y2="'+Y(s.mean).toFixed(1)+'" stroke="#374151" stroke-width="2" stroke-dasharray="8 6"/>';
+  d.bands.forEach(function(bd){var seg=d.pts.filter(function(p){return p.q===bd.q;});
+    if(seg.length>1) g+='<path d="'+seg.map(function(p,k){return (k?"L":"M")+X(p.x).toFixed(1)+" "+Y(p.s).toFixed(1);}).join(" ")+'" fill="none" stroke="#1e4b96" stroke-width="2" stroke-linejoin="round"/>';});
+  var lf=s.lowfull;
+  d.pts.forEach(function(p){var cx=X(p.x).toFixed(1),cy=Y(p.s).toFixed(1),isSel=state.sel&&state.sel.q===p.q&&state.sel.i===p.i,isLow=(p.q===lf.q&&p.i===lf.i);
+    if(isLow) g+='<circle cx="'+cx+'" cy="'+cy+'" r="10" fill="none" stroke="#b45309" stroke-width="2"/><text class="val" x="'+(X(p.x)+(X(p.x)>W-200?-14:14)).toFixed(1)+'" y="'+(Y(p.s)+(p.s<0.08?-10:16)).toFixed(1)+'" text-anchor="'+(X(p.x)>W-200?"end":"start")+'" style="fill:#7a3b0c">Lowest full pair: '+f2(p.s)+'</text>';
+    if(isSel) g+='<circle cx="'+cx+'" cy="'+cy+'" r="9" fill="none" stroke="#131a26" stroke-width="2"/>';
+    g+='<circle cx="'+cx+'" cy="'+cy+'" r="5" fill="'+(p.short?"#ffffff":"#1e4b96")+'" stroke="'+(p.short?"#1e4b96":"#ffffff")+'" stroke-width="2"/>';
+    g+='<circle class="hit" cx="'+cx+'" cy="'+cy+'" r="13" tabindex="0" role="button" aria-label="Question '+(p.q+1)+', sentence '+(p.i+1)+', score '+f2(p.s)+'" data-act="point" data-q="'+p.q+'" data-i="'+p.i+'"/>';});
+  g+='<text x="'+(l+pw/2)+'" y="'+(H-10)+'" text-anchor="middle">Her sentences in order · shaded bands mark each question</text>';
+  g+='<text transform="translate(14 '+(t+ph/2)+') rotate(-90)" text-anchor="middle">Connection to her previous sentence</text>';
+  return '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Score for each sentence in this check-in. Average '+f2(s.mean)+'.">'+g+'</svg>';
+}
+
+/* ---------- Coherence tab ---------- */
+function scoresTab(){
+  var p=pat(), s=sess(), S=p.sessions, first=S[0], sm=s.summary, isFirst=state.s===0;
+  var ev=sm.evidence.map(function(e){return '<div><q>'+esc(e.quote)+'</q> <span class="muted">— '+esc(e.note)+'</span> <button class="linkbtn" data-act="goto" data-q="'+e.q+'" data-i="'+e.i+'">Go to question '+(e.q+1)+'</button></div>';}).join("");
+  var summary='<section class="box summary"><div class="row"><span class="badge '+sm.level+'">'+esc(sm.badge)+'</span>'+
+    '<div class="text"><b>'+esc(sm.lead)+'</b> '+esc(sm.meaning)+'</div>'+
+    '<button class="toggle" data-act="toggle-evidence" aria-expanded="'+state.evidence+'">'+(state.evidence?"Hide evidence":"Show evidence")+'</button></div>'+
+    '<div class="reading">'+(sm.speech?'<div><b>Also:</b> '+esc(sm.speech)+'</div>':'')+
+    '<div class="muted"><b>The numbers:</b> '+esc(sm.numbers)+'</div></div>'+
+    (state.evidence?'<div class="evidence">'+ev+'<div class="muted">'+esc(sm.compare)+'</div></div>':'')+
+    '<div class="caveat">Automatic observation from a research score that has not been validated. It describes how her sentences connect. It is not a diagnosis.</div></section>'+
+    '<section class="box howread"><b>How to read the score</b>It runs from 0 to 1. When two sentences in a row are about the same thing, the score is high. When the second sentence jumps to something unrelated, it is low. One low point means little. What matters is a whole check-in that scores well below her own first check-in. First check-ins in this demo average between '+f2(RANGE[0])+' and '+f2(RANGE[1])+'.</section>';
+  var tiles='<section class="tiles">'+
+    '<div class="box tile"><div class="k">Average score</div><div class="v num">'+f2(s.mean)+'</div><div class="d">'+s.n_pairs+' sentence pairs</div></div>'+
+    '<div class="box tile"><div class="k">Change from first check-in</div><div class="v num">'+(isFirst?"–":signed(s.diff))+'</div><div class="d">'+(isFirst?"This is the first check-in":"First check-in: "+f2(first.mean))+'</div></div>'+
+    '<div class="box tile"><div class="k">Lowest pair of full sentences</div><div class="v num">'+f2(s.lowfull.s)+'</div><div class="d">Question '+(s.lowfull.q+1)+'</div></div>'+
+    '<div class="box tile"><div class="k">Words per answer</div><div class="v num">'+Math.round(s.words)+'</div><div class="d">'+(isFirst?"This is the first check-in":"First check-in: "+Math.round(first.words))+'</div></div></section>';
+  var trends='<section class="trends">'+
+    trend("Average score at each check-in",S.map(function(x){return x.mean;}),0.3,0.7,function(v){return v.toFixed(2);},"")+
+    trend("Words per answer at each check-in",S.map(function(x){return x.words;}),20,80,function(v){return String(Math.round(v));},"words")+'</section>';
+  var legend='<div class="legend"><span><i class="dot"></i>Full sentences</span><span><i class="dot hollow"></i>Involves a sentence under 5 words: read with care</span>'+
+    '<span><i class="dash"></i>This check-in’s average '+f2(s.mean)+'</span>'+(isFirst?'':'<span><i class="dots"></i>First check-in’s average '+f2(first.mean)+'</span>')+'<span>Click a point to see the sentences</span></div>';
+  var sel='';
+  if(state.sel){var t=s.turns[state.sel.q], cur=t.sents[state.sel.i], prev=t.sents[state.sel.i-1];
+    sel='<section class="box selected"><div class="muted" style="font-size:13px">Selected point · question '+(state.sel.q+1)+' · sentence '+(state.sel.i+1)+' · <b class="num" style="color:#131a26">'+f2(cur.s)+'</b> compared with her previous sentence</div>'+
+      '<p class="prev">'+esc(prev.t)+'</p><p><b>'+esc(cur.t)+'</b></p>'+
+      '<div class="muted" style="font-size:13px">'+((cur.short||prev.short)?"One of these sentences has fewer than 5 words, so the score is less reliable. ":"")+'<button class="linkbtn" data-act="goto" data-q="'+state.sel.q+'" data-i="'+state.sel.i+'">Show in transcript</button></div></section>';}
+  var chartBox='<section class="box"><h3>Score for each sentence in this check-in</h3>'+legend+chart(s,isFirst?null:first.mean)+'</section>';
+  var key='<section class="box"><div class="tintkey"><b>Transcript shading</b>'+
+    '<span><i class="sw t4"></i>below 0.25</span><span><i class="sw t3"></i>0.25–0.35</span><span><i class="sw t2"></i>0.35–0.45</span><span><i class="sw t1"></i>0.45–0.55</span><span><i class="sw"></i>0.55 and above</span>'+
+    '<label style="margin-left:auto"><input type="checkbox" id="show-scores"'+(state.showScores?" checked":"")+'> Show scores</label></div>'+
+    '<div class="muted" style="font-size:13px;margin-top:6px">Darker means the sentence connects less to the one before it. The first sentence of each answer has no score. Hover over a sentence to see its score.</div></section>';
+  var turns=s.turns.map(function(t,qi){
+    var sents=t.sents.map(function(x,si){return '<span class="sent '+tint(x.s)+'" id="sent-'+qi+'-'+si+'" data-tip="1" data-q="'+qi+'" data-i="'+si+'">'+esc(x.t)+(state.showScores&&x.s!==null?'<sup class="num">'+f2(x.s)+'</sup>':'')+'</span>';}).join(" ");
+    return '<div class="turn"><div class="meta"><div>Question '+(qi+1)+'</div><div><b class="num">'+f2(t.mean)+'</b> average</div><div>'+t.sents.length+' sentences</div></div>'+
+      '<div><p class="clin"><b>Clinician:</b> '+esc(t.clin)+'</p><p><b>Patient:</b> '+sents+'</p></div></div>';}).join("");
+  return '<h2>Coherence Scores</h2><div class="sub num">Check-in on '+esc(s.date)+' · day '+s.day+' after birth · each of her sentences is compared with the one she said just before it, within the same answer · scores run from 0 to 1, and higher means more closely connected</div>'+
+    '<div class="stack">'+summary+tiles+trends+chartBox+sel+key+'<section>'+turns+'</section></div>';
+}
+
+/* ---------- Other tabs ---------- */
+function transcriptTab(){
+  var s=sess();
+  var body=s.turns.map(function(t){return '<p class="clin" style="color:#5a6473"><b>Clinician:</b> '+esc(t.clin)+'</p><p><b>Patient:</b> '+esc(t.sents.map(function(x){return x.t;}).join(" "))+'</p>';}).join("")+
+    '<p style="color:#5a6473"><b>Clinician:</b> '+esc(s.closing)+'</p>';
+  return '<h2>Transcript</h2><div class="sub num">Date: '+esc(s.date)+' · day '+s.day+' after birth · synthetic check-in with the same seven questions each time</div><div class="prose">'+body+'</div>';
+}
+function allTab(){
+  var rows='';
+  P.forEach(function(p,pi){p.sessions.forEach(function(s,si){
+    rows+='<tr data-act="row" data-p="'+pi+'" data-s="'+si+'" tabindex="0"><td>'+esc(p.name)+'</td><td>'+esc(p.group)+'</td><td class="num">'+esc(s.date)+' (day '+s.day+')</td><td class="n">'+f2(s.mean)+'</td><td class="n">'+(si===0?"–":signed(s.diff))+'</td><td class="n">'+Math.round(s.words)+'</td><td><span class="badge '+s.summary.level+'">'+esc(s.summary.badge)+'</span></td></tr>';});});
+  return '<h2>All check-ins</h2><div class="sub">Every scored check-in for the ten synthetic patients. Select a row to open it.</div>'+
+    '<div class="tablewrap"><table><thead><tr><th>Patient</th><th>Synthetic scenario</th><th>Check-in</th><th class="n">Average score</th><th class="n">Change from first</th><th class="n">Words per answer</th><th>Reading</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+}
+function howTab(){
+  var diffs=[];P.forEach(function(p){p.sessions.forEach(function(s){diffs.push(s.mean-s.shuffled);});});
+  var avg=diffs.reduce(function(a,b){return a+b;},0)/diffs.length;
+  var flagged={possible:[],slight:[],early:false,nOther:0,otherPossible:0,otherSlight:0};
+  P.forEach(function(p){p.sessions.forEach(function(s,si){
+    var lv=s.summary.level, label=p.name.split(" ")[0]+" (day "+s.day+", "+p.group.toLowerCase()+")";
+    if(lv==="possible")flagged.possible.push(label); if(lv==="slight")flagged.slight.push(label);
+    if(p.group==="Postpartum psychosis"&&si===1&&lv==="possible")flagged.early=true;
+    if(p.group!=="Postpartum psychosis"&&si>0){flagged.nOther++;if(lv==="possible")flagged.otherPossible++;if(lv==="slight")flagged.otherSlight++;}
+  });});
+  return '<h2>How it works</h2><div class="sub">Plain-language notes on the score, the summary line and their limits.</div><div class="prose">'+
+  '<h3>What the score is</h3><ol><li>The check-in is transcribed. Only the patient’s sentences are scored.</li>'+
+  '<li>Each sentence is turned into a list of numbers that stands for its meaning.</li>'+
+  '<li>Each sentence is compared with the sentence she said just before it, within the same answer. The result runs from 0 to 1. Higher means the two sentences are closer in meaning.</li>'+
+  '<li>The check-in’s average, its lowest point and the amount she said are then compared with her first check-in.</li></ol>'+
+  '<h3>How the plain-language reading is chosen</h3><p>Each check-in after the first is compared with her own first check-in. The reading depends on how far the average has dropped, measured against the variation we would expect between two check-ins of this length.</p><ul>'+
+  '<li><b>Possible signs of disorganized speech:</b> the average dropped by more than twice that expected variation.</li>'+
+  '<li><b>Slight change:</b> it dropped by between one and two times that variation.</li>'+
+  '<li><b>No signs:</b> anything else.</li>'+
+  '<li>A separate note appears when she says at least 20% more or 20% less per answer than at her first check-in.</li></ul>'+
+  '<p>These cut-offs are statistical conventions. They have not been tested against clinicians’ ratings, so the reading is a guide to the score and not a diagnosis.</p>'+
+  '<h3>What this demo shows</h3><ul>'+
+  '<li>Check-ins read as possible signs: '+(flagged.possible.length?flagged.possible.join("; "):"none")+'.</li>'+
+  '<li>Check-ins read as slight change: '+(flagged.slight.length?flagged.slight.join("; "):"none")+'.</li>'+
+  '<li>In the psychosis scenarios, the earlier check-in with first warning signs is '+(flagged.early?"read as possible signs in some cases":"not read as possible signs in any case")+'. At that stage these women say more per answer, but their sentences still connect.</li>'+
+  '<li>Jess, whose psychosis is the depressive type, keeps organized speech even when her beliefs are false, so a coherence score is a weak signal for her.</li>'+
+  '<li>Of the '+flagged.nOther+' check-ins after the first for the six women without psychosis, '+flagged.otherPossible+' are read as possible signs and '+flagged.otherSlight+' as slight change.</li></ul>'+
+  '<h3>Limits</h3><ul>'+
+  '<li>The score mostly reflects how similar the topics of neighboring sentences are. Shuffling the order of her sentences changes the average very little: by '+avg.toFixed(3)+' on average across these 30 check-ins.</li>'+
+  '<li>Very short sentences score unreliably. They are drawn as hollow points and left out of the “lowest pair” figure.</li>'+
+  '<li>A false belief stated calmly and on topic scores as well as a true one.</li>'+
+  '<li>With three check-ins per patient, her “usual” range is only roughly known.</li></ul>'+
+  '<h3>About the data</h3><p>All ten patients and all 30 transcripts are synthetic. They were written by Claude for this prototype and do not describe real people. The same author knew what each scenario was meant to show, so these results only show that the tool behaves as designed. They are not evidence that it works on real speech.</p>'+
+  '<p>Scores here were computed with '+esc(DATA.meta.model)+'. Recompute them with the team’s own coherence calculator before quoting any number.</p></div>';
+}
+
+/* ---------- Render and events ---------- */
+function render(){
+  if(state.view==="home"){app.innerHTML=home();return;}
+  var body=state.tab==="scores"?scoresTab():state.tab==="transcript"?transcriptTab():state.tab==="all"?allTab():howTab();
+  var withSide=(state.tab==="scores"||state.tab==="transcript");
+  app.innerHTML=topbar()+tabs()+(withSide?'<div class="grid">'+sidebar()+'<main class="card main">'+body+'</main></div>':'<div style="padding:0 16px 32px"><main class="card main">'+body+'</main></div>')+
+    '<div class="foot">Research prototype with synthetic patients. Not for clinical use.</div>';
+}
+function setView(v){state.view=v;var h=v==="home"?"#home":"#dashboard";if(location.hash!==h){try{history.replaceState(null,"",h);}catch(e){location.hash=h;}}render();window.scrollTo(0,0);}
+function gotoSentence(q,i){
+  if(state.tab!=="scores"){state.tab="scores";render();}
+  var el=document.getElementById("sent-"+q+"-"+i);
+  if(el){el.scrollIntoView({block:"center",behavior:"smooth"});el.classList.add("flash");setTimeout(function(){el.classList.remove("flash");},1800);}
+}
+function act(el){
+  var a=el.getAttribute("data-act");
+  if(a==="go-dash"){state.tab="scores";setView("dash");}
+  else if(a==="go-all"){state.tab="all";setView("dash");}
+  else if(a==="go-home"){setView("home");}
+  else if(a==="tab"){state.tab=el.getAttribute("data-tab");render();}
+  else if(a==="session"){state.s=+el.getAttribute("data-i");state.sel=null;render();}
+  else if(a==="toggle-evidence"){state.evidence=!state.evidence;render();}
+  else if(a==="goto"){gotoSentence(+el.getAttribute("data-q"),+el.getAttribute("data-i"));}
+  else if(a==="point"){state.sel={q:+el.getAttribute("data-q"),i:+el.getAttribute("data-i")};render();}
+  else if(a==="row"){state.p=+el.getAttribute("data-p");state.s=+el.getAttribute("data-s");state.sel=null;state.tab="scores";render();window.scrollTo(0,0);}
+}
+app.addEventListener("click",function(e){var el=e.target.closest("[data-act]");if(el)act(el);});
+app.addEventListener("keydown",function(e){if(e.key!=="Enter"&&e.key!==" ")return;var el=e.target.closest('[data-act="point"],[data-act="row"]');if(el){e.preventDefault();act(el);}});
+app.addEventListener("change",function(e){
+  if(e.target.id==="patient-select"){state.p=+e.target.value;state.s=pat().sessions.length-1;state.sel=null;render();}
+  if(e.target.id==="show-scores"){state.showScores=e.target.checked;render();}
+});
+function tipFor(el){
+  var q=+el.getAttribute("data-q"),i=+el.getAttribute("data-i"),x=sess().turns[q].sents[i];
+  if(x.s===null) return "First sentence of this answer, so it has no score.";
+  return "<b>"+f2(x.s)+"</b> compared with her previous sentence"+((x.short||sess().turns[q].sents[i-1].short)?" (very short sentence: read with care)":"")+"<br>"+esc(x.t);
+}
+app.addEventListener("mousemove",function(e){
+  var el=e.target.closest('[data-tip],[data-act="point"]');
+  if(!el||state.view==="home"){tip.style.display="none";return;}
+  tip.innerHTML=tipFor(el);tip.style.display="block";
+  var x=Math.min(e.clientX+14,window.innerWidth-340),y=e.clientY+16;
+  if(y+90>window.innerHeight)y=e.clientY-70;
+  tip.style.left=Math.max(8,x)+"px";tip.style.top=y+"px";
+});
+app.addEventListener("mouseleave",function(){tip.style.display="none";});
+window.addEventListener("hashchange",function(){var v=location.hash==="#dashboard"?"dash":"home";if(v!==state.view){state.view=v;render();}});
+state.view=location.hash==="#dashboard"?"dash":"home";
+render();
+})();
+</script>
+</body>
+</html>
