@@ -1,0 +1,1166 @@
+{
+ "note": "SYNTHETIC check-ins written by Claude for a research prototype. Not real people. Not for clinical use.",
+ "questions_note": "Every check-in uses the same seven clinician questions.",
+ "patients": [
+  {
+   "id": "maya",
+   "name": "Maya Torres",
+   "age": 31,
+   "birth": "2026-10-05",
+   "group": "Postpartum psychosis",
+   "risk": "Bipolar I disorder",
+   "scenario": "Postpartum psychosis, manic type. Well on day 3, early changes on day 6, acutely unwell on day 9.",
+   "sessions": [
+    {
+     "date": "2026-10-08",
+     "day": 3,
+     "closing": "Thank you, Maya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Maya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Tiring, but good overall. We came home from the hospital on Tuesday and Leo has mostly been eating and sleeping. My incision is sore when I stand up, so Dan has been doing the lifting. I think we are slowly finding a rhythm."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I get about two hours at a time between feeds. Last night I think it added up to five or six hours. I wake up groggy, and I fall back asleep quickly when he settles. Dan takes the early morning stretch so I can get one longer block."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We got up around seven when Leo wanted to feed. After that I had breakfast and a shower while Dan held him. The midwife came at eleven to check my incision and weigh the baby. In the afternoon we all napped, and my mom dropped off dinner. We were in bed by nine thirty."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "It was hard the first two days because he would not latch well. The lactation nurse showed me a different hold and that helped a lot. He feeds about every three hours now. My milk came in yesterday, so he seems more satisfied afterwards."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Dan is home for two weeks, which makes a big difference. My mom comes by most afternoons and brings food. She also knows my history, so she keeps an eye on how I am sleeping. It feels like a lot of support."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Not really strange, no. I cried a bit on the second night for no clear reason, but it passed. I am a little nervous because of my bipolar history, so I am watching my mood closely. So far I feel like myself, just tired."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I am hoping the incision hurts less so I can walk around the block. We have the pediatrician on Thursday for his weight check. I would also like to get a slightly longer stretch of sleep. Mostly I just want a quiet week at home."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-11",
+     "day": 6,
+     "closing": "Thank you, Maya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Maya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Honestly, amazing. I feel better than I have in years, like someone turned all the lights on. Leo is perfect, and I have so many ideas for the house and for a book about the birth. I started three lists this morning, and I reorganized the kitchen because the cupboards were in the wrong order, which reminded me we should paint."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I am not really sleeping, but I don't need it. Maybe two hours last night, and I woke up full of energy. Dan keeps telling me to lie down, but my mind is too busy and it feels like a waste. I cleaned the fridge at three in the morning, and the light in there is so bright and clean, I love it."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday, okay, I was up at four. I fed Leo, then I started the baby book, then I emailed my old boss about a business idea. The midwife came, I think that was yesterday, or maybe the day before, the days are running together a bit. Then I rearranged the nursery, because the crib was facing the wrong way and babies should face the morning. I didn't really go to bed."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Feeding is fine, he is a great eater. I have been reading everything about milk, and did you know it changes through the day? It is like it knows what he needs, which is incredible when you think about it. Everything is connected that way, the milk and the sleep and the moon, my mom used to say that. Anyway, yes, every three hours."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Dan is here, but he is slow, he does everything so slowly. He keeps looking at me like something is wrong, and it is annoying, honestly. My mom came by and said I was talking too fast. I am not talking too fast, they are just tired. I have more energy than both of them put together."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Not worrying, no, more like interesting. Colors look brighter, and songs on the radio keep matching exactly what I am thinking. This morning one came on about a little lion, and Leo means lion, so that felt like a sign. I know how that sounds. My thoughts are quick, I will say that, quicker than I can write them down."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "So much. I want to finish the nursery, start the book, and maybe set up the business page. We have the pediatrician on Thursday, I think Thursday. I might paint the hallway yellow, because yellow is his color. There is not enough time in a day, which is why sleeping seems silly."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-14",
+     "day": 9,
+     "closing": "Thank you, Maya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Maya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "The days, the days are all one day now, a long bright one. Leo is the lion and the lion is the sun, that is why the kitchen had to be yellow. Dan took the paint away, but you cannot take a color away, it is already in the walls. They changed the clocks in the hospital, I saw them do it. Tuesday is not a real day anymore."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Sleep is for people who are not chosen. I closed my eyes and the radio kept going inside, so that is not sleep, that is listening. The fridge light stays on when you shut the door, I checked eleven times. Eleven is his number, he was born at eleven, eleven pounds, no, eleven fingers of light. I am not tired, tired is a word they use."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday was the book. I wrote the whole book on the wall by the crib because paper is too slow. Then the midwife came, but it was not the midwife, she had the wrong shoes. Shoes, choose, they choose who comes in. I fed the sun and the sun fed me. Then it was morning again without a night in between."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "The milk knows. It knows the moon and the moon knows the tide, and I am the tide now, that is why I cannot sit down. He drinks and the messages go in, good messages, I checked them. My mom brought soup, but soup is not milk, and you cannot trust things in bowls. Every three hours, every three, three is a door."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Dan is not helping, Dan is watching. There is a difference, a watcher and a helper, and he has the watcher's face now. My mother talks to him in the hallway in the yellow, I mean the white, they made it white again. They say rest, rest, arrest. I do not need help, I need them to stop slowing the house down."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Strange is the wrong word, it is clear, everything is finally clear. The radio tells me what Leo is thinking before he thinks it. I am a little frightened of how much I can hear, to be honest. Is this the same room as before? The window used to be on the other side, I am almost sure."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "This week the lion gets his name written in the sky, that is Thursday, or it was Thursday. I have to finish the wall before they paint over it. Doctors weigh him, but you cannot weigh light. I am hoping, hoping, hopping, I used to hop down the stairs as a girl. What was the question?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "priya",
+   "name": "Priya Nair",
+   "age": 34,
+   "birth": "2026-10-12",
+   "group": "Postpartum psychosis",
+   "risk": "Previous postpartum psychosis",
+   "scenario": "Postpartum psychosis with confusion. Well on day 4, foggy and sleepless on day 7, disoriented on day 10.",
+   "sessions": [
+    {
+     "date": "2026-10-16",
+     "day": 4,
+     "closing": "Thank you, Priya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Priya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "They have been busy but okay. Anika is feeding well and Rohan is curious about his sister. He keeps bringing her his toy cars. I am tired, but it is so different from last time, and that is a relief."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Broken, as you would expect. I sleep when she sleeps, so maybe six hours across the whole night. Sameer does the nappy changes so I can stay in bed. I wake up tired, but I can think clearly."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Rohan woke us at six thirty. Sameer took him to nursery and I fed Anika and had tea with my mother-in-law. The health visitor came around ten and we went through my care plan again. After lunch I slept for an hour. In the evening we gave Rohan his bath and I was asleep by ten."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Much easier this time. She latched straight away in the hospital. I am doing a bottle of expressed milk at night so Sameer can do one feed. That was part of the plan, to protect my sleep."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My mother-in-law is staying for a month. She cooks and takes Rohan to the park in the afternoon. Sameer has three weeks of leave. The perinatal team also calls every other day, which makes me feel safe."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing strange. I think about last time, of course, and I watch myself for it. If I can't sleep even when the baby sleeps, I know I have to call. But I have been sleeping, and my thoughts feel normal."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I would like to take Anika out for a short walk. Rohan has a birthday party on Saturday and I hope I can go for an hour. I also have my check-up with the psychiatrist on Wednesday. Mostly I want things to stay as calm as they are."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-19",
+     "day": 7,
+     "closing": "Thank you, Priya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Priya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "I'm not sure, they have been a bit odd. Anika is fine, she feeds, she sleeps. I feel sort of foggy, like I am a step behind everything. Yesterday I put the milk in the cupboard and the cereal in the fridge, and then I stood there for a while. What were you asking, the last few days?"
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Not good, the last two nights. I lie down when she sleeps, but I can't switch off, I just listen to the house. I think I slept an hour, maybe. I don't feel sleepy exactly, more wired and far away at the same time. The night feels very long and then it is suddenly morning."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday, um. Rohan woke up, and Sameer took him, I think to nursery, yes. Then I was feeding her and the health visitor came, or was that Monday? My mother-in-law made lunch and she kept moving things in the kitchen, I noticed that. I kept losing what I was doing in the middle of doing it. I can't tell you exactly when I went to bed."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "She feeds well, that is not the problem. I lose count of which side, so I started writing it down, and then I couldn't find the notebook. The bottle at night, Sameer does that. Does the milk taste different if I am not sleeping? I wondered about that, and about the water here."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My mother-in-law is here. She is helpful, but she whispers with Sameer in the kitchen and stops when I come in. They are probably talking about dinner. Probably. Rohan is at the park a lot, they keep him out a lot, don't they."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "A little, yes. Things feel slightly unreal, like I am watching us through glass. Last time it started with not sleeping, so I am scared to say it out loud. I keep checking that Anika is really breathing, and then checking again. I can't always tell if a thought is mine or just noise."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I don't know. I was going to go to a party, Rohan's friend, but that feels like too many people. I have the psychiatrist, is that Wednesday? I should tell her about the sleep. I just want my head to clear."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-22",
+     "day": 10,
+     "closing": "Thank you, Priya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Priya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "I don't know how many days. They keep changing the baby's blanket, and then she is a different size. Is it still the same week? The cars are in her cot, Rohan's cars, they are signals, red then blue. I was in the kitchen and then I was here, and nobody walked."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "There is no night now. I lie down and the house talks through the pipes, about me, quietly. Someone turned the clock to the wall. I slept in the hospital, the first hospital, three years ago, I think I am still there. Are you from the ward?"
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday is tomorrow, isn't it, they put it in the wrong order. Sameer took Rohan somewhere, they take him, and a man came back who looks like Sameer. The health visitor wrote things about the water. I was feeding and the feeding did not end, it went round. Lunch was on the table three times."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "She feeds, but I don't think it is her, the mouth is different. The milk goes somewhere else. I wrote down left and right, and the notebook says other things now, in my writing. Left is the hospital side. Don't let them give her the bottle, the bottle is how it gets in."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My mother-in-law is in the walls of the kitchen, I mean her voice is. They whisper, and the whisper has my name in it. Help is a word for it. Rohan knows, he looked at me and he knew. Who are you helping, me or them?"
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Everything. Nothing is in its own place. I am behind glass and the glass is getting thicker. I am frightened, I am really frightened, and I can't tell if I am awake. Did this happen before? It happened before, I think it is happening before."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "Week. I can't hold a week. Wednesday is the doctor, the doctor has the same face as the first time. I want the real Sameer to come back with the real clock. Please can someone stop the pipes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aaliyah",
+   "name": "Aaliyah Brooks",
+   "age": 29,
+   "birth": "2026-10-19",
+   "group": "Postpartum psychosis",
+   "risk": "Schizoaffective disorder",
+   "scenario": "Postpartum psychosis with suspicion. Well on day 3, guarded after missed medication on day 6, fixed false beliefs on day 9.",
+   "sessions": [
+    {
+     "date": "2026-10-22",
+     "day": 3,
+     "closing": "Thank you, Aaliyah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Aaliyah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Good, mostly. Zara is a calm baby so far. We got home yesterday and my mom had everything set up. I am sore and tired, but I feel steady."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I am getting sleep in chunks. My mom takes Zara after the ten o'clock feed so I get about four hours straight. I am still taking my medication at night, and it helps me fall asleep. I wake up when she cries and I can get back to sleep after."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday we left the hospital around noon. My mom drove and I sat in the back with the baby. We got home and I ate and took a nap. My cousin came by in the evening with some clothes for Zara. I took my pills at nine and went to bed after the feed."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "I am using formula, because of my medication. My psychiatrist and I decided that before the birth. She takes about two ounces every three hours. My mom and I take turns, so it is easy to share."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My mom is the main one. She has been with me through everything, so she knows what to look for. My cousin Tasha comes by after work. My case manager is going to visit on Friday too."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No. I know my warning signs, and I have not had any. No voices, and I am not feeling suspicious of people. I am taking my medication every day. If I stop sleeping, my mom and I have a plan to call the clinic."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I want to get a routine going. Zara has her first doctor visit on Monday. I would like to take her to meet my grandmother on Sunday. And I want to keep sleeping well, that is the big one."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "day": 6,
+     "closing": "Thank you, Aaliyah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Aaliyah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Fine. I mean, fine, but people keep coming in and out. My cousin was here, and the nurse, and some lady from the clinic. Zara is good. I just don't like so many eyes on us, and the neighbors got a new car, a white one, and it sits out front a lot."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Not much the last couple of nights. I missed my pills on, I think, Tuesday, because I fell asleep feeding her, and then I couldn't sleep at all. So it is backwards. I lie there and I hear the street. There is a car door around two every night, same time."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I got up early, five maybe. Fed Zara. My mom went to the store, and she was gone a long time for just milk, like an hour. Then the nurse came and asked a lot of questions, the same ones you are asking, actually. I don't know why everyone needs it written down. I cleaned her bottles twice, because one smelled off."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "She eats okay. The formula is a new can, and it looks different from the hospital one, more yellow. My mom says it is the same brand. I rinsed everything again anyway. Tasha's baby had the same kind, and he got sick, that was two years ago, in the summer, when the power went out."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My mom. She helps, but she is on the phone a lot more than usual. She takes it in the other room. I asked who it was and she said the clinic, checking in. Checking in on what, though? I am doing everything right."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "I don't know about strange. I get a feeling like people know things about me before I tell them. The lady from the clinic knew I missed a pill, and I never told her that. Maybe my mom did. I have not heard voices, not really, just the street."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I want people to back off a little. Zara has the doctor on Monday, and they will probably have questions too. I was going to see my grandmother. She has that white fence, like the car, everything is white lately. I just want to be left alone with my baby."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-28",
+     "day": 9,
+     "closing": "Thank you, Aaliyah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Aaliyah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Don't write that down. The last few days are mine, they are not for the file. The white car is the clinic, the clinic is the fence, I worked it out. Zara is good, she is the only one not in on it. They came in and out, in and out, counting the bottles."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "They want me asleep, that is what the pills are for, to put the mother down. I stopped them. At two the door closes and that is the signal to switch. I stay up and hold the line, hold the baby, hold the phone so it can't hear. Sleep is how they get in the house."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday my mom went to the store for an hour, an hour is sixty, sixty is how many they need. The nurse had a badge with the wrong name. I washed the bottles, I washed them and washed them, yellow water. Then Tasha came with her eyes. My grandmother has a fence, and they painted the car to match, so I would know."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "I am not giving her that can. It is yellow because they put the pills in it, the ones I stopped, so it goes through her to me. No. I know that is backwards, it goes backwards now. I gave her water from the sealed ones. The summer the power went out, that was the first time they tried."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My mother is not helping, my mother is reporting. She takes the phone in the other room and says my name low. Tasha is the eyes. The case manager manages the case, the case is a box, they want to put Zara in the box. Nobody here is helping, so stop asking that."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "You already know, that is the strange thing, you know before I say. Who told you about Tuesday? There is a voice in the street that says my address at night. I am not confused, I am the only one who sees it. Why is your question the same as the nurse's question?"
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "Monday they want to take her to the doctor, and she won't come back the same. I am keeping the door locked this week. My grandmother, the fence, I can't go, the car follows. I hope they all go quiet. That is the week."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jess",
+   "name": "Jess Morgan",
+   "age": 27,
+   "birth": "2026-10-01",
+   "group": "Postpartum psychosis",
+   "risk": "Mother had postpartum psychosis",
+   "scenario": "Postpartum psychosis, depressive type. Well on day 5, low and guilty on day 12, fixed false beliefs on day 16. Her speech stays organized throughout.",
+   "sessions": [
+    {
+     "date": "2026-10-06",
+     "day": 5,
+     "closing": "Thank you, Jess. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Jess, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Pretty good, considering. Noah had a bit of jaundice, but the numbers came down and we were discharged on Sunday. I had a wobbly day on day three where I cried at an advert. Since then I have felt steadier."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "It is in pieces, but I am getting some. I go to bed at eight and Chris does the feed at eleven with a bottle. That gives me about four hours in a row, and then a couple more after the night feed. I wake up tired but okay."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We were up at six. I fed Noah and then Chris made eggs. My sister Katie came over at ten and held him so I could shower and wash my hair. We walked to the end of the road and back after lunch. I watched some TV in the evening and went up at eight."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "It is going fine now. The jaundice made him sleepy at first, so we had to wake him to feed. The midwife had us top up with formula for two days. Now he wakes on his own and asks for it, loudly."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Chris has been great, and he is off work until the end of the month. Katie lives ten minutes away and comes most days. My mum calls every evening. She had a hard time after I was born, so she checks on me a lot."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, I don't think so. I know what happened to my mum, so I read the leaflet about warning signs. I am sleeping and I feel like me. The crying on day three scared me a bit, but the midwife said that is very common."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I would like to get out for a proper walk with the pram. Katie wants to take some photos of Noah on Friday. We have his hearing test on Tuesday. I am also looking forward to my mum visiting at the weekend."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-13",
+     "day": 12,
+     "closing": "Thank you, Jess. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Jess, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Not great, if I am honest. Noah is fine, it is me. I feel like I am doing everything wrong and he can tell. I keep going over the jaundice and whether I caused it. Chris says I didn't, but he would say that."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I can't sleep even when I get the chance. I lie there going over things, the birth, the formula, what I ate when I was pregnant. Maybe two or three hours. In the morning I feel heavy and sort of guilty before I have even done anything."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I got up at six with Noah. I fed him and then I just sat with him for a long time, watching him. Katie came, and I didn't want her to hold him, I don't know why. I didn't shower. I think the day just went, and I kept thinking he looked at me differently."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "He feeds, but I don't think my milk is good. It looks thin. I read that stress goes into the milk, so I worry I am passing something bad to him. I have been giving more formula, and then I feel worse, because that was my fault too."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Chris is here, and Katie. They are kind, but I feel like they are being kind because they have noticed. I heard Chris on the phone to my mum and he went quiet when I walked in. I don't deserve the help, really. They would manage better without me getting in the way."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "I keep having a thought that something is wrong with Noah that the doctors have missed. I know the tests were fine. But the thought comes back, and it feels more like knowing than worrying. Sometimes I think I am being punished for something, and I can't work out what."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I don't really look ahead at the moment. There is a hearing test, and I am dreading it, because I think they will find it. My mum is coming. I am hoping I can hide how bad I am at this."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-17",
+     "day": 16,
+     "closing": "Thank you, Jess. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Jess, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "They have been the same. Noah is damaged and it is because of me. I know that now. Everyone is pretending it is fine so that I stay calm."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I don't sleep. I don't think I am supposed to. I lie there and I listen to him breathing, because I have to count the breaths. If I stop counting, it will be my fault again."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I got up. I fed him. I sat by the cot for most of the day. Katie came and I did not let her in the room, because she would see what I had done to him. I did not eat. Then it was dark."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "My milk is poisoned. It went bad because of what I am. I stopped feeding him myself two days ago. Chris gives him the formula, and that is safer for him."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Chris and Katie and my mum. They talk about me downstairs. They have been told what I did and they are deciding what happens. I don't blame them. They should take him somewhere I can't spoil him."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "It is not strange. It is just true. I hear a voice at night that says I ruined him, and it is right. The doctors' tests can't see it, but I can. I am being punished, and I deserve it."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "Nothing. I can't see a next week, really. The hearing test will show them what I did. I just want Noah to be safe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erin",
+   "name": "Erin Walsh",
+   "age": 30,
+   "birth": "2026-10-03",
+   "group": "Stayed well",
+   "risk": "Bipolar I disorder",
+   "scenario": "Stayed well. Badly sleep-deprived around day 10 because her baby had colic.",
+   "sessions": [
+    {
+     "date": "2026-10-07",
+     "day": 4,
+     "closing": "Thank you, Erin. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Erin, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Pretty good so far. Isla is sleepy and feeds well, and we came home on Monday. I am sore and tired, but it feels manageable. Tom has been doing all the cooking."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "In short stretches, two or three hours at a time. I think I got about six hours in total last night. I wake up tired, and I fall asleep again as soon as she settles. My doctor told me to protect my sleep because of my history, so Tom takes the first evening shift."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "She woke at six and I fed her in bed. Tom made breakfast and then we gave her a first bath, which she hated. The midwife came at two and said her weight is fine. I slept for an hour in the afternoon. We ate pasta, watched a show, and I was asleep by nine."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "It is going well. She latched on the first day and my milk came in on day three. I get a bit sore, but the midwife checked the latch and said it looks right. She feeds about every three hours."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Tom is off for two weeks. My dad is coming on Thursday to meet her and he wants to take her for a walk in the pram. My friend Kate dropped off a lasagne. I feel well looked after."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing strange. I had a little cry on day three, and the midwife said that is the baby blues. My mood feels normal otherwise, tired and calm. I am keeping an eye on it because of my history."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I would like to get out for a short walk. My dad visits on Thursday. The midwife comes back on Friday to weigh Isla again. And I am hoping for one four-hour stretch of sleep."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-13",
+     "day": 10,
+     "closing": "Thank you, Erin. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Erin, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Honestly, a blur. Isla has colic, or we think it is colic. She cries from about six until midnight every evening. I am so tired I can't, um, I can't find words sometimes. But we are okay, she is healthy, it is just loud."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Terrible, but only because of her. When she finally sleeps I am out in seconds, I don't even remember lying down. Maybe four hours total, in bits. I wake up feeling like I have been hit by a truck. If someone gave me a whole night, I would take it and sleep all of it."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday. Okay. She woke at five, and I fed her, and then, what did I do, sorry. Tom made coffee, and I drank it cold later. We went to the doctor about the crying at eleven, and he said it is colic and it passes. Then the crying started at six, and Tom and I took turns walking her up and down. I went to bed at midnight, I think."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Feeding is okay. She gulps and gets wind, and that might be part of the, the colic thing. The doctor showed us how to hold her more upright. I am breastfeeding, and I cut out coffee to see if it helps. Well, I cut out hot coffee, apparently."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Tom, mainly. He is back at work next week, and I am a bit scared of that. My dad comes on Thursdays and walks her in the pram so I can sleep. My friend said she would come, and I forgot to text her back. I forget everything right now."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, not strange. I am forgetful, and I put my phone in the fridge yesterday, but that is tiredness. My mood is fine, flat-tired, not high. I am watching for the high, because of my history. I fall asleep the second I can, and my doctor said that is the good sign."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "Sleep. Just sleep. The doctor said colic often eases by, I think he said twelve weeks, so not this week. My dad on Thursday. And I am hoping to text my friend back."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-20",
+     "day": 17,
+     "closing": "Thank you, Erin. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Erin, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "A bit better, actually. The crying is still there in the evenings, but it is shorter, maybe two hours instead of six. Tom went back to work on Monday, and I managed. I am still tired, but I can think again."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Better than last week. She gave me a five-hour stretch two nights in a row. I fall asleep fast and I wake up feeling almost human. I still nap when my dad comes."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "She woke at six thirty and fed. I had a shower while she was in the bouncer, which felt like a big win. We walked to the pharmacy to pick up her drops. She cried from about seven until nine, and I walked her around the living room. Tom took over at nine and I went straight to bed."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Much calmer. Holding her upright after feeds has helped with the wind. She feeds every three hours and she has put on weight. I am back on one coffee a day, and it has not made her worse."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "My dad still comes on Thursdays. Tom does the evenings when he gets home. I finally texted my friend back, and she is coming on Saturday. The health visitor calls once a week."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No. I am still a bit forgetful, but less than before. My mood is steady. I have not had anything like the high feeling I get when I am unwell. I am sleeping whenever she lets me."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "My friend is visiting on Saturday. Isla has her check-up on Wednesday. I want to try the baby group at the library. And I am hoping the evenings keep getting shorter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naomi",
+   "name": "Naomi Fischer",
+   "age": 28,
+   "birth": "2026-10-20",
+   "group": "Stayed well",
+   "risk": "Sister had postpartum psychosis",
+   "scenario": "Stayed well. Very tired during a week of constant feeding around day 8.",
+   "sessions": [
+    {
+     "date": "2026-10-23",
+     "day": 3,
+     "closing": "Thank you, Naomi. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Naomi, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Good, a bit overwhelming. We came home yesterday and everything feels new. Eli is tiny and sleeps a lot. I am sore from the birth, but I am happy."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Not much, but that is the feeding. I get about two hours at a time. I am tired when I wake up, and I go back to sleep quickly. Ben takes Eli between feeds so I can rest."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We left the hospital at eleven. Ben drove very slowly the whole way home. I fed Eli on the sofa and then slept for two hours. Ben's mum came by with food in the evening. I went to bed at nine and got up twice in the night to feed."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "We are still learning. He latches, but he falls asleep after five minutes. The midwife said to tickle his feet to keep him awake. She is coming tomorrow to check his weight."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Ben has two weeks off. His mum lives nearby and brings meals. My sister calls every day. She had a hard time after her baby, so she asks me about my sleep a lot."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No. I feel emotional, but in a normal way, I think. I cried when we got home because I was so relieved. My sister told me what to watch for, like not being able to sleep at all. I can sleep, I just don't get the chance."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I am hoping feeding gets easier. The midwife visits tomorrow and again on Friday. I would like to have a proper shower and wash my hair. And maybe sit in the garden for a bit."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-28",
+     "day": 8,
+     "closing": "Thank you, Naomi. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Naomi, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Good, I think. Sorry, I am half asleep. Eli has been cluster feeding, so I have basically lived on the sofa. It is day, what is it, day eight? Everything is fine, I am just very, very tired."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Short. He feeds every hour and a half in the evening, and then he gives me one longer stretch after midnight. I sleep hard in that stretch. Ben has to shake me to wake me for the next feed. I could sleep standing up right now."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Let me think. He fed at six, and then again at, no, wait, Ben changed him first, and then he fed. I ate cereal at some point. The midwife came, no, that was Tuesday, sorry, yesterday nobody came. I watched the same episode of something twice, because I fell asleep in the middle. Bed was around nine, between feeds."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Constant, but the midwife says that is normal at this age. He is putting on weight. My nipples are sore, and she gave me a cream for that. I lose track of which side I used last, so I put a hair tie on my wrist to remember."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Ben is on leave for one more week. His mum brought a lasagne, which I ate for breakfast. My sister texts me every morning to ask how I slept. She had a really bad time after her baby, so she worries about me."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No. I am foggy, but it is a sleepy fog. I asked Ben the same question twice yesterday, and we laughed about it. I am not wound up, and I am not seeing or thinking anything odd. I just need a nap."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I am hoping the cluster feeding calms down. The midwife said it often does after a growth spurt. We might try a walk to the cafe on Saturday. And Ben's mum promised another lasagne."
+      }
+     ]
+    },
+    {
+     "date": "2026-11-03",
+     "day": 14,
+     "closing": "Thank you, Naomi. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Naomi, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Really good. The cluster feeding has calmed down, like the midwife said it would. Eli is more awake during the day now and he looks at us. I feel more like myself this week."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Better. He does a four-hour stretch after midnight most nights. I get about six hours in total. I still wake up tired, but not foggy like last week."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "He fed at six thirty and went back down. I had breakfast with Ben before he left for work, since it was his first day back. I took Eli for a walk to the cafe and met a friend there. In the afternoon we both napped. Ben cooked dinner, and I was in bed by nine thirty."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Much easier now. He feeds every three hours or so, and the soreness has gone. He was weighed on Monday and he is above his birth weight. I stopped needing the hair tie to remember which side."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Ben is back at work, so it is mostly me in the day. His mum comes on Tuesdays and Thursdays. My sister visited at the weekend and held him for hours. I feel like I have enough help."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing. I feel calm. My sister asked me the same question, and I told her the same thing. I am sleeping when I can and my thoughts feel ordinary."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "We have his check-up on Thursday. I want to try a longer walk, maybe to the park. My friend invited me to a baby group on Friday. I am looking forward to that."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tanya",
+   "name": "Tanya Reed",
+   "age": 30,
+   "birth": "2026-10-22",
+   "group": "Stayed well",
+   "risk": "Bipolar I disorder, stable on medication",
+   "scenario": "Stayed well. Naturally talkative, with side stories about her family.",
+   "sessions": [
+    {
+     "date": "2026-10-25",
+     "day": 3,
+     "closing": "Thank you, Tanya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Tanya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Good, good, tired but good. We came home yesterday and my grandma had cooked enough for an army. Marcus is a big boy, nine pounds, the nurses kept commenting on it. My delivery was long, twenty hours, and I told Andre he owes me a holiday. But we are home and everyone is healthy."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I am getting some. Andre takes Marcus after the midnight feed so I can sleep until four. I took my medication at nine like I always do. I wake up tired, which my doctor says is exactly what she wants to hear."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We left the hospital at ten, after the doctor checked us both. Andre had put the car seat in backwards, so that took a while, and my grandma laughed at him from the window. I fed Marcus when we got in and then I slept. My mom came over with my aunt in the evening. I was in bed by nine."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "He takes the bottle well. We are using formula because of my medication, and I made peace with that months ago. He drinks about two ounces at a time. My grandma thinks he needs more, but she thinks everybody needs more food."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Andre is home for three weeks. My grandma is downstairs, and she comes up whenever she hears him cry, which is fast for a woman of eighty. My mom is coming on weekends. I have more help than I know what to do with."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing strange. I know what my highs feel like, and this is not it. I feel tired and happy and sore. My psychiatrist is seeing me next week, just to check in."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I want to rest, mostly. Marcus has his first check-up on Friday. My cousins want to visit, and I told them to wait until the weekend. And I would love a long shower."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-29",
+     "day": 7,
+     "closing": "Thank you, Tanya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Tanya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Oh, they have been lovely, busy but lovely. Marcus is a big boy, nine pounds, and everybody who visits says he looks just like my granddad. My granddad was a bus driver for forty years, so now my uncle keeps calling the baby the little driver. Anyway, we are settling in well. I am tired, but in a normal way."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Not bad at all. Andre and I split the night, and I take my medication at nine like always. I get about six hours if you add it up. My grandma says in her day nobody slept for a year, and she had seven kids, so I try not to complain in front of her. I wake up tired and I go back to sleep easily."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Yesterday was a full day. Marcus woke at six, and I fed him while Andre made grits, which he learned from his mother, and they are still not as good as hers, but don't tell him. My aunt and my cousins came at noon with enough food for a week. They stayed until four and passed the baby around like a parcel. After they left I had a nap, we ate leftovers, and I was in bed by nine thirty."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Good. I am doing formula because of my medication, and he takes four ounces now. My aunt had opinions about that, she has opinions about everything, she once told the pastor his sermon was too long. But my doctor and I made that decision together, and I am comfortable with it. He is growing fast, so it is working."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Everyone, honestly, I have a big family. Andre is home for three weeks. My grandma lives downstairs, and she comes up every morning to hold him and tell me stories. Half of them I have heard twenty times, like the one about the snowstorm when my mother was born. It is a lot of people, but I like it that way."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing strange at all. I have had mania before, and this is not that, I am sleeping and I am not speeding. I talk a lot, but I have always talked a lot, ask anyone. My psychiatrist saw me last week and was happy. I feel like myself."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "My cousin's baby shower is on Saturday, and I am hoping to go for an hour. Marcus has his check-up on Tuesday. My grandma wants to teach me her soup, the one she makes when someone has a baby. And I would like one afternoon with nobody visiting, just one."
+      }
+     ]
+    },
+    {
+     "date": "2026-11-03",
+     "day": 12,
+     "closing": "Thank you, Tanya. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Tanya, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "They have been good. Marcus is growing so fast that he is already out of the newborn clothes. The baby shower for my cousin was on Saturday, and I stayed for an hour, like I planned. Everybody wanted to hold him, and my aunt would not give him back. I am tired, but I feel well."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "About six hours most nights. Andre and I still split it. I take my medication at nine, and I am asleep by half past. I wake up tired, and I can nap in the day when my grandma takes him."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Marcus woke at six. I fed him, and my grandma came up at seven like she always does and told me the snowstorm story again. I had my appointment with the psychiatrist at eleven, and she was happy with how I am doing. In the afternoon I learned the soup, and mine was too salty, according to the expert. Andre got home at six, we ate, and I went to bed at nine thirty."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Great. He is up to four and a half ounces. My aunt has stopped commenting on the formula since the doctor said how well he is growing. He feeds every three to four hours."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Still everyone. Andre goes back to work next week, so my grandma and my mom have made a schedule between them. I did not ask for a schedule, but there is one, with colors. It is sweet of them, really."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, not at all. I feel steady. My psychiatrist asked me the same thing yesterday, and she said to keep doing what I am doing. I am sleeping and taking my medication."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "Andre's last week at home, so we want to take Marcus to the park together. He has a check-up on Tuesday. My grandma wants me to try the soup again, with less salt. And I got my one quiet afternoon last week, so I would like another."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dana",
+   "name": "Dana Kowalski",
+   "age": 35,
+   "birth": "2026-09-25",
+   "group": "Other condition",
+   "risk": "Previous postpartum psychosis",
+   "scenario": "Postpartum depression without psychosis. Flat on day 7, low and tearful by days 14 and 21.",
+   "sessions": [
+    {
+     "date": "2026-10-02",
+     "day": 7,
+     "closing": "Thank you, Dana. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Dana, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Okay, I think. Ruby is a good baby and she sleeps well. I feel a bit flat, to be honest, and I thought I would feel happier. I am telling myself it is early days."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I sleep when she sleeps. I get about five or six hours. I wake up tired, and it takes me a while to get going. But I can sleep, and I know that matters with my history."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I got up at seven with Ruby and fed her. Mark made breakfast before he went to work. I did some washing and then sat with her on the sofa for most of the morning. My mother-in-law called and I let it ring. I fed her again, made toast for dinner, and went to bed at nine."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "It is going fine. She latches well and the midwife is pleased with her weight. I don't love it, if I am honest. I do it because it is good for her."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Mark went back to work yesterday. His mother has offered to come, and I have not said yes yet. A friend from the baby group sends messages. I have been a bit slow to answer."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing strange. I am watching for it, because of last time. Last time I couldn't sleep and my thoughts were racing. This is the opposite, I feel slow."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I have the midwife on Wednesday. I should probably tell her I feel flat. Mark wants to go to his parents on Sunday. I am hoping I feel more like it by then."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-09",
+     "day": 14,
+     "closing": "Thank you, Dana. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Dana, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Not great. I have been crying more this week. Ruby is fine, it is me. I feel like I am going through the motions."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I fall asleep fine, but I wake up around five and can't get back. I lie there and worry about whether I am a good mother. I am tired all day. Sleep doesn't seem to help much."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I got up at seven and fed Ruby. I stayed in my pyjamas until lunch. Mark called at noon, and I said I was fine. I fed her and changed her and watched television without really watching it. Mark came home at six and made dinner, and I went to bed early."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "She feeds well and she is growing. I feel guilty that I don't enjoy it. Other mothers talk about how close it makes them feel. I just feel tired."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Mark does what he can in the evenings. His mother came on Tuesday and tidied the kitchen, and I felt ashamed of the mess. My friend texted, and I did not answer. I know they want to help."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Not strange, no. I just feel sad and guilty. I know what is real, and I am not hearing or seeing anything. It is nothing like last time. I think it might be depression."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I don't have much planned. Mark said I should call the perinatal team, and I think he is right. There is a baby group on Friday that I will probably skip. I am hoping this passes."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-16",
+     "day": 21,
+     "closing": "Thank you, Dana. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Dana, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Hard. I cry most days. Ruby is fine, she is a good baby, and that almost makes it worse, because I should be happy. I just feel low and heavy all the time. I keep thinking I am not good at this."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I sleep when I can, but I wake up early and can't get back. Around four I am awake and my mind goes over everything I got wrong that day. I am tired all the time. It is a tired that sleep doesn't fix."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I got up at seven with Ruby. I fed her and changed her and put her in the bouncer. I meant to shower and I didn't. Mark came home at lunch to check on me, and I cried, and he made me a sandwich. In the afternoon I fed her again and sat on the sofa. I went to bed at eight."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "She feeds fine. I am breastfeeding and she is gaining weight. I worry that I don't enjoy it the way other mothers seem to. I just do it and wait for it to be over, and then I feel guilty about that."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Mark is trying. His mother offers to come and I say no, because I don't want her to see the house like this. My friend from the baby group texts, and I don't answer. I know I am pushing people away. I just don't have the energy."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Not strange. Just sad. I don't hear or see anything, and I know what is real. It is not like last time at all, last time I was flying and confused. This is slow and grey. I am worried it won't lift."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I have an appointment with the perinatal team on Thursday, and I am going to tell them how low I am. I am hoping they can help. Mark wants us to go for a walk on Sunday. I will try."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarah",
+   "name": "Sarah Bennett",
+   "age": 26,
+   "birth": "2026-10-16",
+   "group": "Other condition",
+   "risk": "Mother had postpartum psychosis",
+   "scenario": "Postpartum anxiety without psychosis. Constant checking and worry, easing after she sees her GP.",
+   "sessions": [
+    {
+     "date": "2026-10-20",
+     "day": 4,
+     "closing": "Thank you, Sarah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Sarah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Okay, I think, but I am nervous about everything. Oliver seems fine, and the midwife says he is doing well. I keep checking that he is breathing when he sleeps. I know new mothers do that, but I do it a lot."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I get about five hours, in pieces. I could get more, but I lie awake listening to him. When I do sleep, I sleep properly. I wake up tired, but okay."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We got up at six for a feed. I wrote the time down, because the hospital told us to keep track. Raj went to the shop, and I felt anxious on my own, so I called my mum. The midwife came at one, and I had a list of questions for her. She answered all of them, and I felt better. We had an early dinner and went to bed at nine."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "It is going well, I am told. He latches and he has wet nappies. I worry that I can't see how much he is getting. The midwife is going to weigh him on Friday, and I am counting down to that."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Raj is off for two weeks, and he is very calm, which helps. My mum comes every other day. She was unwell after I was born, so we have talked about what to look out for. I feel safe with them around."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Worrying, yes. I worry he will stop breathing, or that I will drop him. I know these are worries and not facts. Raj can talk me down when it gets too much. Nothing feels strange or unreal."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "The weigh-in on Friday, mostly. If he has gained weight, I think I will relax a bit. I want to try a short walk with the pram. And I would like to check on him less at night."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "day": 9,
+     "closing": "Thank you, Sarah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Sarah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "They have been okay, but I am a worrier, so I have been worrying. Oliver had a little rash on day four, and I took a photo and sent it to the midwife, and she said it is a normal newborn rash. Then I read about it online, which I know I shouldn't, and I worried again. But it is fading now, so I feel better about that. Overall he is doing well, and I am doing okay."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I sleep, but lightly, because I keep checking on him. I have the monitor, and I still get up to look, maybe three or four times a night. Raj says the monitor is enough, and he is probably right. I do fall asleep again each time, it just takes ten minutes. So maybe five hours in total, and I feel tired but fine in the morning."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We got up at six thirty. I fed Oliver, and I wrote the time down in the app, because I track every feed and every nappy. Then I worried he had not had enough wet nappies, so I counted back through the app, and he had, it was six, which is fine. My mum came at eleven and told me I was just like her, writing everything down. We went for a short walk, and I checked the pram straps twice. Then dinner, a bath for him, and bed at nine."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "It is going well, according to the midwife. He latches, and he is gaining. I worry about whether he is getting enough, because you can't see how much goes in, which is why I like the app. The midwife weighed him on Monday and he was up, so that helped. I think I just need the numbers to feel calm."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Raj is brilliant and very patient with me. My mum comes twice a week. She was ill after I was born, so she is careful with me, and we talk about it openly. My friend Jo has a baby the same age, and we message at night during feeds. That helps a lot, actually."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Worrying, yes, but not strange. I worry about ordinary things, the rash, the nappies, whether he is too hot. I know they are ordinary worries, and I can be talked down. I don't have odd thoughts, and I am sleeping. The midwife said my anxiety score was a bit high, and I am going to talk to the GP about it."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I am hoping the rash is completely gone. We have the GP on Wednesday, for me, about the anxiety. Jo and I might meet in the park on Friday with the prams. And I would like to try checking on him only twice a night."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-31",
+     "day": 15,
+     "closing": "Thank you, Sarah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Sarah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Better than last time we spoke. The rash has gone completely. I saw the GP about my anxiety, and that helped more than I expected. I still worry, but it does not take over the whole day."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "About six hours now. I am down to checking on him twice a night, which was my goal. I fall back asleep faster. I wake up tired but fine."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "We were up at six thirty. I fed Oliver and logged it in the app, though I only log feeds now and not nappies. Jo and I met in the park with the prams at ten. I checked the straps once, not twice, and I was quite proud of that. My mum came for lunch. Raj did the bath, and I was in bed at nine thirty."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Really well. He was weighed on Monday and he is following his line. I still like having the numbers. But I can go a day without looking at the chart now."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Raj is back at work, and he calls at lunch. My mum comes twice a week. Jo and I message most nights during feeds. The GP has referred me to a talking therapy group for new mothers."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Only ordinary worries. I had one bad evening when he felt warm, and I took his temperature three times. It was normal, and I managed to stop. Nothing strange, and no odd thoughts."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "The first therapy session is on Thursday. Jo and I are going to try the baby swimming class. Oliver has his check-up next week. I am hoping to keep the night checks at two."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hannah",
+   "name": "Hannah Lindqvist",
+   "age": 33,
+   "birth": "2026-10-09",
+   "group": "Other condition",
+   "risk": "Bipolar I disorder, medication stopped in pregnancy",
+   "scenario": "Elevated mood without psychosis. Well on day 4, sped up on day 7, settled by day 14 after her medication dose was corrected.",
+   "sessions": [
+    {
+     "date": "2026-10-13",
+     "day": 4,
+     "closing": "Thank you, Hannah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Hannah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Up and down, but mostly good. Theo was born on Friday and we came home Sunday. The first night at home was rough because he wanted to be held the whole time. Last night was better. Sam and I are taking shifts."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "I am getting about five hours, split in two. Sam does everything before midnight and I do after. I restarted my lithium the day after the birth, like we planned. I am tired during the day, which is honestly reassuring to me."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I slept until seven because Sam took the early feed. Then I had toast and coffee and held Theo while Sam showered. The community nurse came at one and took my blood for the lithium level. I napped at three. We ordered pizza and watched half a film before bed."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "I am bottle feeding, because of the medication. We decided that with my psychiatrist months ago. Theo takes it well, and Sam can share the feeds equally. I felt sad about it at first, but it is the right choice for us."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Sam is amazing, she took a month off. Her dad drops off groceries. My best friend Lou is coming on Saturday to do laundry and keep me company. And the nurse comes every two days this week."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No, nothing like that. I have been high before, so I know the feeling when it starts, the buzzing. I don't have it. I feel flat and tired and normal. Sam is keeping a little sleep diary for me just in case."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "I am hoping the lithium level comes back fine. I want to take Theo to the park near us if it stops raining. Lou is visiting on Saturday. And I want to finish the film we started."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-16",
+     "day": 7,
+     "closing": "Thank you, Hannah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Hannah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Good, really good, great actually. Theo is the best baby on the street, probably in the city. I have been getting loads done, the laundry, the garden, I ordered a new stroller and a second one for running. Sam says we don't need two, but Sam doesn't run. I used to run, I ran a half marathon in, when was it, anyway, great."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Three hours, and that is plenty. I wake up before the alarm, before the baby, before everybody. I told Sam she can sleep all night, I will do all the shifts, I have the energy. She got weird about it. I don't feel tired at all, and that buzzing thing I told you about, it is not that, this is just being happy."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "Up at four, went through all of Theo's clothes and sorted them by color and then by size, which is the better system. Fed him at five. Then I repotted the plants on the balcony, and I called Lou, and she didn't pick up, it was early I guess. The nurse came for the blood thing. Then I walked to the shop and bought paint, and a cake, and we are not even having a party. I talked to the man at the shop for ages, he was fascinating."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Bottles, yes, all fine, he drinks like a champion. I have been timing him, and I made a spreadsheet with a chart. The line goes up, which is what you want. Sam's dad brought the wrong formula once, but I sorted it out, I sorted him out actually. People don't read labels. I read every label now, it is amazing what is written on things."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Sam, and her dad, and Lou is coming. They are all a bit slow at the moment, no offense to them. Sam keeps writing in that sleep diary and looking at me. I told her to write down that I am fine in capital letters. I don't need a babysitter, I need a bigger garden."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "No. Why, did Sam say something? Everything feels sharp and fast and good, that is not strange, that is how it should feel when you have a baby. I did spend quite a lot of money yesterday, I will admit that. And my thoughts sort of jump the queue. But it is good jumping."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "Everything. The park, the running stroller, painting the balcony, and I might sign up for a race in the spring. The lithium result comes back, whatever, it will be fine. Lou on Saturday, and I will cook for everyone, maybe twelve people. I don't see why I would slow down when it is going this well."
+      }
+     ]
+    },
+    {
+     "date": "2026-10-23",
+     "day": 14,
+     "closing": "Thank you, Hannah. That's everything for today's check-in. The team will be in touch, and you can call us any time before then.",
+     "turns": [
+      {
+       "clinician": "Hi Hannah, thanks for making time for today's check-in. I'll go through the same questions as usual. How have the last few days been for you and the baby?",
+       "patient": "Calmer. I think last week I was going too fast, and I can see that now. The nurse came the day after we spoke, and my lithium level was low. They changed the dose, and I have slept properly for five nights."
+      },
+      {
+       "clinician": "Thank you. Tell me about your sleep. How much are you getting, and how do you feel when you wake up?",
+       "patient": "Six or seven hours. Sam is doing the nights for now so I can sleep through, and my psychiatrist said that is the priority. I wake up tired again. Honestly, I am glad to feel tired."
+      },
+      {
+       "clinician": "Okay. Walk me through yesterday, from when you got up to when you went to bed.",
+       "patient": "I slept until seven thirty. Sam had already fed Theo, so I made breakfast for both of us. I had a phone call with my psychiatrist at ten, and we went through the sleep diary together. In the afternoon I returned one of the strollers. We had dinner, I took my medication at eight, and I was asleep by ten."
+      },
+      {
+       "clinician": "Thanks for walking me through that. How is feeding going?",
+       "patient": "Fine. Theo is on bottles, and he is feeding well. Sam and her dad are doing more of the feeds this week. I stopped the spreadsheet. I just write the times on the pad on the fridge."
+      },
+      {
+       "clinician": "I see. Who has been around to help, and how is that going?",
+       "patient": "Sam, mostly, and I owe her an apology for last week. Her dad comes in the mornings. Lou came on Saturday and did the laundry, and we just sat and talked. The nurse is coming every day this week."
+      },
+      {
+       "clinician": "Thank you. Has anything felt strange, confusing or worrying to you lately?",
+       "patient": "Not now. Looking back, the buzzing was there last week, and I did not want to admit it. I spent too much money, and I am returning most of it. I feel slower today, and my thoughts wait their turn."
+      },
+      {
+       "clinician": "Thanks for telling me. One last question. What are you hoping for in the coming week?",
+       "patient": "A quiet week. I have another blood test on Wednesday. Sam and I want to take Theo to the park, just for half an hour. I am not signing up for any races."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
