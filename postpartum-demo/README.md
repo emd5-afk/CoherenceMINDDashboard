@@ -6,7 +6,7 @@ It scores how closely each sentence a new mother says connects to the sentence b
 
 > **All ten patients and all 30 transcripts are synthetic.** They were written for this prototype and do not describe real people. This is a research prototype. It is not a clinical tool and it does not diagnose anything.
 
-**Live demo:** https://claude.ai/artifact/M3nt3im6STAnwePrj58NKX
+**Live demo:** https://emd5-afk.github.io/CoherenceMINDDashboard/postpartum-demo/index.html
 **Offline:** download `index.html` from this folder and open it in any browser. No install or server is needed.
 
 ## What is in this folder

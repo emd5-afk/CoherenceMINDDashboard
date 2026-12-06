@@ -16,7 +16,7 @@ A coherence score measures how closely the things a person says connect to one a
 | Demo | Link |
 |---|---|
 | MIND dashboard with a Coherence Scores tab | https://emd5-afk.github.io/CoherenceMINDDashboard/ |
-| Postpartum check-in dashboard (10 synthetic women, 30 check-ins) | https://claude.ai/artifact/M3nt3im6STAnwePrj58NKX, or open `postpartum-demo/index.html` |
+| Postpartum check-in dashboard (10 synthetic women, 30 check-ins) | https://emd5-afk.github.io/CoherenceMINDDashboard/postpartum-demo/index.html |
 
 ## What is in this repository
 
