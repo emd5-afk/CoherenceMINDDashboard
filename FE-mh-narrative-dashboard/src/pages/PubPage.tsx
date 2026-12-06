@@ -13,9 +13,6 @@ export default function PubPage() {
     <main className="min-h-screen bg-slate-50 px-4 py-12 text-slate-900 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-3xl">
         <header className="text-center">
-          <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">
-            Clinical interview research
-          </p>
           <h1 className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">
             Coherence Scores of Clinical Interviews
           </h1>
@@ -30,7 +27,7 @@ export default function PubPage() {
               <Link to="/mind">Explore MIND dashboard</Link>
             </Button>
             <Button asChild variant="outline">
-              <Link to="/fact">Explore FACT baseline</Link>
+              <a href={`${import.meta.env.BASE_URL}postpartum-demo/index.html`}>Postpartum Demo</a>
             </Button>
           </div>
         </header>

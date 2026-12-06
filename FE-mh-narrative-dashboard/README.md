@@ -37,3 +37,11 @@ This will generate a dist/ folder with optimized static files.
 
 ### 5. Preview the production build
 ```npm run preview```
+
+### 6. Deploy to this repository's GitHub Pages site
+Build with the repository's Pages base path, then publish the build:
+```sh
+VITE_BASE=/CoherenceMINDDashboard/ npm run build
+npm run gh:deploy
+```
+The build includes the self-contained `postpartum-demo/index.html` from the repository root.
