@@ -18,6 +18,12 @@ A coherence score measures how closely the things a person says connect to one a
 | MIND dashboard with a Coherence Scores tab | https://emd5-afk.github.io/CoherenceMINDDashboard/ |
 | Postpartum check-in dashboard (10 synthetic women, 30 check-ins) | https://emd5-afk.github.io/CoherenceMINDDashboard/postpartum-demo/index.html |
 
+## Saving your work and the public demos
+
+The GitHub repository is the permanent copy of this project. If you are working in a temporary workspace (such as a Codespace), commit and push your changes to GitHub before the workspace is deleted; uncommitted changes left only in that workspace can be lost.
+
+The public demo URLs above are hosted by GitHub Pages, not by your workspace. Deleting a workspace does not take them down. They stay available while the repository and its Pages site remain available; publishing a new version updates the existing URLs. To publish frontend changes, follow the deployment steps in `FE-mh-narrative-dashboard/README.md`.
+
 ## What is in this repository
 
 | Folder | Contents | How to run or inspect |
